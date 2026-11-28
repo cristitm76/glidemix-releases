@@ -6,6 +6,39 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.1</title>
+      <pubDate>Sat, 28 Nov 2026 22:11:18 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.1</link>
+      <sparkle:version>1.4.1</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.1</p>
+<h3>Big mixes, fast. A short update after 1.4.0: long mixes react much faster, and one crash is gone.</h3>
+<p>### Faster on long mixes</p>
+<ul>
+<li><b>Delete many songs at once without the wait.</b> Select all the songs of a 200-song mix in the Project tab and</li>
+</ul>
+<p>press Delete: done in under a second (it took over half a minute). Undo brings them all back at once.</p>
+<ul>
+<li><b>Adding songs to a long mix is about three times faster.</b> 20 songs added to a 237-song mix: 8 seconds</li>
+</ul>
+<p>instead of 26, with the long freezes gone.</p>
+<ul>
+<li><b>Removing one song closes the gap quickly</b>, even early in a long mix.</li>
+</ul>
+<p>### Fixes</p>
+<ul>
+<li><b>Crash fixed:</b> File &gt; New, then opening a project from File &gt; Open recent, could close GlideMix (1.4.0).</li>
+<li><b>New projects start at 120 BPM</b> instead of the tempo of the last mix you had open. Your first song still sets</li>
+</ul>
+<p>the mix tempo, and saved projects keep their own.</p>
+<ul>
+<li><b>Legendary:</b> Load to offers 2, 4, 6 or 8 lanes, the same choices as its Lanes button (10 gave 8).</li>
+</ul>
+<h3>Thank you, Marc Mont, for your help and support.</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.1/GlideMix-Beta-v1.4.1.dmg" sparkle:edSignature="orNWLO/pfTixoxxFZ5fE6QOr9dquax0ysvVB/tREk1Ypu3epywCu+fea+5juz+BsxwEr+7fKU0yk2nt+uAGoBA==" length="522662781" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.0</title>
       <pubDate>Sat, 28 Nov 2026 19:44:29 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.0</link>
