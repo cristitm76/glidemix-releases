@@ -8,6 +8,16 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.1 Beta · 28 Nov 2026
+- **Deleting many songs:** the core removes several tracks first and sends one reload; the lanes and track headers drop the gone rows in blocks (scroll kept). Undo/redo of several tracks at once reload once too. 200 songs: delete 35 s -> 0.7 s, undo 10 s -> 0.4 s.
+- **Waveform overviews** (library and Project tab) reach the interface as one packed buffer instead of thousands of small objects: rebuilding the Project tab after a song was removed from a 200-song mix fell from 2-4 s to ~0.5 s (it was mostly garbage collection). Same picture.
+- **Adding songs to a big Studio mix:** keyboard navigation keeps its panels when the tracks stay the same; the timeline refreshes only rows that changed (and "audible" only around solos); the track and clip menus check "Make stereo" from their own track and the next one. 20 songs onto 237: 26 s -> 8 s.
+- **Crash fix:** File > New, then File > Open recent, could close GlideMix (1.4.0): the window's previous track-header list, already torn down, still reacted to the project change.
+- **Mac menu bar:** File > Open recent updates during the session (it stayed grey on a fresh install until a restart).
+- **Tempo:** new projects start at 120 BPM, not the last project's tempo (no more preference write on every tempo change); saved projects keep theirs.
+- **Legendary:** Load to offers 2/4/6/8 lanes like its Lanes button; songs without a background decoder log "converted after import" and leave the convert-ahead slots to MP3s.
+- **Tests:** fixtures stamped with GlideMix's own schema version (8 player tests failed, the editing tests crashed); start-up accessibility assert quiet.
+
 ### v1.4.0 Beta · 28 Nov 2026
 - **Legendary workspace:** MixMeister's way of working, our own code: half waveform (one loudness outline from our analysis) with beat stripes, Lanes button (2/4/6/8/Unlimited, songs dealt round-robin per lane, one undo step), Snap 8 measures-1/16 on the beats of the song under the mouse, the strip rule (overlaps cut where the music is silent), Fade and cue next in Perform. Picked on first start or in the Workspace menu. Load to > N lanes there sets the Lanes button; songs at another sample rate are converted (MP3 on the decode workers, other formats right after import).
 - **Proxy-backed clips / song cache:** songs are no longer copied into the project while they load. Each is decoded once (every core but one, nearest the playhead first) into a cached proxy and the timeline reads its blocks from there; exact lengths stored at analysis let a 200-song mix be laid out before any audio is decoded. Cache 10/30/100 GB with Clear cache; disk-paced writing for slow SSDs, the log on its own thread. 50 songs Load to > Project on an i3 PC: 38 s -> 8.4 s; worst first-load pause ~30 s -> ~2 s; 100 songs on 8 lanes on the Mac ~9 s.

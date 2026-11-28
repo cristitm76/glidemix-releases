@@ -66,6 +66,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.1: big mixes, fast**
+- **Delete many songs at once** without the wait: all 200 songs of a mix in under a second (it took over half a minute); Undo brings them back at once.
+- **Adding songs to a long mix** is about three times faster (20 songs onto 237 in 8 s instead of 26), and removing one closes the gap quickly.
+- **Fixed:** a crash on File > New followed by File > Open recent; File > Open recent on the Mac now fills during the session.
+- **New projects start at 120 BPM** instead of the last mix's tempo; Legendary's Load to offers 2, 4, 6 or 8 lanes.
+
 **New in 1.4.0: the Legendary workspace, and a whole crate on the timeline in seconds**
 - **Legendary workspace** for everyone who misses MixMeister: half waveforms with beat stripes, songs dealt over 2-8 lanes (Lanes button), Snap from 8 measures to a sixteenth on the beats of the song under the mouse, and Fade and cue next while performing.
 - **Load to > Project** puts every song on the timeline at once; the sound fills in within moments. Each song is decoded once into the **song cache** (Preferences > Music library > Song cache, 10/30/100 GB), so loading it again is instant and project files stay small.
