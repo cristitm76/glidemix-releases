@@ -6,6 +6,64 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.3</title>
+      <pubDate>Sun, 29 Nov 2026 21:28:46 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.3</link>
+      <sparkle:version>1.4.3</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.3</p>
+<h3>Songs that stay on the beat, smarter key matching. Your mix stays locked to the beat however you move songs,</h3>
+<p>the next song is picked by the key it will really sound in, and your other DJ apps&#x27; grids and cue points come along.</p>
+<p>### On the beat</p>
+<ul>
+<li><b>SYNC keeps every song&#x27;s beats on the mix&#x27;s beats.</b> With Snap off a dragged song moves freely by whole beats;</li>
+</ul>
+<p>with Snap on it locks to the Snap grid (never finer than a beat). Linking a song&#x27;s IN onto another&#x27;s OUT lands on</p>
+<p>the beat too. Cmd-drag (Ctrl on Windows) still moves a song anywhere.</p>
+<ul>
+<li><b>&quot;120 ms off the beat&quot;</b> shows in the header of a song that sits off the beat (older projects): click it, or</li>
+</ul>
+<p>right-click &gt; Beat grid &gt; Put on the beat.</p>
+<ul>
+<li><b>The Beatgrid editor tells you when other DJ apps disagree</b> -- the tempo (&quot;rekordbox and Lexicon count 140 BPM&quot;),</li>
+</ul>
+<p>bar 1 (&quot;rekordbox puts bar 1 one beat later&quot;) or a constant offset -- with one click to take theirs. A &quot;Grid from&quot;</p>
+<p>switch picks the app per song.</p>
+<p>### Finding the next song</p>
+<ul>
+<li><b>Energy direction</b> next to the Match gear: Any energy, Hold, Lift (a key two steps up is allowed too, for a quick</li>
+</ul>
+<p>lift) or Calm down.</p>
+<ul>
+<li><b>Safe keys first</b> in Related: same key, one step or minor/major, then the rest.</li>
+<li><b>Keylock off:</b> songs are judged by the key they will really sound in at the mix&#x27;s tempo.</li>
+<li><b>Key advice in the Transition window:</b> safe and a long blend, a lift, careful, or a clash -- with what to do.</li>
+</ul>
+<p>### Your other DJ apps</p>
+<ul>
+<li><b>Serato cue points and saved loops</b> are read straight from your music files (Preferences &gt; Music library &gt; Cue</li>
+</ul>
+<p>points from &gt; Serato DJ, or Automatic).</p>
+<ul>
+<li><b>Mixed In Key on Windows</b> is found by itself.</li>
+</ul>
+<p>### Preferences, redone</p>
+<ul>
+<li>A sidebar with a search, every setting on one row with an explanation, and changes apply at once (no OK or Cancel).</li>
+</ul>
+<p>### And</p>
+<ul>
+<li><b>Mac:</b> no more freeze when starting or stopping playback.</li>
+<li><b>Main FX:</b> drag modules and your VST/AU plug-ins to change their order.</li>
+<li><b>Big mixes load about twice as fast.</b></li>
+<li><b>From Marc&#x27;s requests:</b> clicks in the lanes while the mix plays can leave the playhead where it is (a setting);</li>
+</ul>
+<p>several songs dropped from the library at once chain like Load to Project; a tempo lane fix.</p>
+<h3>Thank you, Marc Mont, for your help and support.</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.3/GlideMix-Beta-v1.4.3.dmg" sparkle:edSignature="ouwKBOWM/q/R+tI21eJSEiVAenyXvWqgE+KUlpNpbFoe1wtDNndiAOMdZyAI44d+f0Vq+2q2sl1V+vNEBU4aDw==" length="523450979" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.2</title>
       <pubDate>Sun, 29 Nov 2026 11:52:34 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.2</link>
