@@ -66,6 +66,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.3: songs that stay on the beat, smarter key matching**
+- **SYNC keeps every song on the beat**: dragged songs move by whole beats (Snap off) or lock to the Snap grid; a song off the beat shows "120 ms off the beat" in its header, and one click fixes it.
+- **The next song, by energy**: Match and Related can hold the energy, lift it or calm it down, list safe keys first, and with Keylock off judge keys as they will really sound at the mix's tempo.
+- **Key advice in every transition** (safe, a lift, careful or a clash), and the **Beatgrid editor tells you when your DJ apps disagree** on tempo, bar 1 or offset, with one click to take theirs.
+- **Serato cue points** straight from your music files; Mixed In Key found on Windows; **Preferences redone** (sidebar, search, every setting explained, changes apply at once); Main FX modules and plug-ins in any order; no more freeze on start/stop on the Mac; big mixes load about twice as fast.
+
 **New in 1.4.2: Main FX and tighter grids**
 - **Main FX**, a new tab for the whole mix: filter, echo, reverb, roll, a Scene pad, Isolate, Build/Drop, Release and Pads, your own VST3/AU plug-ins and a mic for voice over. Press REC and play: your moves go into the mix and the export. For everyone, the demo too.
 - **Click anywhere in the lanes** to move the playhead, also while the mix plays; it lands on the lines you see.

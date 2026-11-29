@@ -8,6 +8,18 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.3 Beta · 30 Nov 2026
+- **On the beat:** with SYNC on, dragged songs keep their beats on the project's beats (Snap off: whole beats; Snap on: the Snap unit in whole beats; anchor links re-locked); "… ms off the beat" in the song header with Put on the beat (also clip menu > Beat grid). Cmd/Ctrl-drag stays free.
+- **Match / Related:** candidates judged in the key they will sound in with Keylock off; energy direction Any / Hold / Lift (+2 key allowed) / Calm down; safe keys first in Related.
+- **Transition window:** key advice from the keys both songs sound in (safe / lift / careful / clash).
+- **Beatgrid editor:** Grid from switch; notes when DJ apps disagree on tempo (two apps agree, ours matches neither), bar 1 or a constant offset, each with a one-click fix.
+- **DJ apps:** Serato hot cues and saved loops read from the files (Serato Markers2, on GlideMix's clock); "Cue points from > Serato DJ"; Mixed In Key's database found on Windows.
+- **Preferences** redesigned: sidebar + search, one row per setting with an (i), changes apply at once, GlideMix accent.
+- **Main FX:** drag modules and VST/AU plug-ins to reorder (plug-in order saved with the project, one undo step per move).
+- **Mac:** own PortAudio build with the CoreAudio start/stop deadlock fixed.
+- **Speed:** big mixes load about twice as fast (242 songs 54 s -> 27.5 s).
+- **From Marc's requests:** tempo lane fix; lane clicks while playing can leave the playhead alone; several library songs dropped at once chain like Load to Project.
+
 ### v1.4.2 Beta · 29 Nov 2026
 - **Main FX tab** (for everyone, demo included): master effects (Filter, Echo, Reverb, Roll), Scene pad, BuildDrop modules (Isolate, Build/Drop, Release, Pads) with LATCH, VST3/AU modules with output stage, voice over with its own effects; REC writes moves that play back and export; x deletes one recorded line; pickers; sideways rack.
 - **Click-to-seek** anywhere in the lanes (waveform or empty space), also while playing, snapping to the painted lines; the hover guide shows where a click lands.
