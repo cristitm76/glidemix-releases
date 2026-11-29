@@ -66,6 +66,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.2: Main FX and tighter grids**
+- **Main FX**, a new tab for the whole mix: filter, echo, reverb, roll, a Scene pad, Isolate, Build/Drop, Release and Pads, your own VST3/AU plug-ins and a mic for voice over. Press REC and play: your moves go into the mix and the export. For everyone, the demo too.
+- **Click anywhere in the lanes** to move the playhead, also while the mix plays; it lands on the lines you see.
+- **Beat grid from**: GlideMix's own analysis (the default) or your DJ app: rekordbox, Serato, Lexicon, Traktor, Engine DJ, VirtualDJ or Mixed In Key. **Mixed In Key** joins the DJ apps in the Library (key, energy, grids, cue points, even from the music files alone); **cue points** come from your DJ app.
+- **One tempo level** for every grid (hip-hop, R&B and reggae at the half tempo DJs count); sections sit exactly on the bars; Serato grids from FLAC, M4A, AIFF and WAV; on small Windows PCs stretched songs now sit exactly on the beat.
+
 **New in 1.4.1: big mixes, fast**
 - **Delete many songs at once** without the wait: all 200 songs of a mix in under a second (it took over half a minute); Undo brings them back at once.
 - **Adding songs to a long mix** is about three times faster (20 songs onto 237 in 8 s instead of 26), and removing one closes the gap quickly.
@@ -426,15 +432,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
   <br><i>Broadcast live to Icecast or Shoutcast.</i>
 </p>
 
-## A look at something we're working on: Main FX
+## Main FX: effects for the whole mix
 
-A new tab for shaping the whole mix: effects on the master, a Scene pad, your own plug-ins, and a mic for voice over.
-
-It is in development and still a long way off. There is no date. It will come when it is polished, not before. It will be included for paid GlideMix users.
+A tab for shaping the whole mix: filter, echo, reverb, roll, a Scene pad, build and drop modules, your own plug-ins, and a mic for voice over. Press REC and play, and every move is written into the mix and the export. New in 1.4.2, for everyone.
 
 <p align="center">
   <img src="assets/sneak-rack.jpg" alt="An early look at the Main FX tab: filter, echo, reverb, Scene pad and voice over modules" width="100%">
-  <br><i>From a private test version, so everything you see may still change.</i>
+  <br><i>The Main FX tab.</i>
 </p>
 
 ## Download and install

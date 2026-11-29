@@ -8,6 +8,18 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.2 Beta · 29 Nov 2026
+- **Main FX tab** (for everyone, demo included): master effects (Filter, Echo, Reverb, Roll), Scene pad, BuildDrop modules (Isolate, Build/Drop, Release, Pads) with LATCH, VST3/AU modules with output stage, voice over with its own effects; REC writes moves that play back and export; x deletes one recorded line; pickers; sideways rack.
+- **Click-to-seek** anywhere in the lanes (waveform or empty space), also while playing, snapping to the painted lines; the hover guide shows where a click lands.
+- **Beat grid from** setting (default GlideMix's own analysis; rekordbox, Serato, Lexicon, Traktor, Engine DJ, VirtualDJ, Mixed In Key); one-time offer after updating to move songs on another app's grid to GlideMix's own; Load beat grid / tags from a DJ app.
+- **Mixed In Key** as a DJ app: database (key, energy, tempo, grid, cues, collections) or its GEOB frames in the files. **Cue points from the DJ app** by default (hand-placed cues first).
+- **Tempo level:** every app's grid on GlideMix's 98-196 BPM level with the app's beats kept; hip-hop, R&B, reggae and similar genres on 75-150.
+- **Sections** placed by number on the song's own grid (exact bars).
+- **Serato:** grids and tempo maps from FLAC, Ogg, M4A, AIFF and WAV; kept beat maps read again once so the 51 ms clock correction is right.
+- **Windows small PCs:** the finer time-stretch engine everywhere (stretched beats were 4-14 ms early with the faster one; 13 % of one core for four songs on a 2-core PC).
+- **First start:** Samples, Related and Main FX tabs open once the library is docked and are retried until open (a slow first start on Windows showed only two tabs).
+- **Tests:** project fixtures stamped with GlideMix's schema version, ripple test for GlideMix's gap closing, engine resampler cost check skipped on small machines: all suites pass.
+
 ### v1.4.1 Beta · 28 Nov 2026
 - **Deleting many songs:** the core removes several tracks first and sends one reload; the lanes and track headers drop the gone rows in blocks (scroll kept). Undo/redo of several tracks at once reload once too. 200 songs: delete 35 s -> 0.7 s, undo 10 s -> 0.4 s.
 - **Waveform overviews** (library and Project tab) reach the interface as one packed buffer instead of thousands of small objects: rebuilding the Project tab after a song was removed from a 200-song mix fell from 2-4 s to ~0.5 s (it was mostly garbage collection). Same picture.
