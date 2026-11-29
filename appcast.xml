@@ -6,6 +6,61 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.2</title>
+      <pubDate>Sun, 29 Nov 2026 11:52:34 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.2</link>
+      <sparkle:version>1.4.2</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.2</p>
+<h3>Main FX and tighter grids. A new tab of effects for the whole mix, and beat grids that land where the beats are,</h3>
+<p>whichever DJ app they come from.</p>
+<p>### Main FX, for everyone</p>
+<ul>
+<li><b>A new tab next to Music library and Project:</b> filter, echo, reverb, roll, a Scene pad, Isolate, Build/Drop,</li>
+</ul>
+<p>Release and Pads, your own VST3 and Audio Unit plug-ins, and a mic for voice over.</p>
+<ul>
+<li><b>Press REC and play:</b> every move is written into the mix, so you hear it again on playback and in the export.</li>
+</ul>
+<p>Delete one recorded line with its x.</p>
+<ul>
+<li><b>Included for everyone</b>, the demo too.</li>
+</ul>
+<p>### Beats, bars and phrases</p>
+<ul>
+<li><b>Click anywhere in the lanes</b> (a waveform or empty space) to move the playhead, also while the mix plays. It</li>
+</ul>
+<p>lands on the bar or beat lines you see.</p>
+<ul>
+<li><b>Beat grid from:</b> GlideMix&#x27;s own analysis (the default, measured the most accurate) or the DJ app you play out</li>
+</ul>
+<p>with: rekordbox, Serato, Lexicon, Traktor, Engine DJ, VirtualDJ or Mixed In Key. Preferences &gt; Music library &gt;</p>
+<p>Other DJ Apps, or right-click songs &gt; Analyze &gt; Beat grid from. After the update GlideMix offers once to move</p>
+<p>songs that carry another app&#x27;s grid to its own.</p>
+<ul>
+<li><b>Mixed In Key</b> joins the DJ apps in the Library: its key, energy, grids, cue points and collections, read from</li>
+</ul>
+<p>its database or from the tags it writes into your music files (no Mixed In Key needed on that computer).</p>
+<ul>
+<li><b>Cue points from your DJ app</b> by default (hand-placed cues first), else the cues made from the phrases.</li>
+<li><b>One tempo level for every grid:</b> 160 is 160 whether Mixed In Key said 80 or rekordbox 160. Hip-hop, R&amp;B,</li>
+</ul>
+<p>reggae and similar styles show at the half tempo DJs count (93, not 186).</p>
+<ul>
+<li><b>Sections</b> (the phrase ribbon) sit exactly on the bars of the song&#x27;s grid.</li>
+<li><b>Serato grids</b> are now read from FLAC, M4A, Ogg, AIFF and WAV files too, and older Serato beat maps are read</li>
+</ul>
+<p>again once, so they sit on the beat.</p>
+<p>### Windows</p>
+<ul>
+<li><b>Small PCs</b> (4 threads or fewer) now use the same high-quality time-stretching as everyone else: stretched</li>
+</ul>
+<p>songs sit exactly on the beat (they could be up to 14 ms early).</p>
+<h3>Thank you, Marc Mont, for your help and support.</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.2/GlideMix-Beta-v1.4.2.dmg" sparkle:edSignature="NTnIMQQgIHt+DBsjFUTvefHUfNlNdZNamoBgIntm7yCJ+WTDLvsBjkBvc8KoWfRYhYyvFidYhMNEZ0RZ4n+gCQ==" length="515718748" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.1</title>
       <pubDate>Sat, 28 Nov 2026 22:11:18 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.1</link>
