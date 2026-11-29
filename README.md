@@ -495,3 +495,9 @@ Every release lists its changes on the [Releases](../../releases) page, and the 
 GlideMix is built on [Audacity](https://www.audacityteam.org/) (GPL v3).
 It works with **rekordbox** and **Lexicon** libraries (read-only). rekordbox is a trademark of AlphaTheta Corporation; Lexicon is a product of Lexicon DJ. GlideMix is not affiliated with or endorsed by them.
 This repository holds the installers, the source code archives and the release notes.
+
+## Licence and security
+
+GlideMix Studio is free software under the [GNU General Public License v3](LICENSE); the full source code is attached to every release.
+The name "GlideMix" and the GlideMix logo are not covered by the GPL: a build you share must use another name and icon.
+Found a security problem? See [SECURITY.md](SECURITY.md) -- please don't post it publicly.
