@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.4 Beta · 30 Nov 2026
+- **Consolidation:** a full review of the app; the bugs it found fixed (shortcuts, undo and redo, menus, start-up and more).
+- **Clean-up under the hood:** old unused code removed, a quicker start.
+- **Mac:** macOS 13 or later.
+
 ### v1.4.3 Beta · 30 Nov 2026
 - **On the beat:** with SYNC on, dragged songs keep their beats on the project's beats (Snap off: whole beats; Snap on: the Snap unit in whole beats; anchor links re-locked); "… ms off the beat" in the song header with Put on the beat (also clip menu > Beat grid). Cmd/Ctrl-drag stays free.
 - **Match / Related:** candidates judged in the key they will sound in with Keylock off; energy direction Any / Hold / Lift (+2 key allowed) / Calm down; safe keys first in Related.

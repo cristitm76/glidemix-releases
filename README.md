@@ -66,6 +66,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.4: consolidation, a cleaner, steadier GlideMix**
+- **Fixes the bugs in the app** found in a full review: shortcuts, undo and redo, menus, start-up and more.
+- **A big clean-up under the hood:** old unused code removed, a quicker start.
+- **Mac:** macOS 13 or later.
+
 **New in 1.4.3: songs that stay on the beat, smarter key matching**
 - **SYNC keeps every song on the beat**: dragged songs move by whole beats (Snap off) or lock to the Snap grid; a song off the beat shows "120 ms off the beat" in its header, and one click fixes it.
 - **The next song, by energy**: Match and Related can hold the energy, lift it or calm it down, list safe keys first, and with Keylock off judge keys as they will really sound at the mix's tempo.
