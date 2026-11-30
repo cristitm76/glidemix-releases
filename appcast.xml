@@ -6,6 +6,23 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.4</title>
+      <pubDate>Mon, 30 Nov 2026 08:39:27 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.4</link>
+      <sparkle:version>1.4.4</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.4</p>
+<h3>Consolidation: a cleaner, steadier GlideMix. This update is about the app itself: a full review, the bugs it</h3>
+<p>found fixed, and a big clean-up under the hood.</p>
+<ul>
+<li><b>Fixes the bugs in the app</b> found in that review -- shortcuts, undo and redo, menus, start-up and more.</li>
+<li><b>A big clean-up under the hood:</b> old unused code removed, a quicker start.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.4/GlideMix-Beta-v1.4.4.dmg" sparkle:edSignature="7k5ke7EK/1lRJtQgS+Q+0R2pT4v1ibSUHT+mHR76iRmyHz5EC4WR+Y6388zczCiiHLN3mMvg3mtIKb1pMYqsCg==" length="523025352" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.3</title>
       <pubDate>Sun, 29 Nov 2026 21:28:46 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.3</link>
