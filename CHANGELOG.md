@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.5 Beta · 30 Nov 2026
+- **DJ effect windows:** every DJ effect in the GlideMix mixer look with a screen of its own; new DJ Filter, DJ Echo, Chorus and Limiter; BuildDrop and LiftLab by GlideMix Studio as DJ effects.
+- **Master row:** the mix as one sharp waveform, the Master effects' lines edited like a song's (bends, S-curves, Set value), an eye to hide the line, the beat grid through See-through.
+- **Knobs follow automation** (DJ effects, VST3, Audio Units) while playing, and show the line's value at the playhead when stopped; turning a knob by hand overrides its line until Re-enable. Effect lines read 0-100 % of the knob's range.
+- **Playback on big mixes:** the 1.4.4 stutter of playhead and meters on mixes with many songs and band lines is fixed (UI thread 91 % -> 18 % busy on a 105-song test mix). Windows About no longer says "dev build" (release-mode build).
+- **While playing:** lane click can mark the spot (option, also in the ruler menu); Shift+S / Shift+M on the song under the mouse; Duplicate lands under its song; undo fix for track changes. Thanks to Marcel Moch (Marc Mont) for the reports and patches.
+
 ### v1.4.4 Beta · 30 Nov 2026
 - **Consolidation:** a full review of the app; the bugs it found fixed (shortcuts, undo and redo, menus, start-up and more).
 - **Clean-up under the hood:** old unused code removed, a quicker start.
