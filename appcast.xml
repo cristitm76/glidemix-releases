@@ -6,6 +6,29 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.5</title>
+      <pubDate>Mon, 30 Nov 2026 22:41:25 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.5</link>
+      <sparkle:version>1.4.5</sparkle:version>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.5</p>
+<h3>New DJ effects, a Master row, and knobs that follow your automation.</h3>
+<ul>
+<li><b>DJ effects with windows of their own:</b> big knobs, lit buttons and a screen that shows what each effect does. New: DJ Filter, DJ Echo, Chorus and Limiter.</li>
+<li><b>BuildDrop and LiftLab by GlideMix Studio</b> are now DJ effects: build-ups, drops, drum pads and risers that follow the mix&#x27;s tempo.</li>
+<li><b>Master row:</b> add an effect to the Master and the whole mix shows as one waveform under your tracks, with the Master effects&#x27; lines to draw and bend.</li>
+<li><b>Knobs follow their automation:</b> while a line plays, the knob in the effect&#x27;s window turns with it (DJ effects, VST3 and Audio Units), and it stays there when you stop.</li>
+<li><b>Editing while the music plays:</b> a click in a lane can mark the spot instead of jumping; Shift+S / Shift+M solo or mute the song under the mouse; Duplicate puts the copy right under its song.</li>
+<li><b>Big mixes play smoothly again:</b> since 1.4.4 the playhead and meters could stutter on mixes with many songs and EQ lines. Fixed (thanks to Marcel&#x27;s exact diagnosis).</li>
+<li><b>Windows:</b> About shows the plain version, no more &quot;dev build&quot;.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>
+<p>### Thank you, Marcel</p>
+<p>This release owes a lot to <b>Marcel Moch</b> (Marc Mont on our Discord). With sharp eyes and trademark German precision, Marcel catches what everyone else misses, usually showing up with exact steps, clear findings and a ready fix in hand. Many improvements in this version started with his reports and patches. Thank you, Marcel, for your time, care and expertise. He is now listed under &quot;GlideMix collaborators&quot; in About &gt; Credits.</p>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.5/GlideMix-Beta-v1.4.5.dmg" sparkle:edSignature="gQ7zDg5cVnWOGzAPZLFa2ZTvyIPXqzjl3VgrnDw1Jz28Dkx4B5Qtqd3T7Yste0bmlv0Co2ZcyhfOAAkL2OIKAw==" length="524631723" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.4</title>
       <pubDate>Mon, 30 Nov 2026 08:39:27 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.4</link>
