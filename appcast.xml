@@ -6,6 +6,27 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.6</title>
+      <pubDate>Tue, 01 Dec 2026 07:41:31 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.6</link>
+      <sparkle:version>1.4.6</sparkle:version>
+      <sparkle:shortVersionString>1.4.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.6</p>
+<h3>Smooth playback on big mixes, faster drops, and no crash on Quit.</h3>
+<ul>
+<li><b>Big mixes play smoothly:</b> the Master row no longer redraws the whole mix after every edit, mute or volume change (on a 6-hour mix that took the whole computer for a minute and a half, and the playhead jumped). It now draws only the part you see, in the background at low priority, and after an edit only the stretch that changed.</li>
+<li><b>No dropouts:</b> the songs&#x27; audio is read before it is needed, and the sound runs ahead of everything else on the computer. Songs being prepared in the background no longer get in the way while the mix plays.</li>
+<li><b>Drag many songs onto the timeline:</b> they now go in like Load to Project, with the &quot;Building your mix&quot; window and Cancel, about three times faster (105 songs in under 10 seconds). They still start where you drop them, each on its own track (on the lanes in the Legendary workspace).</li>
+<li><b>The view after loading songs</b> shows the first songs you loaded, not some other place in the mix.</li>
+<li><b>Master row:</b> shown while the Master has a plug-in; its eye hides or shows the Master lane, and the new <b>Master</b> button in the toolbar hides the whole row to give the space to your songs (13-inch screens).</li>
+<li><b>Match, Related and Sounds like</b> no longer redo the whole list five times a second during tempo glides.</li>
+<li><b>No crash on Quit</b> while the Master row was drawing.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.6/GlideMix-Beta-v1.4.6.dmg" sparkle:edSignature="rdDazhYltjbKCyW9tWTCc2+re+hJzAIEoISafHR06t8MvCz9EB5zbGkAk8n/kWXTwnP8lmDsK5xSG81GbFbABg==" length="521375105" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.5</title>
       <pubDate>Mon, 30 Nov 2026 22:41:25 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.5</link>
