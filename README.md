@@ -66,6 +66,14 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.6: smooth playback on big mixes, faster drops, no crash on Quit**
+- **Big mixes play smoothly:** the Master row draws only the part you see, in the background, and after an edit only what changed (it used to redraw the whole mix after every edit, and the playhead jumped).
+- **No dropouts:** the songs' audio is read before it is needed and the sound runs ahead of everything else on the computer.
+- **Drag many songs onto the timeline:** they go in like Load to Project, with progress and Cancel, about three times faster.
+- **The view after loading** shows the songs you loaded.
+- **Master row:** shown while the Master has a plug-in; its eye hides the lane, and a new **Master** button in the toolbar hides the whole row on small screens.
+- **No crash on Quit** while the Master row was drawing.
+
 **New in 1.4.5: DJ effects with their own windows, a Master row, knobs that follow automation**
 - **DJ effects with windows of their own:** big knobs, lit buttons and a screen that shows what each effect does. New: DJ Filter, DJ Echo, Chorus and Limiter.
 - **BuildDrop and LiftLab by GlideMix Studio** as DJ effects: build-ups, drops, drum pads and risers that follow the mix's tempo.

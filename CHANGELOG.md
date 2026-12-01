@@ -8,6 +8,12 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.6 Beta · 1 Dec 2026
+- **Playback on big mixes:** the Master row no longer redraws the whole mix after every edit, mute or volume change (a 6-hour mix took all cores for ~90 s, even with the row hidden, and the playhead jumped); it draws 30 s pieces in view on one low-priority thread, only those an edit changed. Match / Related no longer recompute the list during tempo glides; edits no longer lock the effect engine.
+- **No dropouts:** the songs' audio is read ahead in the background (the next block of every playing song, the first blocks of songs about to start); the render thread runs at audio priority and song decoders at low priority while playing. On a 105-song test mix: 0 dropouts, slowest block 4 ms.
+- **Drops of many songs** go in like Load to Project ("Building your mix", Cancel; 105 songs ~9 s instead of ~30 s), chained from the drop point; the view after a load shows the songs it placed.
+- **Master row:** only while the Master has a plug-in; the eye hides the lane; toolbar "Master" button hides the whole row (small screens). No crash when quitting while it draws.
+
 ### v1.4.5 Beta · 30 Nov 2026
 - **DJ effect windows:** every DJ effect in the GlideMix mixer look with a screen of its own; new DJ Filter, DJ Echo, Chorus and Limiter; BuildDrop and LiftLab by GlideMix Studio as DJ effects.
 - **Master row:** the mix as one sharp waveform, the Master effects' lines edited like a song's (bends, S-curves, Set value), an eye to hide the line, the beat grid through See-through.
