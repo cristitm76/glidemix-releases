@@ -6,6 +6,24 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.8</title>
+      <pubDate>Wed, 02 Dec 2026 18:39:42 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.8</link>
+      <sparkle:version>1.4.8</sparkle:version>
+      <sparkle:shortVersionString>1.4.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.8</p>
+<h3>Talk over your mix live, stems that show themselves, and shortcuts that warn you.</h3>
+<ul>
+<li><b>Voice Over MIC during Perform:</b> press MIC on the Main FX tab while you perform and your voice goes straight out of the audience outputs, a few milliseconds behind the mic (1 to 13 ms in our tests), while the music dips by the MUSIC knob. Each take is saved on the Voice Over track at the moment you spoke, and stopping Perform ends it. HEAR and the limiter work as before.</li>
+<li><b>Stems show their own waveform:</b> in the Legendary workspace the Drums, Bass, Vocals and Other lanes draw their own audio instead of the whole song&#x27;s.</li>
+<li><b>Shortcuts warn you:</b> giving a key that another command already uses now always asks first. Before, Shift+S on Snapping quietly took over &quot;Solo the song under the mouse&quot; (thanks to Marcel). &quot;Reset to default&quot; keeps keys that two commands share on purpose, like Shift+Left.</li>
+<li><b>Did you know?</b> &quot;Sounds like&quot; scores a 38,500-song library against the selected song in about 15 milliseconds on our Mac.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.8/GlideMix-Beta-v1.4.8.dmg" sparkle:edSignature="ZvpRa5Emd1N0OWMHU+gwuI197NhlNKIKRIsj/NXjJQD0DSNF/JN8jKD87DF/gMuPXbD54804DSbtT955KbVSAQ==" length="522079178" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.7</title>
       <pubDate>Wed, 02 Dec 2026 11:50:05 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.7</link>
