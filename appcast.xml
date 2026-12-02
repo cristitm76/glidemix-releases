@@ -6,6 +6,28 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.7</title>
+      <pubDate>Wed, 02 Dec 2026 11:50:05 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.7</link>
+      <sparkle:version>1.4.7</sparkle:version>
+      <sparkle:shortVersionString>1.4.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.7</p>
+<h3>Change effects while the music plays, an export that checks itself, and a library that keeps up.</h3>
+<ul>
+<li><b>Effects while the mix plays:</b> add, replace or remove an effect, or switch one on or off, on a song, a stem or the Master, while the mix plays. The change fades in over 10 milliseconds: no click, no gap. The power button of a whole effect list fades the same way, and Master effects that are on now light up purple like a song&#x27;s.</li>
+<li><b>Every export is checked:</b> while it exports, GlideMix listens to the whole mix for dropouts and broken samples, and the &quot;Export finished&quot; message says what it found (with the time to listen to, if anything). &quot;Check the saved file&quot; (on by default) reads the file back and compares it with the mix.</li>
+<li><b>Analysis stays out of your way:</b> while the mix plays it analyses two songs at a time, so playback stays clean. Analyze or Reanalyze on a whole big library no longer freezes the window (we test with 38,000 songs). Small Windows PCs no longer stutter while songs are analysed.</li>
+<li><b>Lexicon DJ users:</b> GlideMix finds a song in Lexicon about 100 times faster: Beat grid from Lexicon DJ on 38,000 songs takes about 12 seconds on our Mac, and opening a 105-song mix no longer waits on Lexicon (3.6 s became under 1 s).</li>
+<li><b>Quicker:</b> a double-clicked song or one song dragged onto the timeline goes in at once; switching workspace takes about 0.6 s instead of 1 s and keeps the library&#x27;s search, scroll and selection; Beat grid from (any DJ app) on many songs no longer freezes the window while it saves; an effect&#x27;s window opens about 0.1 s sooner.</li>
+<li><b>Shift+S and Shift+M</b> (solo, mute the song under the mouse) work everywhere, also right after you typed or clicked in the library.</li>
+<li><b>Fixed:</b> changing an effect while the mix is paused no longer freezes GlideMix; a narrow Tracks column (or the effects panel open beside it) fits its buttons and knobs instead of running under the meters; undo after duplicating or deleting a track in the middle no longer reloads every track (thanks to Marcel).</li>
+<li><b>Did you know?</b> GlideMix exports a 6-hour mix of 105 songs in about 9 minutes on our Mac, around 40 times faster than real time, through its true-peak limiter.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.7/GlideMix-Beta-v1.4.7.dmg" sparkle:edSignature="iHUM66j1VHpcp+UnxOABiHJuK7dwfKrodGwZfGewICljqC5Po0hmK0fCXNK5wb/RuRUw+s2xK3bKYyCwnJ4iDw==" length="520761257" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.6</title>
       <pubDate>Tue, 01 Dec 2026 07:41:31 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.6</link>
@@ -122,7 +144,7 @@
 </ul>
 <p>several songs dropped from the library at once chain like Load to Project; a tempo lane fix.</p>
 <h3>Thank you, Marc Mont, for your help and support.</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.3/GlideMix-Beta-v1.4.3.dmg" sparkle:edSignature="ouwKBOWM/q/R+tI21eJSEiVAenyXvWqgE+KUlpNpbFoe1wtDNndiAOMdZyAI44d+f0Vq+2q2sl1V+vNEBU4aDw==" length="523450979" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.3/GlideMix-Beta-v1.4.3.dmg" length="523450979" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.2</title>
@@ -177,7 +199,7 @@
 </ul>
 <p>songs sit exactly on the beat (they could be up to 14 ms early).</p>
 <h3>Thank you, Marc Mont, for your help and support.</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.2/GlideMix-Beta-v1.4.2.dmg" sparkle:edSignature="NTnIMQQgIHt+DBsjFUTvefHUfNlNdZNamoBgIntm7yCJ+WTDLvsBjkBvc8KoWfRYhYyvFidYhMNEZ0RZ4n+gCQ==" length="515718748" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.2/GlideMix-Beta-v1.4.2.dmg" length="515718748" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.1</title>
@@ -210,7 +232,7 @@
 <li><b>Legendary:</b> Load to offers 2, 4, 6 or 8 lanes, the same choices as its Lanes button (10 gave 8).</li>
 </ul>
 <h3>Thank you, Marc Mont, for your help and support.</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.1/GlideMix-Beta-v1.4.1.dmg" sparkle:edSignature="orNWLO/pfTixoxxFZ5fE6QOr9dquax0ysvVB/tREk1Ypu3epywCu+fea+5juz+BsxwEr+7fKU0yk2nt+uAGoBA==" length="522662781" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.1/GlideMix-Beta-v1.4.1.dmg" length="522662781" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.0</title>
@@ -276,7 +298,7 @@
 </ul>
 <h3>A big thank-you to Marc Mont for his help and support, including the number-key ratings and the transition</h3>
 <p>fixes in this update.</p>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.0/GlideMix-Beta-v1.4.0.dmg" sparkle:edSignature="g+/scvTxfzyJIV190WmKv9M6rTXE8kpCJZf+9mwSSo45TraqCjhwAV4/9U19uAwNk7/alczf4gpIBaCMAcLjBw==" length="520479588" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.0/GlideMix-Beta-v1.4.0.dmg" length="520479588" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.14</title>
@@ -302,7 +324,7 @@
 <li>Deleting a piece of a song no longer moves the other songs. Only deleting a whole song closes its gap.</li>
 <li>Undo (Cmd+Z / Ctrl+Z) keeps your zoom and scroll. A click in the History panel still shows that step where it happened.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.14/GlideMix-Beta-v1.3.14.dmg" sparkle:edSignature="wZepofxU7UyuXgEg2C/VqAxCr7LJDet1EkMIBvM9Y4bHkLbHyzCU7p2hX3A83Fnwatp8HkiceU8GK0tKwrJNBg==" length="522572328" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.14/GlideMix-Beta-v1.3.14.dmg" length="522572328" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.13</title>
@@ -338,7 +360,7 @@
 <li>Exported tracklists time each song where it really comes in (after a muted intro); disabled clips are left out.</li>
 <li>Stars set in the Related tab show at once.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.13/GlideMix-Beta-v1.3.13.dmg" sparkle:edSignature="gs/mRLBxOauhBPywLJAf0Uf3h2zuA3ilPhOSPhEhd798ez+qcu9I0QRXfqQdUhCjp41Ru1LUyf99J7rBLbTrDw==" length="525677917" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.13/GlideMix-Beta-v1.3.13.dmg" length="525677917" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.12</title>
@@ -354,7 +376,7 @@
 <li><b>The note about text expanders waits its turn.</b> It now appears after Getting started is closed, not on top of it.</li>
 <li><b>&quot;Library scan finished&quot; shows once</b> after you add a folder, not twice.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.12/GlideMix-Beta-v1.3.12.dmg" sparkle:edSignature="R1JysRK8Kq+pNkbEh+YSbVAu1yR+UYFiFbyfjysp0uC+XMJ8LkL860UhwWnnjZt9T4bUdT84LDp4KVH21em9Ag==" length="525166207" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.12/GlideMix-Beta-v1.3.12.dmg" length="525166207" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.11</title>
@@ -371,7 +393,7 @@
 <li>Every volume point stays visible, also one on a flat stretch, so you can always grab it again.</li>
 <li>The keys <b>B</b>, <b>M</b>, <b>T</b>, <b>C</b> and <b>V</b> work as before.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.11/GlideMix-Beta-v1.3.11.dmg" sparkle:edSignature="KF5OuQzM0Ewx4GjzMe7ffuFa6n1Aa091JEh7e+ZMk8tDwt9RMkPGoRALUzjQC29bJH8W3vud2z30WOeNLw3nCg==" length="520655720" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.11/GlideMix-Beta-v1.3.11.dmg" length="520655720" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.10</title>
@@ -390,7 +412,7 @@
 <li><b>Fixed:</b> Delete on a song&#x27;s header could quit GlideMix, or take two songs at once.</li>
 <li>New songs open a little taller, so the knob names are never cut off.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.10/GlideMix-Beta-v1.3.10.dmg" sparkle:edSignature="PS0ZmPWPNYvOqqIS2kS/FvSsVi0RRt7Zp/PBmUidnLdl1+slzC/h9cfgE1ZYVWj9Q1gBwb5moFLxbJYk2oTeBw==" length="523752235" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.10/GlideMix-Beta-v1.3.10.dmg" length="523752235" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.9</title>
@@ -407,7 +429,7 @@
 <li><b>HIGH is blue</b> now, so it never looks like the lime volume line.</li>
 <li>With the effects panel open, the song header keeps every button visible.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.9/GlideMix-Beta-v1.3.9.dmg" sparkle:edSignature="yqQU1egCY9EPBF63U7fnKknf1nBdKeWfbxiAy7xMvtvmx5EZ8Jx0q9vlicog+ik2GUVQ1kZixQtEv+AUsJcrAg==" length="524215756" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.9/GlideMix-Beta-v1.3.9.dmg" length="524215756" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.8</title>
@@ -424,7 +446,7 @@
 <li><b>Honest keys with Keylock off.</b> A song sped up 6 % sounds about a semitone higher; the key on the clip, the key colours, the harmonic flow and Match key now count that.</li>
 <li><b>Beat window, smoother.</b> The loop no longer crackles at its end, and choosing a new pattern, pressing Random or clicking steps while it plays takes over at the end of the current loop, in time, without stopping. No more Stop and Play.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.8/GlideMix-Beta-v1.3.8.dmg" sparkle:edSignature="mRRKKu1o2BjafgUJ4eFA0DLWkT1san0a2AFp7xS4sRkll1XQqbDQdsvkUhRZ2XHcviuJ5RXX0Enwk1RMDqdgDw==" length="523551484" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.8/GlideMix-Beta-v1.3.8.dmg" length="523551484" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.7</title>
@@ -443,7 +465,7 @@
 <li>The rest of a song after a Cmd+D loop inside a transition no longer shows an extra BEATMATCH pill or counts as another song.</li>
 <li>A hidden sample line stays hidden when you zoom the lanes vertically.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.7/GlideMix-Beta-v1.3.7.dmg" sparkle:edSignature="G37uPNcAd9IEL/e0pltxic7zvxyLyPajWdTvk1L636ZDhe3tzSf6W7EQx9NtOlOyN1OP0oq0tFbK31VzrKxzAg==" length="522694379" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.7/GlideMix-Beta-v1.3.7.dmg" length="522694379" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.6</title>
@@ -459,7 +481,7 @@
 <li><b>Your toolbar, your way.</b> Right-click any toolbar button and choose <b>Remove from Toolbar</b>. <b>Customize Toolbar</b> now shows every button, so you can put back anything you removed, anywhere, in any order, or start from an <b>empty toolbar</b> and drag in only what you use.</li>
 <li><b>Stems engine on Windows:</b> the install no longer stops on a folder link left by an earlier install (thanks for the detailed report!).</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.6/GlideMix-Beta-v1.3.6.dmg" sparkle:edSignature="KHZODvIkmhg2cxpKtybK3BRgMQlQ0RGtEviJUl5AFCqAra6ykGCB/lOLGgWSvdM47GGmDeljM4IfrukpeAf7Cw==" length="519378310" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.6/GlideMix-Beta-v1.3.6.dmg" length="519378310" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.5</title>
@@ -476,7 +498,7 @@
 <li><b>Samples stay on their sample line</b> when you drag them: they no longer jump to the song row below or onto a new row.</li>
 <li><b>Reverse on many clips:</b> no error per clip any more, <b>Cancel</b> stops at once and undoes what was done, and with 4 or more whole songs selected it asks first (each song takes about 3 seconds).</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.5/GlideMix-Beta-v1.3.5.dmg" sparkle:edSignature="eRs2x8Fp801s3M+iWUhuBvQPoYyo//4aLX+BIy9LMBoqoH+LeXHo12JPmPzPCFGSsaoTaZRY+m/hAwbKNLCjBg==" length="521654515" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.5/GlideMix-Beta-v1.3.5.dmg" length="521654515" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.4</title>
@@ -492,7 +514,7 @@
 <li><b>Double-time songs: your choice.</b> A song matched double- or half-time (a 125 BPM song in a 174 BPM drum &amp; bass set) no longer turns <b>Follow tracks</b> on by itself. It plays on every other beat at the mix tempo; <b>Follow tracks</b> blinks for a few seconds and the bottom bar tells you that Follow tracks plays it at its own tempo. Other big tempo jumps still turn it on as before.</li>
 <li><b>The DJ clock makes room for your project&#x27;s name</b> at big interface sizes and on narrow screens: the least needed readouts step aside before the clock reaches the tab.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.4/GlideMix-Beta-v1.3.4.dmg" sparkle:edSignature="n+Ft8HuSHQJ7LUIhgL6WHMrDkgxYK7F5mgMRqy2PhBrpkcDR0X5iWZuOmJS9pVqHs8feufRRamu5OD/gam6oAg==" length="521424467" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.4/GlideMix-Beta-v1.3.4.dmg" length="521424467" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.3</title>
@@ -509,7 +531,7 @@
 <li><b>No more lag after a beatgrid edit.</b> Only the edited songs are re-read, not the whole library.</li>
 <li><b>Adjust BPM reaches your project.</b> Doubling or halving a song&#x27;s BPM in the library now updates that song&#x27;s beatgrid in the open project right away.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.3/GlideMix-Beta-v1.3.3.dmg" sparkle:edSignature="hBuzBmyv8z8voRYexnyGv3TnI1C+uHDHC9qS5BEVpioqWi6MrH0ZmvPkWsY4h5DZG7NURk6e3jEHQp8EurFuDg==" length="519970357" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.3/GlideMix-Beta-v1.3.3.dmg" length="519970357" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.2</title>
@@ -527,7 +549,7 @@
 <li><b>A steady DJ clock.</b> The readouts no longer wobble left and right while they count: every digit is equally wide and each readout keeps its width while a song plays. The bottom bar too.</li>
 <li>The stems engine installs with a tested, fixed set of tools, so a change on the download side can&#x27;t break it.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.2/GlideMix-Beta-v1.3.2.dmg" sparkle:edSignature="g5YGKYo735dAU8scIBIBT5L6Nm/G+X4zeYYEFzQU305SIYvdkSniBnGZoSh6iQgYei3XwQyHMySQBRqDpUKKAw==" length="523389422" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.2/GlideMix-Beta-v1.3.2.dmg" length="523389422" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.1</title>
@@ -547,7 +569,7 @@
 <li><b>No more lost transition names</b> on save, even when a song&#x27;s IN sits deep inside the one before.</li>
 <li>The DJ clock fits the header at any size: the least needed readouts step aside when space runs out. &quot;1 bar left&quot;, not &quot;1 bars&quot;.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.1/GlideMix-Beta-v1.3.1.dmg" sparkle:edSignature="+Zwcz4jiEF+0qtDOeySZf20LGX6de17/hxKiKmYzPhL92aaYHnIaMj35ZTwt9mHCvKD8VzI1T18CmOWGHvUHDg==" length="522275320" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.1/GlideMix-Beta-v1.3.1.dmg" length="522275320" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.3.0</title>
@@ -567,7 +589,7 @@
 <li><b>Reanalyze</b> in the library (plain, constant BPM or variable BPM) uses GlideMix&#x27;s own grid instead of your other apps&#x27;.</li>
 <li>Tighter grids from rekordbox and Lexicon on MP3s, a fix for a crash when zooming in, and Show in Explorer on Windows.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.0/GlideMix-Beta-v1.3.0.dmg" sparkle:edSignature="uD8n4x7gtc4P4M4Ht3CiFLTQ9LsQ/3qqc/xhCx9+KPOEqbhuYLUGRmP2MjkePWIeMUNhh8R0x4LAH3+GFS+ZBw==" length="520634372" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.3.0/GlideMix-Beta-v1.3.0.dmg" length="520634372" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.2.9</title>
@@ -586,7 +608,7 @@
 <li><b>Right-click a sample or a song</b> on the timeline: Show similar sounds, Add compatible sound (a loop in a key that fits), View pack, Resample, Send to Beat, Create variations (reversed, chopped, stutter, dark), Split into stems, Show in Finder, Export audio, Consolidate, and Disable (the clip stays, but plays and exports silent).</li>
 <li><b>Library columns.</b> Every Lexicon column is here now - Remixer, Mix, Label, Producer, Lyricist, Extra 1/2, Danceability, Popularity, Happiness, Date Modified - plus the file&#x27;s own Modified / Created date and Size on the drive. Right-click the header to pick them.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.2.9/GlideMix-Beta-v1.2.9.dmg" sparkle:edSignature="/KNxNh06SgnVeYdEh26VQasz7b+/T/n7+FDKeMzh0L2iB9ET/A3jwV/1k/r5ycSPR1D7JyDllppzrNL6g6MMDA==" length="517466174" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.2.9/GlideMix-Beta-v1.2.9.dmg" length="517466174" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.2.8</title>
