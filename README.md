@@ -66,6 +66,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.8: talk over your mix live, stems that show themselves, shortcuts that warn you**
+- **Voice Over MIC during Perform:** press MIC on the Main FX tab while you perform and your voice goes out of the audience outputs 1 to 13 ms behind the mic (in our tests), with the music dipped by the MUSIC knob. Each take lands on the Voice Over track where you spoke.
+- **Stems show their own waveform** in the Legendary workspace (Drums, Bass, Vocals and Other).
+- **Shortcuts warn you:** a key that another command already uses now always asks first (thanks to Marcel); Reset to default keeps keys two commands share on purpose, like Shift+Left.
+- **Did you know?** "Sounds like" scores a 38,500-song library against the selected song in about 15 ms on our Mac.
+
 **New in 1.4.7: effects while the music plays, an export that checks itself, a library that keeps up**
 - **Effects while the mix plays:** add, replace, remove or switch an effect on or off on a song, a stem or the Master; it fades in over 10 ms, no click, no gap. Master effects that are on light up purple.
 - **Every export is checked** for dropouts and broken samples; "Check the saved file" reads the file back and compares it with the mix.

@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.8 Beta · 2 Dec 2026
+- **Voice Over MIC during Perform:** the mic now works while performing; the voice goes to the audience outputs (1-13 ms behind the mic in tests) with the music ducked by the MUSIC knob; takes are placed on the Voice Over track at the moment spoken; stopping Perform ends the take. The mic stream now closes off the main thread (stopping Perform used to hold the screen ~100 ms).
+- **Stems in Legendary:** stem lanes draw their own audio instead of the whole song's analysis.
+- **Shortcuts:** a project-wide key now counts as a clash with a focused / not-focused one, so the editor always warns (Shift+S on Snapping silently took over Solo under the mouse; thanks to Marcel); Reset to default keeps keys that two defaults share on purpose (Shift+Left/Right, Ctrl+Shift+Left/Right).
+
 ### v1.4.7 Beta · 2 Dec 2026
 - **Effects while playing:** add / replace / remove / bypass on a song, stem or the Master during playback with a 10 ms crossfade (also the whole-list power button); Master effects that are on light up purple.
 - **Export check:** the render is scanned for dropouts and broken samples; optional read-back of the saved file compared with the mix ("Check the saved file", on by default).
