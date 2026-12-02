@@ -66,6 +66,15 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.7: effects while the music plays, an export that checks itself, a library that keeps up**
+- **Effects while the mix plays:** add, replace, remove or switch an effect on or off on a song, a stem or the Master; it fades in over 10 ms, no click, no gap. Master effects that are on light up purple.
+- **Every export is checked** for dropouts and broken samples; "Check the saved file" reads the file back and compares it with the mix.
+- **Analysis stays out of your way:** two songs at a time while the mix plays; Analyze on a 38,000-song library no longer freezes the window; Lexicon DJ lookups about 100 times faster.
+- **Quicker:** a double-clicked or dragged song goes in at once; switching workspace takes about 0.6 s instead of 1 s; effect windows open about 0.1 s sooner.
+- **Shift+S / Shift+M** work everywhere, also right after typing in the library.
+- **Fixed:** no freeze when you change an effect while the mix is paused; a narrow Tracks column fits its buttons and knobs; undo in the middle of the track list no longer reloads every track (thanks to Marcel).
+- **Did you know?** GlideMix exports a 6-hour, 105-song mix in about 9 minutes on our Mac, around 40 times real time, through its true-peak limiter.
+
 **New in 1.4.6: smooth playback on big mixes, faster drops, no crash on Quit**
 - **Big mixes play smoothly:** the Master row draws only the part you see, in the background, and after an edit only what changed (it used to redraw the whole mix after every edit, and the playhead jumped).
 - **No dropouts:** the songs' audio is read before it is needed and the sound runs ahead of everything else on the computer.

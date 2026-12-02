@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.7 Beta · 2 Dec 2026
+- **Effects while playing:** add / replace / remove / bypass on a song, stem or the Master during playback with a 10 ms crossfade (also the whole-list power button); Master effects that are on light up purple.
+- **Export check:** the render is scanned for dropouts and broken samples; optional read-back of the saved file compared with the mix ("Check the saved file", on by default).
+- **Library:** analysis runs two songs at a time while playing; whole-library Analyze / Reanalyze on 38,000 songs no longer blocks the window; Lexicon DJ lookups via a shared index (~100x; 105-song mix open 3.6 s -> under 1 s); Beat grid from (any DJ app) saves without freezing (47 s -> 0.1 s on a small Windows PC); the busy dot blinks instead of pulsing (whole-window redraws).
+- **Speed:** double-click / single library drop goes in at once; workspace switch ~0.6 s instead of 1 s and keeps the library state; effect windows open ~100 ms sooner (KDDockWidgets activation filter).
+- **Fixes:** no freeze when an effect changes while paused (settings flush waits at most 100 ms); narrow track header and Master row fit their controls; Shift+S / Shift+M after typing in the library; undo after duplicate / delete in the middle no longer reloads every track (thanks to Marcel); "slow UI event" lines in the log.
+
 ### v1.4.6 Beta · 1 Dec 2026
 - **Playback on big mixes:** the Master row no longer redraws the whole mix after every edit, mute or volume change (a 6-hour mix took all cores for ~90 s, even with the row hidden, and the playhead jumped); it draws 30 s pieces in view on one low-priority thread, only those an edit changed. Match / Related no longer recompute the list during tempo glides; edits no longer lock the effect engine.
 - **No dropouts:** the songs' audio is read ahead in the background (the next block of every playing song, the first blocks of songs about to start); the render thread runs at audio priority and song decoders at low priority while playing. On a 105-song test mix: 0 dropouts, slowest block 4 ms.
