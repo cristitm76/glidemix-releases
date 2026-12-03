@@ -66,6 +66,15 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.10: undo every effect change, and a timeline that zooms where you look**
+- **Every effect change is its own undo step:** a knob, a typed value, a preset, the power button, adding or removing an effect. Undo puts back exactly that change, and the effect window stays open.
+- **Redo of an added effect no longer crashes:** undo past an effect you added, then redo, and its knobs work again.
+- **The first song fits the screen:** drop the first song on an empty timeline and you see all of it, from bar 1.
+- **Zoom keeps the playhead still:** buttons, Cmd/Ctrl + and -, the slider, Cmd/Ctrl + wheel and pinch all zoom around the playhead when it is on screen.
+- **Steadier lanes:** changing the lane height keeps the selected song's lane in place, and dragging a song near the top or bottom edge scrolls the lanes.
+- **Legendary workspace:** zoomed in deep, songs show their real waveform instead of flat blocks.
+- **Did you know?** Four songs playing at once through the fine time-stretcher use about 13 % of one CPU core on our small Windows test PC.
+
 **New in 1.4.9: type a knob's value, and the lines on your songs answer the mouse again**
 - **Set a DJ effect knob exactly:** right-click any knob in a DJ effect window and choose "Set value…" to type the number the knob shows (commas and dots both work), or "Reset to default" (thanks to Marcel).
 - **FX button follows the effects panel:** the FX button lights up on the song or the Master whose effects the panel shows.

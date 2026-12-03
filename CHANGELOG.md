@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.10 Beta · 3 Dec 2026
+- **Effects undo:** every effect change is one undo step (knob drag, wheel run, typed value, Set value / Reset, preset, power, add / remove) for DJ effects and VST3 / AU plug-ins; undo restores exactly that change with the effect window open. Redo after undoing past an added effect no longer crashes.
+- **Timeline zoom:** the first song on an empty timeline is shown whole from bar 1; every zoom (buttons, keys, slider, Cmd/Ctrl + wheel, pinch) keeps the playhead on its screen spot when it is visible, otherwise wheel/pinch zoom around the mouse and buttons around the view centre.
+- **Lanes and moves:** lane-height changes keep the selected song's lane in place (also in a project opened after the window was laid out); dragging a song near the top/bottom edge scrolls the lanes; a wider, gentler left/right edge band; a single library drop scrolls once.
+- **Legendary:** real waveform when zoomed in deep.
+- **Window:** a big window no longer snaps back to 1400 px wide when a monitor, the Dock or the display arrangement changes.
+
 ### v1.4.9 Beta · 3 Dec 2026
 - **DJ effect knobs:** right-click "Set value…" (typed in the knob's own units, comma or dot, clamped to the knob's range) and "Reset to default" in every DJ effect window (Echo, DJ Echo, Filter, BuildDrop, LiftLab and the rest); LiftLab's 0-200 % power knobs take the number they show (thanks to Marcel).
 - **FX button:** lights up on the song or the Master whose effects the realtime effects panel shows, and follows the panel.
