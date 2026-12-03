@@ -6,6 +6,28 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.10</title>
+      <pubDate>Thu, 03 Dec 2026 15:06:48 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.10</link>
+      <sparkle:version>1.4.10</sparkle:version>
+      <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.10</p>
+<h3>Undo every effect change, and a timeline that zooms where you look.</h3>
+<ul>
+<li><b>Every effect change is its own undo step:</b> turning a knob, typing a value, Set value / Reset, loading a preset, switching an effect on or off, adding or removing an effect -- each is one step in Edit &gt; Undo (&quot;Change DJ Echo&quot;, &quot;Switch Filter off&quot;). Undo puts back exactly that change, the effect stays on the song, and the effect window stays open. A run of wheel turns on the same knob counts as one step. Works for the DJ effects and for VST3 / Audio Unit plug-ins.</li>
+<li><b>Redo of an added effect no longer crashes:</b> adding an effect, moving one of its knobs, undoing back past the add and then redoing could close GlideMix. Fixed on Mac and Windows.</li>
+<li><b>The first song fits the screen:</b> the first song you drop on an empty timeline (or load from the Music Collection) is shown whole, from bar 1. No more scrolling to find its start.</li>
+<li><b>Zoom keeps the playhead still:</b> when the playhead is on screen, every zoom -- the + / - buttons, Cmd/Ctrl + and -, the slider, Cmd/Ctrl + wheel, trackpad pinch -- keeps it on the same spot and the music grows or shrinks around it. A selected song no longer pulls the zoom away (Z still zooms to the selection). With the playhead off screen, the wheel and pinch zoom around the mouse and the buttons around the middle of the view.</li>
+<li><b>Steadier lanes:</b> changing the lane height keeps the selected song&#x27;s lane where it is on screen. Dragging a song near the top or bottom edge scrolls the lanes, and the left/right edge band that scrolls the timeline is wider and gentler.</li>
+<li><b>The window keeps its size:</b> a big GlideMix window no longer snaps back to 1400 px wide when a monitor, the Dock or the display arrangement changes.</li>
+<li><b>Legendary workspace:</b> zoomed in deep, songs draw their real waveform instead of flat blocks.</li>
+<li><b>Did you know?</b> Four songs playing at once through the fine time-stretcher use about 13 % of one CPU core on our small Windows test PC.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.10/GlideMix-Beta-v1.4.10.dmg" sparkle:edSignature="fKgfMp9DirJYflqUJDainHwo2hmwr61x4R8qBBoHPQTOszrILNrggf8KUQEizVSjPt48URoV+X+4iYqS3GXYAQ==" length="522165511" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.9</title>
       <pubDate>Thu, 03 Dec 2026 08:06:55 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.9</link>
