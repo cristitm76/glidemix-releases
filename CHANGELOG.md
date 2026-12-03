@@ -8,6 +8,12 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.9 Beta · 3 Dec 2026
+- **DJ effect knobs:** right-click "Set value…" (typed in the knob's own units, comma or dot, clamped to the knob's range) and "Reset to default" in every DJ effect window (Echo, DJ Echo, Filter, BuildDrop, LiftLab and the rest); LiftLab's 0-200 % power knobs take the number they show (thanks to Marcel).
+- **FX button:** lights up on the song or the Master whose effects the realtime effects panel shows, and follows the panel.
+- **Lines on songs:** hover works again (since 1.4.5 the Shift+S / Shift+M probe swallowed hover inside the tracks): line cursors, the value label and the arrow over the song are back; a clicked point stays lit (thanks to Marcel).
+- **Plug-in scan:** a plug-in path reported twice is no longer counted as a new plug-in, so the validation window doesn't come back at every start.
+
 ### v1.4.8 Beta · 2 Dec 2026
 - **Voice Over MIC during Perform:** the mic now works while performing; the voice goes to the audience outputs (1-13 ms behind the mic in tests) with the music ducked by the MUSIC knob; takes are placed on the Voice Over track at the moment spoken; stopping Perform ends the take. The mic stream now closes off the main thread (stopping Perform used to hold the screen ~100 ms).
 - **Stems in Legendary:** stem lanes draw their own audio instead of the whole song's analysis.

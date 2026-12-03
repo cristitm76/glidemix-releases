@@ -66,6 +66,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.9: type a knob's value, and the lines on your songs answer the mouse again**
+- **Set a DJ effect knob exactly:** right-click any knob in a DJ effect window and choose "Set value…" to type the number the knob shows (commas and dots both work), or "Reset to default" (thanks to Marcel).
+- **FX button follows the effects panel:** the FX button lights up on the song or the Master whose effects the panel shows.
+- **Lines on songs work with the mouse again:** hover cursors and the value label are back, and a point you click stays lit (thanks to Marcel).
+- **Plug-in check asks once:** a plug-in reported twice no longer brings the validation window back at every start.
+- **Did you know?** Opening a rekordbox XML with 35,054 songs takes about 3 seconds on our Windows test PC.
+
 **New in 1.4.8: talk over your mix live, stems that show themselves, shortcuts that warn you**
 - **Voice Over MIC during Perform:** press MIC on the Main FX tab while you perform and your voice goes out of the audience outputs 1 to 13 ms behind the mic (in our tests), with the music dipped by the MUSIC knob. Each take lands on the Voice Over track where you spoke.
 - **Stems show their own waveform** in the Legendary workspace (Drums, Bass, Vocals and Other).
