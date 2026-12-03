@@ -6,6 +6,24 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.9</title>
+      <pubDate>Thu, 03 Dec 2026 08:06:55 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.9</link>
+      <sparkle:version>1.4.9</sparkle:version>
+      <sparkle:shortVersionString>1.4.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Type a knob&#x27;s value, and the lines on your songs answer the mouse again.</h3>
+<ul>
+<li><b>Set a DJ effect knob exactly:</b> right-click any knob in a DJ effect window (Echo, DJ Echo, Filter, BuildDrop, LiftLab and the rest) and choose &quot;Set value…&quot; to type the number the knob shows, or &quot;Reset to default&quot; to put it back. Commas and dots both work, and a value past the end of the knob stops at the end (thanks to Marcel).</li>
+<li><b>FX button follows the effects panel:</b> the FX button on a song lights up while the realtime effects panel shows that song, and the light moves with the panel. The Master lights up too once it has an effect.</li>
+<li><b>Lines on songs work with the mouse again:</b> volume and effect lines show their cursors and the value label again when you hover them, the arrow is back over the song, and a point you click stays lit (thanks to Marcel).</li>
+<li><b>Plug-in check asks once:</b> a plug-in reported twice by the system no longer brings the &quot;Validate audio plugins&quot; window back at every start.</li>
+<li><b>Did you know?</b> Opening a rekordbox XML with 35,054 songs takes about 3 seconds on our Windows test PC.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.9/GlideMix-Beta-v1.4.9.dmg" sparkle:edSignature="eHjG5Ol87plswS1EJWi2ena1KoDbNOP2yOa5lV+F0JMoqo4NwM/j0Q51F4FXQLtPduqxEl8jQwdY84+PkgcgDA==" length="522048119" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.8</title>
       <pubDate>Wed, 02 Dec 2026 18:39:42 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.8</link>
