@@ -8,6 +8,9 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.13 Beta · 4 Dec 2026
+- **Library totals for big lists (Marcel's patch, done with one database sum):** the status line shows the total length for every list, also past the 2,000 rows loaded (collection, search, playlist, crate); smart playlists past their page show the count only. Select All shows the whole list's count and length; two or more selected rows read "N songs selected, length", a row listed twice counted once.
+
 ### v1.4.12 Beta · 4 Dec 2026
 - **Ten new waveform looks:** 3-Band Deck, 3-Band Flat, Spectrum RGB, Spectrum Blue and Spectrum Green on black, and Detailed, Wiggle, Bars, Cupertino and Sonic Cirrus in each song's track colour (selected songs take the selection colour); drawn from the song's time so they stay put while scrolling; the library overview follows (white for one-colour looks). Ten looks ported from Vibe by Christopher Micali (Apache License 2.0), credited in About.
 - **M3U import (Marcel's patch):** File > Add to Library > Import M3U/M3U8 Playlist… (also on Home); #EXTINF artist/title/length kept per entry; a missing file is relocated only when exactly one library song matches artist and title exactly and length within 2 s; otherwise it is kept as a missing-file entry in its playlist position and under Missing Tracks; skipped non-audio files are named; one library scan per playlist.
