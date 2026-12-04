@@ -8,6 +8,12 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.11 Beta · 4 Dec 2026
+- **Waveform colours:** View > Waveform colours submenu with eight looks (Classic, RGB, 3-Band, Spectrum, Blue, Amber, Mono, Pastel), also in Preferences > Waveforms; each workspace keeps its own look. The library's Waveform overview type has a new default "Same as timeline"; the old Filtered type is gone (a saved Filtered becomes 3-Band).
+- **M3U / M3U8 import:** right-click Playlists (or its +, or a folder) > Import M3U/M3U8 Playlist…, or drag .m3u/.m3u8 files onto the library; new songs join the Music Collection, missing files are skipped and counted.
+- **Samples follow their song:** deleting a song deletes its sample line (one undo step); moving a song in time or onto another lane moves its samples along, on every move path (drag, Project tab reorder, transition drags with ripple, Mix Now); a cut inside a song closes its samples up too (thanks to Marcel).
+- **Hidden orphan sample lines:** older projects with a hidden sample line left from a deleted song open with it shown.
+
 ### v1.4.10 Beta · 3 Dec 2026
 - **Effects undo:** every effect change is one undo step (knob drag, wheel run, typed value, Set value / Reset, preset, power, add / remove) for DJ effects and VST3 / AU plug-ins; undo restores exactly that change with the effect window open. Redo after undoing past an added effect no longer crashes.
 - **Timeline zoom:** the first song on an empty timeline is shown whole from bar 1; every zoom (buttons, keys, slider, Cmd/Ctrl + wheel, pinch) keeps the playhead on its screen spot when it is visible, otherwise wheel/pinch zoom around the mouse and buttons around the view centre.

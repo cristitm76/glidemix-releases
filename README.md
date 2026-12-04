@@ -66,6 +66,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.11: pick your waveform colours, bring in playlists from other apps, samples that stay with their song**
+- **Waveform colours:** View > Waveform colours picks the look: Classic, RGB, 3-Band, Spectrum, Blue, Amber, Mono or Pastel. The Music library's overview follows it ("Same as timeline"), or pick its own look in Preferences.
+- **Import M3U / M3U8 playlists:** right-click Playlists > Import M3U/M3U8 Playlist…, or drag the files onto the library. Missing files are skipped and counted.
+- **Samples follow their song:** delete a song and its sample line goes too (one Undo brings both back); move a song in time or onto another lane and its samples move with it (thanks to Marcel).
+- **No more hidden samples:** an older project with a hidden sample line left over from a deleted song opens with it shown, so you can find it and delete it.
+- **Did you know?** Every coloured waveform look is drawn from the same bass, mids and highs, measured 150 times for every second of music, so switching looks needs no new analysis.
+
 **New in 1.4.10: undo every effect change, and a timeline that zooms where you look**
 - **Every effect change is its own undo step:** a knob, a typed value, a preset, the power button, adding or removing an effect. Undo puts back exactly that change, and the effect window stays open.
 - **Redo of an added effect no longer crashes:** undo past an effect you added, then redo, and its knobs work again.
