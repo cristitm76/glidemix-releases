@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.14 Beta · 4 Dec 2026
+- **Same-named songs (Marcel's patch + our review fixes):** clips now save the file they were added from (clip attribute `glidemixsrc`, ignored by older versions) and grid, BPM, key, energy, anchors, the playback warp, the tempo lane and the exported .txt/.cue look the song up by that exact path; before, two library files with the same file name could swap all of these. Kept through split, join and save/reopen. Older projects (no saved path): a name found more than once in the library is matched by audio length (closest within 1.5 s, all others more than 3 s off), else by name as before.
+- **Sidebar refresh (Marcel's patch):** after every successful create, rename, move, Move up/down, lock or delete of playlists, folders, crates and smart playlists (single and batch) the sidebar re-reads its nodes at once; before, the song list's same-rows shortcut skipped the refresh and the old tree stayed until a collapse/expand.
+
 ### v1.4.13 Beta · 4 Dec 2026
 - **Library totals for big lists (Marcel's patch, done with one database sum):** the status line shows the total length for every list, also past the 2,000 rows loaded (collection, search, playlist, crate); smart playlists past their page show the count only. Select All shows the whole list's count and length; two or more selected rows read "N songs selected, length", a row listed twice counted once.
 

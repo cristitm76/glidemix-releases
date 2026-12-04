@@ -66,6 +66,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.14 (quick fix): same-named songs and the sidebar**
+- **Songs with the same file name stay apart:** two songs called "01 - Intro.mp3" on two albums no longer swap beat grid, BPM, key or their name in the exported tracklist. Older projects match such songs by their length when you open them; check bar 1 of those songs and listen through before you export an old mix again (thanks to Marcel for the patch).
+- **Playlist changes show at once:** delete, create, rename, lock or move a playlist, folder, crate or smart playlist, and the sidebar shows it right away (thanks to Marcel for the patch).
+
 **New in 1.4.13 (quick fix): library totals for big lists**
 - **Every list shows its length:** a list of more than 2,000 songs (the whole Music Collection, a big search, a playlist or a crate) now shows its total length next to the count.
 - **Select All:** shows how many songs are selected and how long they play, for the whole list; picked songs read "12 songs selected, 1:23:45" (thanks to Marcel for the patch).
