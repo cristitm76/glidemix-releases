@@ -6,6 +6,25 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.14</title>
+      <pubDate>Fri, 04 Dec 2026 22:41:58 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.14</link>
+      <sparkle:version>1.4.14</sparkle:version>
+      <sparkle:shortVersionString>1.4.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.14</p>
+<h3>Quick fix: same-named songs and the sidebar.</h3>
+<ul>
+<li><b>Songs with the same file name stay apart:</b> two library songs with the same file name (&quot;01 - Intro.mp3&quot; on two albums, common with compilations) no longer get mixed up. Before, GlideMix could take the other file&#x27;s beat grid, BPM and key, the tempo lane and status line showed the wrong BPM, and the exported tracklist (.txt/.cue) named the wrong song. Now every song remembers the file it was added from.</li>
+<li><b>Older projects:</b> when you open one, a song whose file name is in your library more than once is matched by its length. Beat grid changes you made to such a song in that project were saved for the other file and are not used any more; check its bar 1. With <b>Follow tracks</b> on, the tempo line now follows that song&#x27;s real BPM, so listen through an old mix before you export it again. Two same-named songs of nearly the same length (within 3 seconds) can&#x27;t be told apart: take the song off the timeline and add it again from the library.</li>
+<li><b>Playlist changes show at once:</b> delete, create, rename, lock or move a playlist, a playlist folder, a crate or a smart playlist, and the sidebar shows the change right away. Before, a deleted playlist stayed in the sidebar until you closed and opened the Playlists folder. Move up and Move down in the playlist menu update at once too.</li>
+<li><b>Thanks</b> to Marcel (Marc Mont), who found both and sent the patches.</li>
+<li><b>Also in 1.4.13:</b> every list shows its total length, even past 2,000 songs, and Select All shows the whole list&#x27;s count and length.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.14/GlideMix-Beta-v1.4.14.dmg" sparkle:edSignature="IwKrlsgJDDHN/2jj1vSCGpjdUVikM+mXtetCYYUz9rZ4+h7sNkwtu/aw233khbLsFtzgmJqyfUJNaWrS0gaWBw==" length="525451871" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.13</title>
       <pubDate>Fri, 04 Dec 2026 18:36:22 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.13</link>
