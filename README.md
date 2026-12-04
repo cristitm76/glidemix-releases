@@ -66,6 +66,14 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.12: ten new waveform looks, and M3U playlists both ways**
+- **Ten new looks:** View > Waveform colours now also has 3-Band Deck, 3-Band Flat, Spectrum RGB, Spectrum Blue and Spectrum Green, plus five looks drawn in your song's own colour: Detailed, Wiggle, Bars, Cupertino and Sonic Cirrus. All 18 side by side: [glidemix.com/customize](https://glidemix.com/customize).
+- **Import M3U from the File menu:** File > Add to Library > Import M3U/M3U8 Playlist…. A song moved since the list was made is found by its artist, title and length (only when exactly one song fits); a song that can't be found stays in the playlist, marked missing (thanks to Marcel, who wrote it).
+- **Export your mix as M3U8:** File > Export Songs as M3U8 Playlist… saves the mix's songs in the order they play.
+- **Missing songs show:** a song whose file is gone has a warning sign and dimmed text in every list.
+- **Library totals:** long totals read in days, and selected songs show how many and how long.
+- **Did you know?** On our test Mac, GlideMix fully analyses 288 songs in 4 min 42 s.
+
 **New in 1.4.11: pick your waveform colours, bring in playlists from other apps, samples that stay with their song**
 - **Waveform colours:** View > Waveform colours picks the look: Classic, RGB, 3-Band, Spectrum, Blue, Amber, Mono or Pastel. The Music library's overview follows it ("Same as timeline"), or pick its own look in Preferences.
 - **Import M3U / M3U8 playlists:** right-click Playlists > Import M3U/M3U8 Playlist…, or drag the files onto the library. Missing files are skipped and counted.

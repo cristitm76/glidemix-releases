@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.12 Beta · 4 Dec 2026
+- **Ten new waveform looks:** 3-Band Deck, 3-Band Flat, Spectrum RGB, Spectrum Blue and Spectrum Green on black, and Detailed, Wiggle, Bars, Cupertino and Sonic Cirrus in each song's track colour (selected songs take the selection colour); drawn from the song's time so they stay put while scrolling; the library overview follows (white for one-colour looks). Ten looks ported from Vibe by Christopher Micali (Apache License 2.0), credited in About.
+- **M3U import (Marcel's patch):** File > Add to Library > Import M3U/M3U8 Playlist… (also on Home); #EXTINF artist/title/length kept per entry; a missing file is relocated only when exactly one library song matches artist and title exactly and length within 2 s; otherwise it is kept as a missing-file entry in its playlist position and under Missing Tracks; skipped non-audio files are named; one library scan per playlist.
+- **Missing-file marks:** rows whose file is gone show a warning sign and dimmed text in every list.
+- **M3U8 export of the mix:** File > Export Songs as M3U8 Playlist…: the mix's songs in play order, each once (samples, muted and disabled songs left out), #EXTINF from the library; beside the saved project or in Music.
+- **Library totals:** from a day on, totals read "412 d 06:13:22"; two or more selected rows add "N selected, length" (thanks to Marcel).
+
 ### v1.4.11 Beta · 4 Dec 2026
 - **Waveform colours:** View > Waveform colours submenu with eight looks (Classic, RGB, 3-Band, Spectrum, Blue, Amber, Mono, Pastel), also in Preferences > Waveforms; each workspace keeps its own look. The library's Waveform overview type has a new default "Same as timeline"; the old Filtered type is gone (a saved Filtered becomes 3-Band).
 - **M3U / M3U8 import:** right-click Playlists (or its +, or a folder) > Import M3U/M3U8 Playlist…, or drag .m3u/.m3u8 files onto the library; new songs join the Music Collection, missing files are skipped and counted.
