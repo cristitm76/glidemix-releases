@@ -6,6 +6,24 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.13</title>
+      <pubDate>Fri, 04 Dec 2026 18:36:22 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.13</link>
+      <sparkle:version>1.4.13</sparkle:version>
+      <sparkle:shortVersionString>1.4.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.13</p>
+<h3>Quick fix: library totals for big lists.</h3>
+<ul>
+<li><b>Every list shows its length:</b> a list of more than 2,000 songs (your whole Music Collection, a big search, a playlist or a crate) now shows its total length next to the count. Before, only the count showed there.</li>
+<li><b>Select All tells you the whole list:</b> after Select All the status line shows how many songs are selected and how long they play, for every song in the list, not just the ones on screen. Two or more picked songs read &quot;12 songs selected, 1:23:45&quot;.</li>
+<li><b>Thanks</b> to Marcel (Marc Mont), who sent the patch.</li>
+<li><b>Did you know?</b> On our 38,545-song test collection the total reads &quot;104 d 20:15:34&quot;, added up straight from the library database.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.13/GlideMix-Beta-v1.4.13.dmg" sparkle:edSignature="eI6LxdC7/72zuAQ9TOaoNI5iCq8eQDK8I4SOBn1sMxLI3lt0ZMd0ZXGT7ea8CnPiGC3JDHPJu6iHL9f3bX2IDQ==" length="524268387" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.12</title>
       <pubDate>Fri, 04 Dec 2026 17:06:47 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.12</link>
