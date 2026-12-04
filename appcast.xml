@@ -6,6 +6,31 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.12</title>
+      <pubDate>Fri, 04 Dec 2026 17:06:47 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.12</link>
+      <sparkle:version>1.4.12</sparkle:version>
+      <sparkle:shortVersionString>1.4.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.12</p>
+<h3>Ten new waveform looks: make the timeline yours.</h3>
+<ul>
+<li><b>Five more colour looks:</b> View &gt; Waveform colours (also Preferences &gt; Waveforms) now also has <b>3-Band Deck</b> (blue bass at the back, orange mids, white highs in front, like a DJ deck), <b>3-Band Flat</b> (blue, green and white), and <b>Spectrum RGB</b>, <b>Spectrum Blue</b> and <b>Spectrum Green</b>, where each section of a song takes one colour from its sound. All drawn on black from the song&#x27;s bass, mids and highs.</li>
+<li><b>Five looks in your song&#x27;s colour:</b> <b>Detailed</b> (a classic waveform; zoomed in it draws the audio itself), <b>Wiggle</b> (one line looping with the loudness), <b>Bars</b> (evenly spaced bars, like a level meter), <b>Cupertino</b> (fine lines, brightest in the middle) and <b>Sonic Cirrus</b> (blocks on a line with a faint reflection). Each song is drawn in its own track colour, so your colour coding stays; a selected song takes the selection colour.</li>
+<li><b>Steady while you scroll:</b> the bars, lines and loops are tied to the song&#x27;s time, so they stay put when you scroll or the playhead moves.</li>
+<li><b>Music library:</b> the waveform overview follows the timeline&#x27;s look (Same as timeline), drawn in white for the one-colour looks, or pick its own look in Preferences &gt; Music library.</li>
+<li><b>M3U playlists, both ways:</b> File &gt; Add to Library &gt; <b>Import M3U/M3U8 Playlist…</b> sits next to the rekordbox and iTunes imports. A song moved or renamed since the list was made is found in your Music Collection by its artist, title and length (only when exactly one song fits); a song that can&#x27;t be found stays in the playlist, marked missing, and shows under Missing Tracks. <b>File &gt; Export Songs as M3U8 Playlist…</b> saves your mix&#x27;s songs in the order they play.</li>
+<li><b>Missing songs show:</b> a song whose file is gone now has a warning sign and dimmed text in every list.</li>
+<li><b>Library totals that read well:</b> a long total now reads in days (&quot;412 d 06:13:22&quot;), and selecting two or more songs shows how many and how long.</li>
+<li><b>Thanks</b> to Marcel (Marc Mont), who wrote the M3U import and the missing-song marks, and asked for the library totals.</li>
+<li><b>All 18 looks side by side:</b> https://glidemix.com/customize</li>
+<li><b>Credit:</b> ten of the looks are ported from Vibe, the open-source music player by Christopher Micali (Apache License 2.0); the credit is in About.</li>
+<li><b>Did you know?</b> On our test Mac, GlideMix fully analyses 288 songs in 4 min 42 s.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.12/GlideMix-Beta-v1.4.12.dmg" sparkle:edSignature="rC7kTXqvZJAORkfUkYIUgKpj9Nmcvj0IOLc4f4egEiJg5NDt2BgKdiCFlEZgiIi1qBGaEVdTq2+mMG99SPk9DQ==" length="525133115" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.11</title>
       <pubDate>Fri, 04 Dec 2026 01:41:42 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.11</link>
