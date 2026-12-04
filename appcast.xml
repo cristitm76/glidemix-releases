@@ -6,6 +6,26 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.11</title>
+      <pubDate>Fri, 04 Dec 2026 01:41:42 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.11</link>
+      <sparkle:version>1.4.11</sparkle:version>
+      <sparkle:shortVersionString>1.4.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.11</p>
+<h3>Pick your waveform colours, bring in playlists from other apps, and samples that stay with their song.</h3>
+<ul>
+<li><b>Waveform colours:</b> View &gt; Waveform colours (also Preferences &gt; Waveforms) picks how songs are drawn: <b>Classic</b> (the track colour, the look a new install starts with), <b>RGB</b> (red bass, green mids, blue highs), <b>3-Band</b> (blue bass, orange mids, white highs, each band its own layer), <b>Spectrum</b> (red bass, orange and yellow mids, pink and violet highs), <b>Blue</b>, <b>Amber</b> and <b>Mono</b> (one colour, brighter where the highs lead) and <b>Pastel</b> (soft green-led colours). Each workspace keeps its own look.</li>
+<li><b>Library overview follows:</b> Preferences &gt; Music library &gt; Waveform overview type is now <b>Same as timeline</b> by default, or any of the looks above just for the library. The old Filtered type is gone; if you used it, you now get 3-Band.</li>
+<li><b>Import M3U / M3U8 playlists:</b> right-click Playlists (or its +, or a playlist folder) &gt; Import M3U/M3U8 Playlist…, or drag .m3u / .m3u8 files onto the library or the Playlists heading. New songs join the Music Collection; missing files are skipped and counted.</li>
+<li><b>Samples follow their song:</b> deleting a song deletes its sample line too, and one Undo brings both back. Move a song earlier or later, onto another lane, through the Project tab, a transition or Mix Now, and its samples move with it and keep their place in the song. Thanks to Marcel for finding samples that kept playing, hidden, after their song was deleted.</li>
+<li><b>No more hidden samples:</b> a project saved with an older version that still has a hidden sample line from a deleted song opens with that line shown, so you can hear it, see it and delete it from its … menu.</li>
+<li><b>Did you know?</b> Every coloured waveform look is drawn from the same bass, mids and highs, measured 150 times for every second of music, so switching looks needs no new analysis.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.11/GlideMix-Beta-v1.4.11.dmg" sparkle:edSignature="YyOVdgHWaF9dHKy6qyoaM4fI9rRQZqJkp+BKpceh9mplhyTaJL1WpJgwqnDM1MgK13tBTdcHytO4NDziuVQwAg==" length="521944459" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.10</title>
       <pubDate>Thu, 03 Dec 2026 15:06:48 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.10</link>
