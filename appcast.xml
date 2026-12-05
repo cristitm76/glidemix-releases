@@ -6,6 +6,24 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.15</title>
+      <pubDate>Sat, 05 Dec 2026 11:23:44 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.15</link>
+      <sparkle:version>1.4.15</sparkle:version>
+      <sparkle:shortVersionString>1.4.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.15</p>
+<h3>Quick fix: songs stay in sync on a tempo ramp.</h3>
+<ul>
+<li><b>Tempo ramps stay locked:</b> when the tempo line ramps (for example a long mix at 125 BPM that climbs to 128), two songs in a transition no longer drift apart. Before, each stretched song wandered up to 25 ms around the beat and back, about once a minute, so a transition could be up to about 45 ms out of sync, in the export and in playback, and the result depended on where you pressed Play. Now the songs stay within about 1 ms of each other. Measured on click tracks (120 → 130 BPM ramp over 18 minutes): transitions 46.6 / 4.5 / 13.6 ms out before, 1.0 / 0.3 / 1.0 ms now.</li>
+<li><b>Mixes without a ramp:</b> play and export exactly as before.</li>
+<li><b>Thanks</b> to Marcel (Marc Mont), who found it and sent click-track test projects that showed it to the millisecond.</li>
+<li><b>Also in 1.4.14:</b> songs with the same file name stay apart, and playlist changes show in the sidebar at once.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.15/GlideMix-Beta-v1.4.15.dmg" sparkle:edSignature="wMJqK5P/OliL9KVVDl3NinFb34O/yumzqCHT2XRzT0IQMU2R4c2Roxe2+fpnlW0DklAWx3o6UVYPQfdzLnBRCA==" length="525039495" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.14</title>
       <pubDate>Fri, 04 Dec 2026 22:41:58 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.14</link>
