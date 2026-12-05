@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.17 Beta · 5 Dec 2026
+- **Playlist Track #:** inside a playlist the Track # column shows the playlist position (1..n, no gaps, also under search or another sort); sorting by Track # shows the playlist's own order up or down. Collection and smart playlists keep the file tag; tags are never written.
+- **Playlist reorder:** drag with a drop line, or Cmd/Ctrl+Up/Down; multi-selection moves together, a duplicate entry moves only the picked copy; off for locked playlists (new read-only `playlistLocked` query) and while searching; the view stays put when moving songs near the end of a long playlist.
+- **Keylock per project:** saved as project attribute `glidemix_keylock` (ignored by older versions); opening a project restores it, older projects keep the current setting; toggling marks the project unsaved; Keylock checkbox in the export dialog (Cancel rolls it back).
+- **Lexicon playlists:** read in position order (they were read newest-first, so they showed upside down and Track # sort could not flip).
+- **Fixes:** sidebar playlist count updates on drop; Remove from Collection and Library inside a playlist removes only the chosen songs (thanks to Marcel for the ideas and testing).
+
 ### v1.4.16 Beta · 5 Dec 2026
 - **Keylock off follows the tempo line:** a song with keylock off is now resampled like a turntable (speed and pitch together) instead of going through Rubber Band with a pitch scale that changes every block; Rubber Band R3's real-time mode moved speed and pitch about 2× the asked change under a ramp. The resampler reads the tempo curve per block, so beats stay within 1 ms (click tracks: last click 296.16 s, pitch right to 0.01 Hz). Switching keylock while playing switches path like a seek. Keylock on renders bit-for-bit as before.
 - **Join keeps transition names:** joining split parts maps the old clips' transition names onto the joined clip (undo keeps the old keys), so "Bass swap, 8 bars" no longer falls back to "Beatmatch".

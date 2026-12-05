@@ -66,6 +66,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.17: playlists in your own order, and Keylock saved with the project**
+- **Track # shows the place in the playlist:** in a playlist Track # reads 1, 2, 3 in playlist order, with no gaps, also while you search or sort by another column. Click Track # to see the playlist in its own order, up or down. Works for your own playlists and for rekordbox, Lexicon and DJ-app playlists; the tag in the file is never changed.
+- **Reorder songs in a playlist:** drag songs up or down (a line shows where they land), or press Cmd+Up / Cmd+Down (Ctrl+Up / Ctrl+Down on Windows). Several selected songs move together; a locked playlist stays as it is.
+- **Keylock is saved with the project:** opening a project switches Keylock back to how you made the mix, and the export dialog shows Keylock, so a mix always exports the way you made it.
+- **Lexicon playlists in Lexicon's order:** they opened upside down; now they open as Lexicon shows them.
+- **Smaller fixes:** a playlist's count updates as soon as you drop songs on it, and Remove from Collection and Library inside a playlist no longer takes other songs out of it (thanks to Marcel for the Track # and Keylock ideas and for testing).
+
 **New in 1.4.16: keylock off on a tempo ramp, and Join**
 - **Keylock off follows the tempo line:** with keylock off a song plays like a record on a turntable, speed and pitch together, exactly as the tempo line asks, ramps included. Before, under a ramp it ran ahead of the beat (about 3 s after 5 minutes on a 120 → 130 BPM ramp) and its pitch rose about twice as far as it should. Now every beat lands within 1 ms. Keylock on plays exactly as before.
 - **Join keeps your transitions:** join the parts of a split song and its transitions keep their names, so applying them again uses the same transition. Undo, redo, save and reopen keep them too.
