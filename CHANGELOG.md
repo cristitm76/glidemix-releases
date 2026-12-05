@@ -8,6 +8,9 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.15 Beta · 5 Dec 2026
+- **Tempo ramps stay locked (Marcel's report):** under a tempo ramp each stretched song now holds Rubber Band's time ratio for 2048 output frames (~46 ms), worked out over that whole span, instead of setting a new ratio every 256-frame render block; the per-block ratio steps made each song wobble ±25 ms around the grid (period ~50 s) and two songs in a transition up to 47 ms apart. Measured on click tracks (120 → 130 BPM over 18 min): 46.6 / 4.5 / 13.6 ms before, 1.0 / 0.3 / 1.0 ms after. A constant ratio is never set again, so mixes without a ramp render bit-for-bit as before. A tempo-line edit during playback reaches a stretched song within ~46 ms (was ~6 ms).
+
 ### v1.4.14 Beta · 4 Dec 2026
 - **Same-named songs (Marcel's patch + our review fixes):** clips now save the file they were added from (clip attribute `glidemixsrc`, ignored by older versions) and grid, BPM, key, energy, anchors, the playback warp, the tempo lane and the exported .txt/.cue look the song up by that exact path; before, two library files with the same file name could swap all of these. Kept through split, join and save/reopen. Older projects (no saved path): a name found more than once in the library is matched by audio length (closest within 1.5 s, all others more than 3 s off), else by name as before.
 - **Sidebar refresh (Marcel's patch):** after every successful create, rename, move, Move up/down, lock or delete of playlists, folders, crates and smart playlists (single and batch) the sidebar re-reads its nodes at once; before, the song list's same-rows shortcut skipped the refresh and the old tree stayed until a collapse/expand.

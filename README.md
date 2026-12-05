@@ -66,6 +66,9 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.15 (quick fix): songs stay in sync on a tempo ramp**
+- **Tempo ramps stay locked:** when the tempo line ramps (say 125 to 128 BPM over a long mix), two songs in a transition no longer drift apart. Before, each stretched song wandered up to 25 ms around the beat and back, so a transition could be up to about 45 ms out of sync. Now they stay within about 1 ms, in the export and in playback. Mixes without a ramp play exactly as before (thanks to Marcel, who found it and sent click-track test projects).
+
 **New in 1.4.14 (quick fix): same-named songs and the sidebar**
 - **Songs with the same file name stay apart:** two songs called "01 - Intro.mp3" on two albums no longer swap beat grid, BPM, key or their name in the exported tracklist. Older projects match such songs by their length when you open them; check bar 1 of those songs and listen through before you export an old mix again (thanks to Marcel for the patch).
 - **Playlist changes show at once:** delete, create, rename, lock or move a playlist, folder, crate or smart playlist, and the sidebar shows it right away (thanks to Marcel for the patch).
