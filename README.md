@@ -33,8 +33,8 @@ beatmatches it, locks it to the bar and lines up its **IN** with the previous so
 disco, old records) are bent onto the grid beat by beat, so they stay locked all the way through.
 
 <p align="center">
-  <img src="assets/mix.jpg" alt="A mix of four songs in GlideMix 1.2.0: each song on its own lane, beatmatched and linked IN to OUT" width="100%">
-  <br><i>A mix of four songs: each song beatmatched, locked to the bar and linked IN → OUT.</i>
+  <img src="assets/mix.jpg" alt="A mix in GlideMix: each song on its own lane, beatmatched, with its phrases, IN and OUT, and the energy of the whole mix on top" width="100%">
+  <br><i>A mix: each song beatmatched, locked to the bar and linked IN → OUT, the energy of the whole mix on top.</i>
 </p>
 
 ## Features at a glance
@@ -65,6 +65,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. On a Mac the beat grid runs on the graphics chip (Core ML) with the full, most accurate beat model.
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 1.4.16: keylock off on a tempo ramp, and Join**
+- **Keylock off follows the tempo line:** with keylock off a song plays like a record on a turntable, speed and pitch together, exactly as the tempo line asks, ramps included. Before, under a ramp it ran ahead of the beat (about 3 s after 5 minutes on a 120 → 130 BPM ramp) and its pitch rose about twice as far as it should. Now every beat lands within 1 ms. Keylock on plays exactly as before.
+- **Join keeps your transitions:** join the parts of a split song and its transitions keep their names, so applying them again uses the same transition. Undo, redo, save and reopen keep them too.
 
 **New in 1.4.15 (quick fix): songs stay in sync on a tempo ramp**
 - **Tempo ramps stay locked:** when the tempo line ramps (say 125 to 128 BPM over a long mix), two songs in a transition no longer drift apart. Before, each stretched song wandered up to 25 ms around the beat and back, so a transition could be up to about 45 ms out of sync. Now they stay within about 1 ms, in the export and in playback. Mixes without a ramp play exactly as before (thanks to Marcel, who found it and sent click-track test projects).
@@ -404,8 +408,8 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 </p>
 
 <p align="center">
-  <img src="assets/keywheel.jpg" alt="The GlideMix key wheel: 6A selected, the library showing only songs in 6A" width="100%">
-  <br><i>Click 6A on the key wheel: only songs in 6A are left.</i>
+  <img src="assets/keywheel.jpg" alt="The GlideMix key wheel: 8A selected, the library showing only songs in 8A" width="100%">
+  <br><i>Click 8A on the key wheel: only songs in 8A are left.</i>
 </p>
 
 **Find the next song fast**
@@ -432,6 +436,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 <p align="center">
   <img src="assets/energy-view.jpg" alt="The energy of a GlideMix mix as level-meter bars above the songs, with the yellow tempo line on top" width="100%">
   <br><i>The energy of the whole mix, green to red, with the tempo line on top.</i>
+</p>
+
+<p align="center">
+  <img src="assets/legendary.jpg" alt="The GlideMix Legendary workspace: twenty songs dealt over eight lanes, each a half waveform with beat stripes" width="100%">
+  <br><i>The Legendary workspace: a long mix dealt over eight lanes.</i>
 </p>
 
 **Colour waveforms**
@@ -489,6 +498,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
   <br><i>One song split into stems: drums, bass, vocals and other, each on its own lane.</i>
 </p>
 
+**Samples**
+
+<p align="center">
+  <img src="assets/samples.jpg" alt="The GlideMix Samples tab: your sample folders sorted into loops, kicks, claps and more, with a song's sample line on the timeline above" width="100%">
+  <br><i>Your own sample folders, sorted and previewed, and loops placed on a song's sample line.</i>
+</p>
+
 **Beat grid editor**
 - When a beat grid is off, fix it like in rekordbox: the whole song's colour waveform, a zoomed beat view with bar numbers, and the song's phrases underneath.
 - Move the grid beat by beat, set bar 1 (**1.1**), halve or double the tempo, **tap** it, or take rekordbox's grid (**RB**). **Lock** a grid once it's right.
@@ -522,8 +538,8 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 A tab for shaping the whole mix: filter, echo, reverb, roll, a Scene pad, build and drop modules, your own plug-ins, and a mic for voice over. Press REC and play, and every move is written into the mix and the export. New in 1.4.2, for everyone.
 
 <p align="center">
-  <img src="assets/sneak-rack.jpg" alt="An early look at the Main FX tab: filter, echo, reverb, Scene pad and voice over modules" width="100%">
-  <br><i>The Main FX tab.</i>
+  <img src="assets/main-fx.jpg" alt="The GlideMix Main FX tab under a mix: reverb, voice over, isolate, Scene pad, build and drop, release and pads, with the Master lane above" width="100%">
+  <br><i>The Main FX tab under a mix in the Legendary workspace, with the Master lane on top.</i>
 </p>
 
 ## Download and install

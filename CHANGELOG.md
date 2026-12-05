@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.16 Beta · 5 Dec 2026
+- **Keylock off follows the tempo line:** a song with keylock off is now resampled like a turntable (speed and pitch together) instead of going through Rubber Band with a pitch scale that changes every block; Rubber Band R3's real-time mode moved speed and pitch about 2× the asked change under a ramp. The resampler reads the tempo curve per block, so beats stay within 1 ms (click tracks: last click 296.16 s, pitch right to 0.01 Hz). Switching keylock while playing switches path like a seek. Keylock on renders bit-for-bit as before.
+- **Join keeps transition names:** joining split parts maps the old clips' transition names onto the joined clip (undo keeps the old keys), so "Bass swap, 8 bars" no longer falls back to "Beatmatch".
+- **Clean build:** no compiler, CMake or packaging warnings from GlideMix's own code and build files on Mac and Windows (third-party SDK headers aside).
+
 ### v1.4.15 Beta · 5 Dec 2026
 - **Tempo ramps stay locked (Marcel's report):** under a tempo ramp each stretched song now holds Rubber Band's time ratio for 2048 output frames (~46 ms), worked out over that whole span, instead of setting a new ratio every 256-frame render block; the per-block ratio steps made each song wobble ±25 ms around the grid (period ~50 s) and two songs in a transition up to 47 ms apart. Measured on click tracks (120 → 130 BPM over 18 min): 46.6 / 4.5 / 13.6 ms before, 1.0 / 0.3 / 1.0 ms after. A constant ratio is never set again, so mixes without a ramp render bit-for-bit as before. A tempo-line edit during playback reaches a stretched song within ~46 ms (was ~6 ms).
 

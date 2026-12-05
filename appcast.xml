@@ -6,6 +6,24 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.16</title>
+      <pubDate>Sat, 05 Dec 2026 17:22:08 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.16</link>
+      <sparkle:version>1.4.16</sparkle:version>
+      <sparkle:shortVersionString>1.4.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.16</p>
+<h3>Two fixes: keylock off on a tempo ramp, and Join.</h3>
+<ul>
+<li><b>Keylock off follows the tempo line:</b> with keylock off, a song now plays like a record on a turntable: speed and pitch move together, exactly as the tempo line asks, ramps included. Before, under a tempo ramp a song with keylock off ran ahead of the beat (about 3 seconds after 5 minutes on a 120 → 130 BPM ramp) and its pitch rose about twice as far as it should. Measured on click tracks: now every beat lands within 1 ms of the grid, and the pitch is right to 0.01 Hz. Switching keylock on or off while a song plays works too.</li>
+<li><b>Keylock on:</b> plays and exports exactly as before (bit for bit).</li>
+<li><b>Join keeps your transitions:</b> join the parts of a split song and its transitions keep their names (&quot;Bass swap, 8 bars&quot; no longer turns into &quot;Beatmatch&quot;), so applying them again uses the same transition. Undo, redo, save and reopen keep them too. The sound was never affected.</li>
+<li><b>Also in 1.4.15:</b> songs stay in sync on a tempo ramp (keylock on), within about 1 ms.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.16/GlideMix-Beta-v1.4.16.dmg" sparkle:edSignature="ETcb/PAyT5yP2Zblbj24vvNOsEQ1ppOYTfsWsXgfYHh5/fqzVC9z44pzz1Z+CkX68S6ZWa9pxSmRsMSd69n4DQ==" length="468888064" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.15</title>
       <pubDate>Sat, 05 Dec 2026 11:23:44 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.15</link>
