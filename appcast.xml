@@ -6,6 +6,22 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.18</title>
+      <pubDate>Sun, 06 Dec 2026 11:34:57 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.18</link>
+      <sparkle:version>1.4.18</sparkle:version>
+      <sparkle:shortVersionString>1.4.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.18</p>
+<h3>Same beat grid on Windows and Mac. A GlideMix icon for your projects on the Mac.</h3>
+<ul>
+<li><b>Windows analyses like the Mac:</b> Windows now uses the same full beat model as the Mac, so a song gets the same beat grid and the same bar 1 on both machines (20 of 20 test songs came out identical). Analysis on Windows takes about 1.5x longer than before. Songs you already analysed keep their grid until you choose Reanalyze. Want the old speed? Turn off Accurate beat analysis in Preferences &gt; Music library (the faster model can put bar 1 somewhere else on some songs).</li>
+<li><b>Project icon on the Mac:</b> saved GlideMix projects (.aup4) now show a GlideMix icon in Finder instead of the old Audacity one. Finder may keep the old icon until you restart.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.18/GlideMix-Beta-v1.4.18.dmg" sparkle:edSignature="f+tD5jIFdLpNjsXRn8XTPBV0E8p0iO5RIDO8OkeArU4j+rpMsQ3KWiz0yamHiQqQDULa93p2esS8rP8tDhJQCQ==" length="469863936" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.17</title>
       <pubDate>Sat, 05 Dec 2026 20:46:13 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.17</link>

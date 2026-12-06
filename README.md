@@ -62,9 +62,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 ## What it does
 
 **Fast analysis**
-- A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. On a Mac the beat grid runs on the graphics chip (Core ML) with the full, most accurate beat model.
+- A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid uses the full, most accurate beat model on Mac and Windows, so a song gets the same grid on both; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 1.4.18 (quick fix): the same beat grid on Windows and Mac, and a GlideMix icon for your projects**
+- **Windows analyses like the Mac:** Windows now uses the same full beat model as the Mac, so a song gets the same beat grid and the same bar 1 on both (20 of 20 test songs came out identical). Analysis on Windows takes about 1.5x longer than before. Songs you already analysed keep their grid until you choose Reanalyze. Want the old speed? Turn off Accurate beat analysis in Preferences > Music library.
+- **Project icon on the Mac:** saved GlideMix projects (.aup4) show a GlideMix icon in Finder instead of the old Audacity one. Finder may keep the old icon until you restart.
 
 **New in 1.4.17: playlists in your own order, and Keylock saved with the project**
 - **Track # shows the place in the playlist:** in a playlist Track # reads 1, 2, 3 in playlist order, with no gaps, also while you search or sort by another column. Click Track # to see the playlist in its own order, up or down. Works for your own playlists and for rekordbox, Lexicon and DJ-app playlists; the tag in the file is never changed.

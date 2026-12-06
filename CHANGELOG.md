@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.18 Beta · 6 Dec 2026
+- **Windows full beat model:** Windows analysis now runs the full Beat This! model (same as the Mac), so beat grid and bar 1 match across platforms (20/20 test songs identical); about 1.5x slower on Windows. Existing analyses are kept until Reanalyze; Preferences > Music library > Accurate beat analysis off brings back the small model.
+- **Mac project icon:** the exported type com.glidemix.aup4 now names its icon (UTTypeIconFile), since Finder on macOS 11+ takes document icons from the type, not from CFBundleTypeIconFile; the document icon itself is redrawn as a GlideMix page.
+
 ### v1.4.17 Beta · 5 Dec 2026
 - **Playlist Track #:** inside a playlist the Track # column shows the playlist position (1..n, no gaps, also under search or another sort); sorting by Track # shows the playlist's own order up or down. Collection and smart playlists keep the file tag; tags are never written.
 - **Playlist reorder:** drag with a drop line, or Cmd/Ctrl+Up/Down; multi-selection moves together, a duplicate entry moves only the picked copy; off for locked playlists (new read-only `playlistLocked` query) and while searching; the view stays put when moving songs near the end of a long playlist.
