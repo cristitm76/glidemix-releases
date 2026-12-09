@@ -6,6 +6,22 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.19</title>
+      <pubDate>Wed, 09 Dec 2026 06:31:06 GMT</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.19</link>
+      <sparkle:version>1.4.19</sparkle:version>
+      <sparkle:shortVersionString>1.4.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.19</p>
+<h3>Our own beat detector. Projects in folders with accents save again on Windows.</h3>
+<ul>
+<li><b>GlideMix Beat Detector:</b> songs are now analysed with our own beat model, trained further on DJ music. In our test on 370 EDM songs it put bar 1 in the right place on 96.5 % of them (before: 95.1 %), with fewer half or double tempos. Mac and Windows give the same grid. Songs you already analysed keep their grid until you choose Reanalyze.</li>
+<li><b>Windows: projects in folders with accents:</b> a project saved in a folder like "Músicas" or "Música" failed to save (the file disappeared) or failed to open. Fixed.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.19/GlideMix-Beta-v1.4.19.dmg" sparkle:edSignature="YkTaKQ5DpVaVCK0uyKzzH9MZNjwjgW9jq/Jwvt7gwEIdruiGdMI7FYds6TlvxslHIJ/i3SOsNEYkCj6IAtIICg==" length="469917184" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.18</title>
       <pubDate>Sun, 06 Dec 2026 11:34:57 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.18</link>

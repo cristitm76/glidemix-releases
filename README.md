@@ -62,9 +62,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 ## What it does
 
 **Fast analysis**
-- A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid uses the full, most accurate beat model on Mac and Windows, so a song gets the same grid on both; on a Mac it runs on the graphics chip (Core ML).
+- A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 1.4.19 (quick update): our own beat detector, and projects in folders with accents save again on Windows**
+- **GlideMix Beat Detector:** songs are now analysed with our own beat model, trained further on DJ music. In our test on 370 EDM songs it put bar 1 in the right place on 96.5% of them (before: 95.1%), with fewer half or double tempos. Mac and Windows give the same grid. Songs you already analysed keep their grid until you choose Reanalyze.
+- **Windows: projects in folders with accents:** a project saved in a folder like "Músicas" failed to save (the file disappeared) or failed to open. Fixed.
 
 **New in 1.4.18 (quick fix): the same beat grid on Windows and Mac, and a GlideMix icon for your projects**
 - **Windows analyses like the Mac:** Windows now uses the same full beat model as the Mac, so a song gets the same beat grid and the same bar 1 on both (20 of 20 test songs came out identical). Analysis on Windows takes about 1.5x longer than before. Songs you already analysed keep their grid until you choose Reanalyze. Want the old speed? Turn off Accurate beat analysis in Preferences > Music library.

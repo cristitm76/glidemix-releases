@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.19 Beta · 9 Dec 2026
+- **GlideMix Beat Detector:** the app's beat model is now our own fine-tune of Beat This! (final0 trained further on our own labels), shipped as glidemix_beats.onnx / .mlmodelc. App analyser on 370 held-out EDM songs: bar 1 95.1 → 96.5 %, octave 98.9 → 99.7 %, grid 88.7 → 91.0 %; Mac (Core ML) and Windows (ONNX) identical on 20/20 test songs; speed unchanged. Existing analyses are kept until Reanalyze; "Accurate beat analysis" off still uses the small model.
+- **Windows projects in folders with accents:** DBConnection kept a pointer into wxString's conversion cache, which the next conversion of the path overwrote; with a non-ASCII path ("Músicas Ação") the checkpoint connection opened a garbage path, so Save failed (and removed the new file) and Open failed. The path is now copied into its own UTF-8 string.
+
 ### v1.4.18 Beta · 6 Dec 2026
 - **Windows full beat model:** Windows analysis now runs the full Beat This! model (same as the Mac), so beat grid and bar 1 match across platforms (20/20 test songs identical); about 1.5x slower on Windows. Existing analyses are kept until Reanalyze; Preferences > Music library > Accurate beat analysis off brings back the small model.
 - **Mac project icon:** the exported type com.glidemix.aup4 now names its icon (UTTypeIconFile), since Finder on macOS 11+ takes document icons from the type, not from CFBundleTypeIconFile; the document icon itself is redrawn as a GlideMix page.
