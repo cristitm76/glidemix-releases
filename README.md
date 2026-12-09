@@ -66,6 +66,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.20 (quick update): GlideMix project files, and projects open when you drop or import them**
+- **GlideMix projects are .glidemix files:** new projects are saved as .glidemix, so a double-click always opens GlideMix, even with Audacity installed. Your .aup4 projects still open and save as they are.
+- **Dropping or importing a project opens it:** drop a project on the window, or pick one in File > Import, and it opens as a project (it asks to save your open one first).
+- **Windows: the window keeps its size:** opening a project while GlideMix was already open made a full-size window small and half off the screen. It now stays as it was.
+
 **New in 1.4.19 (quick update): our own beat detector, and projects in folders with accents save again on Windows**
 - **GlideMix Beat Detector:** songs are now analysed with our own beat model, trained further on DJ music. In our test on 370 EDM songs it put bar 1 in the right place on 96.5% of them (before: 95.1%), with fewer half or double tempos. Mac and Windows give the same grid. Songs you already analysed keep their grid until you choose Reanalyze.
 - **Windows: projects in folders with accents:** a project saved in a folder like "Músicas" failed to save (the file disappeared) or failed to open. Fixed.

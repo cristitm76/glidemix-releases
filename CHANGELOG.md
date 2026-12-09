@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.20 Beta · 9 Dec 2026
+- **.glidemix project files:** own extension and type (Mac UTI com.glidemix.project; Windows GlideMix.Project ProgID), same SQLite format inside; .aup4 still opens and saves in place and stays listed as "Open with" only, so Audacity 4 no longer takes the double-click. New projects and Save As default to .glidemix.
+- **Projects dropped or imported open:** a .glidemix/.aup4 dropped on the timeline, library or Home, or chosen in File > Import, opens as a project (with the usual save prompt) instead of failing as audio.
+- **Windows window size:** MainWindowBridge::showOnFront called show(), which un-maximized the window when a project opened from Explorer while the app ran; a visible window now only leaves the minimized state.
+
 ### v1.4.19 Beta · 9 Dec 2026
 - **GlideMix Beat Detector:** the app's beat model is now our own fine-tune of Beat This! (final0 trained further on our own labels), shipped as glidemix_beats.onnx / .mlmodelc. App analyser on 370 held-out EDM songs: bar 1 95.1 → 96.5 %, octave 98.9 → 99.7 %, grid 88.7 → 91.0 %; Mac (Core ML) and Windows (ONNX) identical on 20/20 test songs; speed unchanged. Existing analyses are kept until Reanalyze; "Accurate beat analysis" off still uses the small model.
 - **Windows projects in folders with accents:** DBConnection kept a pointer into wxString's conversion cache, which the next conversion of the path overwrote; with a non-ASCII path ("Músicas Ação") the checkpoint connection opened a garbage path, so Save failed (and removed the new file) and Open failed. The path is now copied into its own UTF-8 string.

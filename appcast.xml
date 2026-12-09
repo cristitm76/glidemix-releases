@@ -6,6 +6,23 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.20</title>
+      <pubDate>Wed, 09 Dec 2026 11:10:04 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.20</link>
+      <sparkle:version>1.4.20</sparkle:version>
+      <sparkle:shortVersionString>1.4.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.20</p>
+<h3>GlideMix projects get their own file type. A project you drop or import now opens.</h3>
+<ul>
+<li><b>New projects are .glidemix files:</b> GlideMix projects used the .aup4 extension, which Audacity 4 also uses. On a computer with Audacity, a project could show up as an Audacity file and open in Audacity. New projects are now saved as .glidemix, show the GlideMix icon, and open in GlideMix with a double-click (Windows and Mac). Your older .aup4 projects still open and save as before. Save project as makes a .glidemix copy.</li>
+<li><b>Opening a project by dropping or importing it:</b> dropping a project file on GlideMix while a project was open, or picking it in File &gt; Import, did nothing and left an empty project. Now the project opens. If the open project has unsaved changes, GlideMix asks to save it first.</li>
+<li><b>Windows: the window keeps its size:</b> opening a project while GlideMix was already open (for example with a double-click in Explorer) made a full-size window small and pushed it half off the screen. It now stays as it was.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.20/GlideMix-Beta-v1.4.20.dmg" sparkle:edSignature="oltAUqPs8dx7jPl9sIOIHJt9oKP8q+00IqeEOO+LN1JkbQ6v6eZXXh4DkxAUumCxZavvuxPuk6j4aDisd5FxBQ==" length="469942272" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.19</title>
       <pubDate>Wed, 09 Dec 2026 06:31:06 GMT</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.19</link>
