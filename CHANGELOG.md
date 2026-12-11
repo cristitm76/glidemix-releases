@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.21 Beta · 11 Dec 2026
+- **Bar-1 tie-break:** when the top two bar phases of the DJ grid fit are within 1.2x of each other, the phase of the first detected downbeat wins. App analyser: 52 of 164 songs where most of eight DJ apps disagreed with us now agree; 1,126 other songs +4 -0; held-out 370 unchanged; Mac and Windows identical.
+- **Free timeline clicks:** with Snap on, clicks on the ruler and in the tracks no longer snap to bar lines (PlayCursorController::snapTime / clickSnapTime return the clicked time); Snap still applies to moving and trimming clips.
+- **Volume line start:** dragging the first point after a flat start keeps that stretch flat (the same rule the line end already had), so no extra point appears at the clip's start.
+
 ### v1.4.20 Beta · 9 Dec 2026
 - **.glidemix project files:** own extension and type (Mac UTI com.glidemix.project; Windows GlideMix.Project ProgID), same SQLite format inside; .aup4 still opens and saves in place and stays listed as "Open with" only, so Audacity 4 no longer takes the double-click. New projects and Save As default to .glidemix.
 - **Projects dropped or imported open:** a .glidemix/.aup4 dropped on the timeline, library or Home, or chosen in File > Import, opens as a project (with the usual save prompt) instead of failing as audio.
