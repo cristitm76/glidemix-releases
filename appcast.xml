@@ -6,6 +6,24 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.22</title>
+      <pubDate>Fri, 11 Dec 2026 22:36:02 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.22</link>
+      <sparkle:version>1.4.22</sparkle:version>
+      <sparkle:shortVersionString>1.4.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Your mix in Ableton Live, Bitwig Studio and Logic Pro. Cue points for every song. An S.O.S. loop on every song.</h3>
+<ul>
+<li><b>Round trip with Ableton Live and Bitwig Studio:</b> File &gt; Export to DAW sends the whole mix to Live (a Live Set) or to Bitwig (DAWproject). Every song is on its own track, warped on every beat, at its place in the mix, with its volume line; the tempo line comes along. Fix beats, bar 1, places or the tempo there, then File &gt; Import from DAW: GlideMix lists what changed and applies it only when you click Apply. Made and tested with Live 12 and Bitwig Studio 6.</li>
+<li><b>Export to Logic Pro:</b> one 24-bit WAV per track (what you hear: EQ, effects and the tempo line are in it) and a tempo file, so Logic&#x27;s bar lines are GlideMix&#x27;s bar lines through every tempo change. This one is one way: nothing comes back from Logic.</li>
+<li><b>GlideMix&#x27;s own cue points:</b> a song with no cue points from your DJ app now gets up to 8 hot cues, A to H, at the start of its phrases, named the way DJs name them (Intro, Buildup, Drop, Breakdown, Outro ...) and coloured like the phrase ribbon. Your DJ app&#x27;s cues still win; set Preferences &gt; Music library &gt; Cue points from to &quot;GlideMix (from the phrases)&quot; to see GlideMix&#x27;s on every song.</li>
+<li><b>Cue points go along:</b> the DAW exports get every song&#x27;s cue points as markers (&quot;Drop - song&quot;). The rekordbox XML export gives songs without cues GlideMix&#x27;s as hot cues with a memory cue at each, and the library waveforms show them. Drag a marker in Live or Bitwig and import the set back: the song keeps that cue point there, in every mix. Right-click the song &gt; Beat grid &gt; Forget moved cue points takes it back.</li>
+<li><b>An S.O.S. loop on every song:</b> a stretch near the end that loops cleanly, for when you need more time. One you set in the Beatgrid editor, else your DJ app&#x27;s S.O.S. loop, else GlideMix&#x27;s own. Right-click a song &gt; Loop S.O.S. to hear it, or Extend with S.O.S. loop to play it once, twice or four times more, on the beat, with the rest of the mix moving later. A loop you set goes into the rekordbox XML as a memory loop named &quot;S.O.S.&quot;.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.22/GlideMix-Beta-v1.4.22.dmg" sparkle:edSignature="Qe1dzc5vGW9/6R/j0A26ClZnaeZvHHniqoSd1qojXz4an2+bTJsWgbJq2X8nDxCmU9gUzoDbIiZlX19dq74XCA==" length="470344192" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.21</title>
       <pubDate>Fri, 11 Dec 2026 13:32:30 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.21</link>

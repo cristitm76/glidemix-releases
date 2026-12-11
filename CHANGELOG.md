@@ -8,6 +8,12 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.22 Beta · 11 Dec 2026
+- **DAW round trip:** File > Export to DAW writes an Ableton Live Set (.als) or a DAWproject (Bitwig Studio) with one track per song, warp markers on every beat, clip places, volume lines and the tempo map, plus a .glidemix.json link. File > Import from DAW reads the set back, matches clips to songs and lists beat-grid, bar-1, place and tempo changes; nothing is applied before Apply. Logic Pro export: one 24-bit WAV per track plus a tempo map.
+- **Own cue points:** up to 8 hot cues (A-H) from the phrase analysis for songs without DJ-app cues; Preferences > Music library > Cue points from picks the source. Stored per file in the library (mixhouse_cues), so one set serves every mix.
+- **Cues in exports:** DAW exports write cue markers (Live locators, DAWproject markers); markers moved in Live or Bitwig come back on import as the song's own cue points (Beat grid > Forget moved cue points removes them). rekordbox XML export writes GlideMix cues as hot cues with a memory cue at each for songs without their own.
+- **S.O.S. loops:** a clean-looping region near each song's end (hand-set in the Beatgrid editor > DJ app > GlideMix's own); Loop S.O.S. and Extend with S.O.S. loop (1, 2 or 4 more times, on the beat, later clips moved); a hand-set loop goes into the rekordbox XML as a memory loop named "S.O.S.".
+
 ### v1.4.21 Beta · 11 Dec 2026
 - **Bar-1 tie-break:** when the top two bar phases of the DJ grid fit are within 1.2x of each other, the phase of the first detected downbeat wins. App analyser: 52 of 164 songs where most of eight DJ apps disagreed with us now agree; 1,126 other songs +4 -0; held-out 370 unchanged; Mac and Windows identical.
 - **Free timeline clicks:** with Snap on, clicks on the ruler and in the tracks no longer snap to bar lines (PlayCursorController::snapTime / clickSnapTime return the clicked time); Snap still applies to moving and trimming clips.
