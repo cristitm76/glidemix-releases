@@ -8,6 +8,12 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.23 Beta · 12 Dec 2026
+- **Own cue points, edited:** add (clip menu at the click point, or a loop cue from a time selection, one per song), drag (snaps to beats with SYNC, clamped to the clip), rename, re-slot as hot cue A-H or memory cue, colour and delete, on the timeline and in the Beatgrid editor (HOT CUES A-H, MEMORY, LOOP). The first edit copies the shown set into the song's own set in the library (mixhouse_cues); every edit is one undo step. Library item renamed Edit Beat Grid and Cues…; "Forget moved cue points" is now "Forget my cue points". Toolbar Cues button hides cue flags and the S.O.S. band.
+- **Lanes kept on append:** a song added after the end of a lanes mix no longer re-deals every song round-robin over the lanes (applyOrder skips the relayout when only the last song moves). Reported by Marcel.
+- **rekordbox load:** the end of the first rekordbox index read no longer stalls the UI (653 ms → 21 ms with 32,743 tracks).
+- **Fixes from a bug sweep:** undo/redo rewrites only the songs whose cue steps it crosses; Beatgrid editor grid undo no longer touches cues; hidden cue flags take no clicks; a jitter click no longer saves a cue move; a drag cancelled by the window ends cleanly; empty names are refused; two settings listeners on the same object merged (the second was silently dropped).
+
 ### v1.4.22 Beta · 11 Dec 2026
 - **DAW round trip:** File > Export to DAW writes an Ableton Live Set (.als) or a DAWproject (Bitwig Studio) with one track per song, warp markers on every beat, clip places, volume lines and the tempo map, plus a .glidemix.json link. File > Import from DAW reads the set back, matches clips to songs and lists beat-grid, bar-1, place and tempo changes; nothing is applied before Apply. Logic Pro export: one 24-bit WAV per track plus a tempo map.
 - **Own cue points:** up to 8 hot cues (A-H) from the phrase analysis for songs without DJ-app cues; Preferences > Music library > Cue points from picks the source. Stored per file in the library (mixhouse_cues), so one set serves every mix.

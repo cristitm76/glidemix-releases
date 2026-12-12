@@ -66,6 +66,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.23: your own cue points, and adding a song keeps your lanes**
+- **Your own cue points on the timeline:** right-click a song > Add cue point here, or select part of it > Add loop cue from selection. Drag a cue's flag to move it (on the beat while SYNC is on), double-click to rename it, right-click it for Hot cue A to H, Memory cue, Color and Delete. Every edit can be undone.
+- **Hot cue pads in the Beatgrid editor:** HOT CUES A to H and MEMORY, like a DJ deck, with loop cues when LOOP is on. In the library: right-click a song > Edit Beat Grid and Cues….
+- **Your cues belong to the song:** every mix, the library's waveforms, the DAW exports and the rekordbox XML export show them; your DJ app's library is never changed. Beat grid > Forget my cue points goes back. A new **Cues** button hides or shows every cue flag.
+- **Adding a song keeps your lanes:** in a mix where songs share lanes, only the new song moves now. Thanks to Marcel for the report.
+- **No pause when rekordbox finishes loading:** 653 ms → 21 ms on a small Windows PC with 32,743 songs.
+
 **New in 1.4.22: your mix in Ableton Live, Bitwig Studio and Logic Pro, cue points for every song, an S.O.S. loop on every song**
 - **Round trip with Ableton Live and Bitwig Studio:** File > Export to DAW sends the whole mix to Live (a Live Set) or to Bitwig (DAWproject): every song on its own track, warped on every beat, at its place in the mix, with its volume line and the tempo line. Fix beats, bar 1, places or the tempo there, then File > Import from DAW: GlideMix lists what changed and applies it only when you click Apply.
 - **Export to Logic Pro:** one 24-bit WAV per track and a tempo file, so Logic's bar lines are GlideMix's bar lines through every tempo change (one way).
