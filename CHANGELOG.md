@@ -8,6 +8,14 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.24 Beta · 12 Dec 2026
+- **DJ controllers:** 123 ready-made mappings (122 converted from Mixxx's controller library, GPL-2.0-or-later, authors credited; Hercules DJControl MIX our own) in Preferences > Controllers > Supported controllers; plugged-in ones listed first, Install connects at once and on every start. Play, Cue, Sync, channel faders, EQ, filter, hot cues, sampler pads (stem holds) and Reloop map to GlideMix controls; deck n = lane n.
+- **Import from DJ apps:** reads controller mappings from VirtualDJ, djay, rekordbox (.midi.csv, including the mappings built into rekordbox: 38 more Pioneer DJ / AlphaTheta models), Serato DJ (preset XML), Traktor (.tsi, Generic MIDI devices) and Mixxx (.midi.xml); a search box when more than six are found.
+- **MIDI learn:** Add mapping and press or move the control, or the toolbar MIDI button then a control on screen. Soft takeover, 14-bit faders, Modifier 1-4 (Shift).
+- **Volume fader = volume line:** a controller's channel fader writes the song's volume line at the playhead, one undo step per move.
+- **S.O.S. hold in Perform:** S.O.S. (Alt+S) during Perform repeats the song's S.O.S. bars until pressed again; Now Playing counts down (S.O.S. IN n BARS, READY, ARMED, HOLD).
+- **Cue points:** click a cue letter on a library waveform to preview from it; Forget my cue points is one undo step.
+
 ### v1.4.23 Beta · 12 Dec 2026
 - **Own cue points, edited:** add (clip menu at the click point, or a loop cue from a time selection, one per song), drag (snaps to beats with SYNC, clamped to the clip), rename, re-slot as hot cue A-H or memory cue, colour and delete, on the timeline and in the Beatgrid editor (HOT CUES A-H, MEMORY, LOOP). The first edit copies the shown set into the song's own set in the library (mixhouse_cues); every edit is one undo step. Library item renamed Edit Beat Grid and Cues…; "Forget moved cue points" is now "Forget my cue points". Toolbar Cues button hides cue flags and the S.O.S. band.
 - **Lanes kept on append:** a song added after the end of a lanes mix no longer re-deals every song round-robin over the lanes (applyOrder skips the relayout when only the last song moves). Reported by Marcel.

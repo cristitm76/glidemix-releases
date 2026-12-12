@@ -57,7 +57,8 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 16. **Export and sharing:** the mix in common audio formats or **each track separately (stems)**, tracklists and cue sheets, a loudness report, and broadcasting to Shoutcast or Icecast.
 17. **Play it live:** perform the mix while you preview another spot, with separate audience and headphone outputs; tempo and play shared over Ableton Link.
 18. **A DJ clock:** time left in the song, bar and beat, phrase and bars left, countdown to the next mix, tempo and stretch, key, energy, CPU, disk and memory, flashing before the end like a deck; the mix at a glance in the bottom bar.
-19. **Your workspace:** waveforms, see-through song backgrounds, track colours, lane heights, toolbars, themes, shortcuts and library columns.
+19. **DJ controllers:** over 130 supported with ready-made mappings, import from VirtualDJ, djay, rekordbox, Serato, Traktor and Mixxx, and MIDI learn for anything that sends MIDI.
+20. **Your workspace:** waveforms, see-through song backgrounds, track colours, lane heights, toolbars, themes, shortcuts and library columns.
 
 ## What it does
 
@@ -65,6 +66,15 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 1.4.24: over 130 DJ controllers supported, and S.O.S. hold in Perform**
+- **123 ready-made controller mappings:** Preferences > Controllers > Supported controllers, search for yours, click Install and plug it in. Play, Cue, Sync, channel faders, EQ, filter, hot-cue pads, sampler pads (stems) and Reloop drive your mix. Deck 1 is lane 1, deck 2 lane 2. Full list: [glidemix.com/compatible-dj-controllers](https://glidemix.com/compatible-dj-controllers). More controllers are coming.
+- **Import your mapping from another DJ app:** VirtualDJ, djay, rekordbox, Serato DJ, Traktor and Mixxx. With rekordbox installed, 38 more Pioneer DJ and AlphaTheta controllers work through rekordbox's own mappings.
+- **MIDI learn for any controller, pad box or keyboard:** click MIDI in the toolbar, click a button or knob on screen and move the control. Soft takeover, 14-bit faders, your own Shift.
+- **The volume fader moves the song's volume line**, so your moves stay in the mix; each move is one undo step.
+- **S.O.S. hold in Perform:** press S.O.S. (Alt+S) while Perform plays: the song's S.O.S. bars repeat until you press it again, then the mix goes on.
+- **Cue points:** click a cue's letter in the library to preview from there; Forget my cue points can be undone.
+- Thanks to the Mixxx project and its mapping authors: 122 ready-made mappings come from Mixxx's controller library (GPL-2.0-or-later), each naming its authors in GlideMix.
 
 **New in 1.4.23: your own cue points, and adding a song keeps your lanes**
 - **Your own cue points on the timeline:** right-click a song > Add cue point here, or select part of it > Add loop cue from selection. Drag a cue's flag to move it (on the beat while SYNC is on), double-click to rename it, right-click it for Hot cue A to H, Memory cue, Color and Delete. Every edit can be undone.
