@@ -6,6 +6,27 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.26</title>
+      <pubDate>Sun, 13 Dec 2026 15:31:20 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.26</link>
+      <sparkle:version>1.4.26</sparkle:version>
+      <sparkle:shortVersionString>1.4.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Two fixes: Preferences opens at once, and rekordbox&#x27;s own controller mappings show up on Windows.</h3>
+<ul>
+<li><b>Preferences opens at once:</b> opening Preferences froze GlideMix for 10 to 20 seconds (also in 1.4.24 and 1.4.25) while the Controllers page searched your disk for DJ app mappings. That search now runs in the background, and the Controllers page shows &quot;Looking for DJ app mappings on this computer...&quot; until the list comes. In this release&#x27;s test Preferences opened in 0.3 s on the Mac (was about 10 s) and 0.5 s on Windows (was about 22 s).</li>
+<li><b>Windows: rekordbox&#x27;s own mappings:</b> Preferences &gt; Controllers &gt; Import from DJ apps now finds the controller mappings that come with rekordbox (rekordbox keeps them in its version folder under Program Files). On our test PC the list went from none to 69 rekordbox mappings.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>
+<h3>Highlights</h3>
+<ul>
+<li><b>Over 130 DJ controllers supported, and more coming:</b> 123 ready-made mappings, import from rekordbox, Serato, Traktor, VirtualDJ, djay and Mixxx, and MIDI learn for anything else.</li>
+<li><b>Perform plays your mix live without a break:</b> in this release&#x27;s test a 4-song mix with 3 transitions played for 4 minutes on the Mac and over 2 minutes on Windows with 0 dropouts.</li>
+</ul>
+<p>New in 1.4.25: two decks, Stream Deck and OSC. Step by step: glidemix.com/stream-deck-osc-dj-control</p>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.26/GlideMix-Beta-v1.4.26.dmg" sparkle:edSignature="Z7Bw6OcJWd1jyQdRWgYiloT730dTvadX2cz/sau34DqPIYR+ggWF4Vvv1X5zDpoZ2mUHSO30eEWnBsjHkxRaBw==" length="470727680" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.25</title>
       <pubDate>Sun, 13 Dec 2026 12:25:01 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.25</link>

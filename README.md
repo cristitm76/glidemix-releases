@@ -67,6 +67,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.26 (quick update): Preferences opens at once, rekordbox's own mappings on Windows**
+- **Preferences opens at once:** it used to freeze for 10 to 20 seconds while the Controllers page searched for DJ app mappings; that search now runs in the background (0.3 s on our test Mac, 0.5 s on Windows).
+- **Windows:** Preferences > Controllers > Import from DJ apps now lists the controller mappings that come with rekordbox (69 on our test PC).
+
 **New in 1.4.25: two decks, a Stream Deck and OSC**
 - **Two decks, like a DJ app:** the songs of your mix take turns on Deck 1 and Deck 2. PLAY on the other deck brings its song in from its CUE point, the crossfader fades between the two decks inside a transition, the tempo faders write the TEMPO line, MASTER and HEADPHONES set what the audience and your headphones hear; hot cues A to H, loops and jog wheels too. The Hercules DJControl MIX mapping has all of it, with its lights.
 - **The transition mixer from your controller:** each deck's channel fader, HI, MID, LOW, COLOR and KILLs write the transition under the playhead, recorded as you move while the mix plays.

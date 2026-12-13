@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.26 Beta · 13 Dec 2026
+- **Preferences opens at once:** the Controllers page searches for DJ app mapping files on a background thread (was on the UI thread: 10-14 s on Mac, ~22 s on Windows, also in 1.4.24-1.4.25); "Looking for DJ app mappings on this computer..." until the list comes. Measured: Mac 0.3 s, Windows 0.5 s.
+- **Windows:** Import from DJ apps also looks in Program Files\rekordbox\rekordbox <version>\MidiMappings, so rekordbox's own mappings are listed (69 with rekordbox 7.2.19).
+
 ### v1.4.25 Beta · 13 Dec 2026
 - **Two decks:** songs alternate on Deck 1 and Deck 2 (shown on each song while a controller is connected). PLAY on the playing deck = play/pause, on the other deck = Mix Now from its CUE point; CUE sets/returns to the CUE point; crossfader inside a transition (holds where released); tempo faders write the TEMPO line (±8 %); MASTER and HEADPHONES; hot cues A-H, loops 1/8 to 8 beats, jog wheels. Hercules DJControl MIX mapping updated by itself on the first start.
 - **Transition mixer from a controller:** channel fader, HI, MID, LOW, COLOR and KILL HI/MID/LOW per deck write the transition lines under the playhead (recorded while playing, one point when stopped), soft takeover, one undo step per move.
