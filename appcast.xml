@@ -6,6 +6,31 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.25</title>
+      <pubDate>Sun, 13 Dec 2026 12:25:01 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.25</link>
+      <sparkle:version>1.4.25</sparkle:version>
+      <sparkle:shortVersionString>1.4.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Two decks, a Stream Deck and OSC: control the transition mixer and the effects from any controller.</h3>
+<ul>
+<li><b>Two decks, like a DJ app:</b> the songs of your mix take turns on Deck 1 and Deck 2 (song 1 on deck 1, song 2 on deck 2, song 3 on deck 1 again), and each song shows its deck while a controller is connected. PLAY on the deck you hear pauses or plays the mix; on the other deck it brings that song in from its CUE point (Mix Now). CUE sets the CUE point when stopped and returns to it while playing. The crossfader fades between the two decks inside a transition and holds where you let go. The tempo faders write the TEMPO line (±8 % around the project tempo). MASTER and HEADPHONES set what the audience and your headphones hear. Hot-cue pads A to H jump to a cue or set one, loop pads loop 1/8 to 8 beats, jog wheels move the playhead. The <b>Hercules DJControl MIX</b> mapping has all of it, with its lights; on other controllers, map these with MIDI learn.</li>
+<li><b>The transition mixer from your controller:</b> each deck&#x27;s channel fader, HI, MID, LOW, COLOR and KILL HI / MID / LOW write the lines of the transition under the playhead. While the mix plays your move is recorded as it goes; stopped, it sets one point at the playhead; the value holds to the end of the transition. Soft takeover, one undo step per move.</li>
+<li><b>Effects from your controller:</b> level and on/off of the transition FX (1 to 4), amount and on/off of the first three DJ effects on each deck&#x27;s song, and Main FX (filter, resonance, echo, reverb, roll, all off).</li>
+<li><b>Stream Deck:</b> every deck control has a keyboard shortcut (Deck 1/2 PLAY and CUE, crossfader, tempo, deck volumes, master volume, Mix Now, Perform; change them in Preferences &gt; Shortcuts). On a Mac, Preferences &gt; Controllers &gt; Stream Deck &gt; Install the Stream Deck+ layout adds a ready-made profile: 8 keys and 4 dials. The Stream Deck app needs Accessibility access.</li>
+<li><b>OSC (TouchOSC, Open Stage Control):</b> Preferences &gt; Controllers &gt; OSC &gt; Receive OSC (off by default, UDP port 8000). Your OSC app shows up as a controller: learn its faders and buttons like a MIDI controller&#x27;s. Apps that can&#x27;t learn send to fixed /glidemix/ addresses, e.g. /glidemix/crossfader or /glidemix/mixer/d1/low.</li>
+<li><b>Hercules DJControl MIX owners:</b> PLAY and CUE now work per deck as above; your installed mapping is updated by itself on the first start.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>
+<h3>Highlights</h3>
+<ul>
+<li><b>Over 130 DJ controllers supported, and more coming:</b> 123 ready-made mappings, import from rekordbox, Serato, Traktor, VirtualDJ, djay and Mixxx, and MIDI learn for anything else.</li>
+<li><b>Perform plays your mix live without a break:</b> in this release&#x27;s test it played a 4-song mix with 3 transitions for about 10 minutes on the Mac with 0 dropouts.</li>
+</ul>
+<p>Stream Deck and OSC, step by step: glidemix.com/stream-deck-osc-dj-control</p>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.25/GlideMix-Beta-v1.4.25.dmg" sparkle:edSignature="+/5lIezgrMnA2EBaUg6LWXD7X5vzQ6r9sJYIdWRpIy7v18cw7HwIUI4d/6l5jy8qDKE3pqXxmaDQv5S1gk/1AQ==" length="470793216" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.24</title>
       <pubDate>Sat, 12 Dec 2026 22:06:54 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.24</link>

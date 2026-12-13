@@ -8,6 +8,14 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.25 Beta · 13 Dec 2026
+- **Two decks:** songs alternate on Deck 1 and Deck 2 (shown on each song while a controller is connected). PLAY on the playing deck = play/pause, on the other deck = Mix Now from its CUE point; CUE sets/returns to the CUE point; crossfader inside a transition (holds where released); tempo faders write the TEMPO line (±8 %); MASTER and HEADPHONES; hot cues A-H, loops 1/8 to 8 beats, jog wheels. Hercules DJControl MIX mapping updated by itself on the first start.
+- **Transition mixer from a controller:** channel fader, HI, MID, LOW, COLOR and KILL HI/MID/LOW per deck write the transition lines under the playhead (recorded while playing, one point when stopped), soft takeover, one undo step per move.
+- **Effects from a controller:** transition FX 1-4 level and on/off, the first three DJ effects per deck, Main FX (filter, resonance, echo, reverb, roll, all off).
+- **Stream Deck:** keyboard shortcuts for every deck control (Preferences > Shortcuts); Mac: ready-made Stream Deck+ profile (8 keys, 4 dials) from Preferences > Controllers.
+- **OSC input:** UDP (default port 8000, off by default); OSC apps show up as a controller for learn; fixed /glidemix/<control> and /glidemix/action/<action> addresses.
+- **Mac:** plugging in and unplugging MIDI controllers is seen again on current macOS.
+
 ### v1.4.24 Beta · 12 Dec 2026
 - **DJ controllers:** 123 ready-made mappings (122 converted from Mixxx's controller library, GPL-2.0-or-later, authors credited; Hercules DJControl MIX our own) in Preferences > Controllers > Supported controllers; plugged-in ones listed first, Install connects at once and on every start. Play, Cue, Sync, channel faders, EQ, filter, hot cues, sampler pads (stem holds) and Reloop map to GlideMix controls; deck n = lane n.
 - **Import from DJ apps:** reads controller mappings from VirtualDJ, djay, rekordbox (.midi.csv, including the mappings built into rekordbox: 38 more Pioneer DJ / AlphaTheta models), Serato DJ (preset XML), Traktor (.tsi, Generic MIDI devices) and Mixxx (.midi.xml); a search box when more than six are found.

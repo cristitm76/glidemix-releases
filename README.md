@@ -57,7 +57,7 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 16. **Export and sharing:** the mix in common audio formats or **each track separately (stems)**, tracklists and cue sheets, a loudness report, and broadcasting to Shoutcast or Icecast.
 17. **Play it live:** perform the mix while you preview another spot, with separate audience and headphone outputs; tempo and play shared over Ableton Link.
 18. **A DJ clock:** time left in the song, bar and beat, phrase and bars left, countdown to the next mix, tempo and stretch, key, energy, CPU, disk and memory, flashing before the end like a deck; the mix at a glance in the bottom bar.
-19. **DJ controllers:** over 130 supported with ready-made mappings, import from VirtualDJ, djay, rekordbox, Serato, Traktor and Mixxx, and MIDI learn for anything that sends MIDI.
+19. **DJ controllers, Stream Deck and OSC:** over 130 controllers supported with ready-made mappings, import from VirtualDJ, djay, rekordbox, Serato, Traktor and Mixxx, and MIDI learn for anything that sends MIDI; two decks, the transition mixer and the effects from your controller; Stream Deck shortcuts and OSC apps (TouchOSC, Open Stage Control).
 20. **Your workspace:** waveforms, see-through song backgrounds, track colours, lane heights, toolbars, themes, shortcuts and library columns.
 
 ## What it does
@@ -66,6 +66,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 1.4.25: two decks, a Stream Deck and OSC**
+- **Two decks, like a DJ app:** the songs of your mix take turns on Deck 1 and Deck 2. PLAY on the other deck brings its song in from its CUE point, the crossfader fades between the two decks inside a transition, the tempo faders write the TEMPO line, MASTER and HEADPHONES set what the audience and your headphones hear; hot cues A to H, loops and jog wheels too. The Hercules DJControl MIX mapping has all of it, with its lights.
+- **The transition mixer from your controller:** each deck's channel fader, HI, MID, LOW, COLOR and KILLs write the transition under the playhead, recorded as you move while the mix plays.
+- **Effects from your controller:** transition FX 1 to 4, the first three DJ effects on each deck's song, and Main FX.
+- **Stream Deck:** every deck control has a keyboard shortcut; on a Mac, Preferences > Controllers > Stream Deck installs a ready-made Stream Deck+ layout.
+- **OSC:** Preferences > Controllers > OSC > Receive OSC (UDP port 8000). Learn your OSC app's faders and buttons like a MIDI controller's, or send to fixed /glidemix/ addresses. Step by step: [glidemix.com/stream-deck-osc-dj-control](https://glidemix.com/stream-deck-osc-dj-control)
 
 **New in 1.4.24: over 130 DJ controllers supported, and S.O.S. hold in Perform**
 - **123 ready-made controller mappings:** Preferences > Controllers > Supported controllers, search for yours, click Install and plug it in. Play, Cue, Sync, channel faders, EQ, filter, hot-cue pads, sampler pads (stems) and Reloop drive your mix. Deck 1 is lane 1, deck 2 lane 2. Full list: [glidemix.com/compatible-dj-controllers](https://glidemix.com/compatible-dj-controllers). More controllers are coming.
