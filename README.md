@@ -67,6 +67,14 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.27: about 50 fixes from a full test of every feature**
+- **Crashes and freezes fixed:** quitting with an effect window open, resizing or scrolling songs with cue flags, opening some projects, and a freeze in the library sidebar.
+- **Your work comes back after a crash:** the newest session reopens with its Main FX; older unsaved sessions wait at the top of File > Open Recent.
+- **Mix Now tells you why** when it can't mix, and a song gets its beat grid as soon as its analysis is done.
+- **Songs opened from Finder or Explorer** join your Music Collection and are analysed for the mix.
+- **Undo and Redo** bring back transition effects and names, Match keys, the master fader and volume points.
+- **Windows:** file pickers open in Documents, and analysis frees its memory when it is done.
+
 **New in 1.4.26 (quick update): Preferences opens at once, rekordbox's own mappings on Windows**
 - **Preferences opens at once:** it used to freeze for 10 to 20 seconds while the Controllers page searched for DJ app mappings; that search now runs in the background (0.3 s on our test Mac, 0.5 s on Windows).
 - **Windows:** Preferences > Controllers > Import from DJ apps now lists the controller mappings that come with rekordbox (69 on our test PC).

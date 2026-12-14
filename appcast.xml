@@ -6,6 +6,32 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.27</title>
+      <pubDate>Mon, 14 Dec 2026 20:39:05 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.27</link>
+      <sparkle:version>1.4.27</sparkle:version>
+      <sparkle:shortVersionString>1.4.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>About 50 fixes. We tested every feature of GlideMix, one by one, on Mac and Windows, and fixed what we found.</h3>
+<ul>
+<li><b>Crashes and freezes:</b> no more crash when you quit with an effect window open, when you resize or scroll songs that show cue flags, or when you open some projects. No more freeze in the library sidebar.</li>
+<li><b>Your work comes back after a crash:</b> GlideMix reopens your newest session with its Main FX. If there were more unsaved sessions, they wait at the top of File &gt; Open Recent, and a note tells you so. The project is also backed up after Undo and Redo.</li>
+<li><b>Mix Now tells you why:</b> if Mix Now can&#x27;t mix, the status line says why. For example, the song at the playhead has no beat grid yet, or there is no next song. A song placed before its analysis was done now gets its grid as soon as the analysis finishes, with no restart.</li>
+<li><b>Songs opened from Finder or Explorer</b> (Open With &gt; GlideMix Studio) join your Music Collection and are analysed for the mix.</li>
+<li><b>Undo and Redo:</b> they now bring back a transition&#x27;s effects, its name and its on/off state, Match keys, the master fader and volume points. Update beat in the Beat window is one step.</li>
+<li><b>Transitions keep their names</b> when you drag a song to another lane or spread your songs over the Legendary lanes.</li>
+<li><b>Windows:</b> file pickers open in Documents instead of GlideMix&#x27;s program folder. Analysis frees its memory when it is done (it kept gigabytes).</li>
+<li><b>And more:</b> the library updates every list when you remove songs, the Related tab and Show in Library work again, Presets opens in the transition window, typing in the Shortcuts search no longer freezes, and File &gt; Import on the Mac accepts .m4a songs and GlideMix projects.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>
+<h3>Highlights</h3>
+<ul>
+<li><b>Over 130 DJ controllers supported, and more coming:</b> 123 ready-made mappings, import from rekordbox, Serato, Traktor, VirtualDJ, djay and Mixxx, and MIDI learn for anything else.</li>
+<li><b>Perform plays your mix live without a break:</b> in this release&#x27;s test a 4-song mix with 3 transitions played for over 2 minutes on the Mac and 6 minutes on Windows with 0 dropouts.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.27/GlideMix-Beta-v1.4.27.dmg" sparkle:edSignature="4R3x7uFJk71hYUqosO3BPH/RYZQHsEGaXSHL3rSds0kb8QuSZR3kkkKuEz723z3ReCgFxLpAMcKGtR1RWvV7BA==" length="470887936" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.26</title>
       <pubDate>Sun, 13 Dec 2026 15:31:20 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.26</link>

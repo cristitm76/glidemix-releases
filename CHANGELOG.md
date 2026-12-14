@@ -8,6 +8,18 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.27 Beta · 14 Dec 2026
+- **Full regression:** every feature tested one by one on Mac and Windows (846 checks, docs in the source); about 50 fixes.
+- **Crashes:** quit with an effect window open (effect window updated after its effect was gone), resizing/scrolling clips with cue flags (cue flags refreshed after the resize, not inside it), opening a project whose effects list built a row without context. **Freeze:** the library sidebar no longer lists every Quick Link and drive before it is opened.
+- **Session restore:** Main FX come back; with several crashed sessions the newest reopens and the older ones go to the top of Open Recent with a note; the project is backed up after Undo and Redo too.
+- **Mix Now:** says in the status line why it did nothing (no beat grid yet, nothing playing, no next song, already coming in, would land on another clip); a song placed before its analysis gets its grid when the analysis finishes.
+- **Finder / Explorer:** songs opened with GlideMix are added to the Music Collection (insert-only) and new ones analysed.
+- **Undo/Redo:** transition effects, names and on/off state; Match keys; master fader; volume points; Update beat is one step; a volume-line undo refreshes only that song.
+- **Transitions keep their names** when a song moves to another lane or songs are dealt over the Legendary lanes; a split song comes in whole when the OUT before it moves.
+- **Library:** removing songs updates every list and the count; Show in Library keeps the Related tab; the Related button opens its tab; Cmd+Up/Down in a locked or sorted playlist no longer moves a project track; too-broad music folders are never saved.
+- **Windows:** file pickers without a folder of their own start in Documents; idle beat models are freed after a batch (GBs of memory); a busy running copy keeps a second one from starting, and says why.
+- **Also:** Shortcuts search no longer rebuilds the list per letter; Mac File > Import accepts .m4a and projects; Presets opens in the transition window and mixer; stem lanes belong to their song in the Project tab; tabs survive a restart after running maximized; licence window shows the introductory price without a struck-through price; fewer log warnings.
+
 ### v1.4.26 Beta · 13 Dec 2026
 - **Preferences opens at once:** the Controllers page searches for DJ app mapping files on a background thread (was on the UI thread: 10-14 s on Mac, ~22 s on Windows, also in 1.4.24-1.4.25); "Looking for DJ app mappings on this computer..." until the list comes. Measured: Mac 0.3 s, Windows 0.5 s.
 - **Windows:** Import from DJ apps also looks in Program Files\rekordbox\rekordbox <version>\MidiMappings, so rekordbox's own mappings are listed (69 with rekordbox 7.2.19).
