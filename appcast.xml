@@ -6,6 +6,21 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.29</title>
+      <pubDate>Tue, 15 Dec 2026 11:33:19 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.29</link>
+      <sparkle:version>1.4.29</sparkle:version>
+      <sparkle:shortVersionString>1.4.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>## GlideMix Studio Beta v1.4.29 · quick fix</p>
+<h3>Windows: 1.4.28 stopped right at start. Once the setup wizard had saved your waveform choice, GlideMix 1.4.28 for Windows closed by itself every time it started. 1.4.29 reads that setting correctly. Nothing you saved is lost: your library, projects and settings come back as they were.</h3>
+<p>If you are on 1.4.28 for Windows, download the 1.4.29 setup below and run it over your install.</p>
+<p>On the Mac 1.4.28 worked; 1.4.29 is the same as 1.4.28 there, with this fix inside.</p>
+<p>Everything new in 1.4.28 (over 30 fixes from the second round of our full test) is in the [1.4.28 notes](https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.28).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v1.4.29.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v1.4.29-x64-setup.exe` · source `GlideMix-1.4.29-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.29/GlideMix-Beta-v1.4.29.dmg" sparkle:edSignature="nUemKOyo07pxchzWJDURSMD2E9ITQzHnJiTddHLxiQqLeTO6O49+F5gslg8eJ6c978tVP2Iyup03RUpPGYiYCw==" length="470825472" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.28</title>
       <pubDate>Tue, 15 Dec 2026 10:15:20 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.28</link>

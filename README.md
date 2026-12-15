@@ -67,6 +67,9 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.29 (quick fix): Windows starts again**
+- **Windows:** 1.4.28 closed by itself at every start once the setup wizard had saved your waveform choice. 1.4.29 reads that setting correctly; your library, projects and settings are kept.
+
 **New in 1.4.28: over 30 fixes, the second round from the full test**
 - **Transitions stay as you made them:** a bass swap keeps its type when you drag it, and a cut song (Split, Cmd+D) keeps its transitions on the right pieces.
 - **Legendary never rearranges your mix:** switching to it changes the view only; songs move onto lanes only when you pick a number in Lanes.

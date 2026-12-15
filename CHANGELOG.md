@@ -8,6 +8,9 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.29 Beta · 15 Dec 2026
+- **Windows start crash fixed:** 1.4.28 read the waveform switch (each workspace keeps its own look, new in 1.4.28) as a number; the Windows .ini keeps it as the text "false", and the text-to-number step threw and stopped the app at start. Text values read as numbers now never throw ("true" = 1, "false" = 0). The 1.4.28 Windows setup was taken off its release once found.
+
 ### v1.4.28 Beta · 15 Dec 2026
 - **Second round of the full regression:** Chris's answers to the open questions, built and tested on Mac and Windows (over 30 fixes).
 - **Transitions:** a named transition keeps its type when it or its songs are dragged; a cut song (Split, Cmd+D) keeps its transitions (first piece the incoming, last piece the outgoing), through Undo and Redo.
