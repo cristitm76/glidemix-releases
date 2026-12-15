@@ -8,6 +8,17 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v1.4.28 Beta · 15 Dec 2026
+- **Second round of the full regression:** Chris's answers to the open questions, built and tested on Mac and Windows (over 30 fixes).
+- **Transitions:** a named transition keeps its type when it or its songs are dragged; a cut song (Split, Cmd+D) keeps its transitions (first piece the incoming, last piece the outgoing), through Undo and Redo.
+- **Legendary:** switching to it or opening a project in it changes the view only; songs move onto lanes only when a number is picked in Lanes. Each workspace keeps its own waveform look and track view, and a workspace switch no longer writes one toolbar into another.
+- **Export:** MP3s under 192 kbps get a -3 dBTP ceiling (-4 under 128) so the encoded file stays under 0; the demo voice goes before the limiter; a dropped song's tags no longer become the mix's tags (Windows MP3s carried the last song's title and artist).
+- **Perform:** the time readout shows the room's position; on a 2-output device with no headphones device, Play stays off while performing and a note says why.
+- **Undo/History:** adding or removing a Main FX plug-in, switching a transition off or on, removing it and S.O.S. extend are one named step each; a picked preset's name shows at once; closing Pitch and speed without a change adds no step.
+- **Tempo:** double/half-time matching only within 8% of the mix tempo; when Follow tracks turns on for a far song, the status line says how much slower or faster it is.
+- **Shortcuts:** Collapse all tracks Cmd+Option+C / Ctrl+Alt+C (Cmd+Shift+C stays Copy), Expand all tracks Cmd+Option+E (Mac); Windows Redo also Ctrl+Y; plug-ins listed by name, (AU)/(VST3) when both exist.
+- **Also:** zoom toggle keeps the playhead still; Delete leaves a gap without asking; Play past an active loop starts at the loop; transition-window effects are saved with the project; a scan clears the missing mark from songs that are back; stems install shows the MB downloaded; on-screen MIDI learn listens to every enabled controller; closing Preferences no longer scrolls the tracks; the greyed Relink button is hidden; a plain click on a song's title bar selects it alone.
+
 ### v1.4.27 Beta · 14 Dec 2026
 - **Full regression:** every feature tested one by one on Mac and Windows (846 checks, docs in the source); about 50 fixes.
 - **Crashes:** quit with an effect window open (effect window updated after its effect was gone), resizing/scrolling clips with cue flags (cue flags refreshed after the resize, not inside it), opening a project whose effects list built a row without context. **Freeze:** the library sidebar no longer lists every Quick Link and drive before it is opened.

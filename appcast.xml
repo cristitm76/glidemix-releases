@@ -6,13 +6,42 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 1.4.28</title>
+      <pubDate>Tue, 15 Dec 2026 10:15:20 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.28</link>
+      <sparkle:version>1.4.28</sparkle:version>
+      <sparkle:shortVersionString>1.4.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p># GlideMix Studio v1.4.28</p>
+<h3>Over 30 fixes, the second round from our full test of every feature on Mac and Windows.</h3>
+<ul>
+<li><b>Transitions stay as you made them:</b> a bass swap keeps its type when you drag it or its songs, and a cut song (Split, Cmd+D) keeps its transitions on the right pieces, also through Undo and Redo.</li>
+<li><b>Legendary never rearranges your mix:</b> switching to it (or opening a project in it) changes the view only. Songs move onto lanes only when you pick a number in Lanes.</li>
+<li><b>Cleaner MP3s:</b> MP3s under 192 kbps are limited a little lower (−3 dBTP, −4 under 128 kbps), so the encoded file stays under 0 dB. An exported MP3 carries the mix&#x27;s own tags, not the last song&#x27;s (Windows).</li>
+<li><b>Perform:</b> the time readout shows what the room hears. On a device with only 2 outputs, the headphone preview never reaches the room; GlideMix says so when Perform starts.</li>
+<li><b>Undo and History:</b> adding a Main FX plug-in, switching a transition off or on, removing it, picking a preset and S.O.S. extend are one step each, named for what you did.</li>
+<li><b>Follow tracks tells you why:</b> when a song far from the mix tempo turns it on, the status line says how much slower or faster the song is. Double- or half-time matching only happens within 8% of the mix tempo (96 BPM hip-hop after a 155 BPM track stays at 96).</li>
+<li><b>Each workspace keeps its own waveform look and track view</b>, and switching workspaces no longer mixes up their toolbars.</li>
+<li><b>Shortcuts:</b> Collapse all tracks is Cmd+Option+C (Ctrl+Alt+C on Windows), Expand all tracks Cmd+Option+E on the Mac; Cmd+Shift+C stays Copy. On Windows, Redo also answers Ctrl+Y. Plug-ins are listed by name, with (AU) or (VST3) when you have both.</li>
+<li><b>And more:</b> the zoom toggle keeps the playhead where it is, Delete leaves a gap without asking, Play past a loop starts at the loop, effects added in the transition window are saved with the project, a library scan finds songs whose files are back, the stems install shows how much is downloaded, and on-screen MIDI learn listens to every controller.</li>
+<li><b>Mac:</b> macOS 13 or later.</li>
+</ul>
+<h3>Highlights</h3>
+<ul>
+<li><b>Over 130 DJ controllers supported, and more coming:</b> 123 ready-made mappings, import from rekordbox, Serato, Traktor, VirtualDJ, djay and Mixxx, and MIDI learn for anything else.</li>
+<li><b>Perform plays your mix live without a break:</b> in this release&#x27;s test a 4-song mix with 3 transitions played for over 5 minutes on the Mac and 8 minutes on Windows with 0 dropouts.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.28/GlideMix-Beta-v1.4.28.dmg" sparkle:edSignature="ce74kgtnEh7FntoiklqYhh1rQFr0R8SyjM2f+adLdH64mPzFJ9sOhbKpteyyIH2wlROz0E74ebmH9miP7gqtBg==" length="470843904" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 1.4.27</title>
       <pubDate>Mon, 14 Dec 2026 20:39:05 +0000</pubDate>
       <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.27</link>
       <sparkle:version>1.4.27</sparkle:version>
       <sparkle:shortVersionString>1.4.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>About 50 fixes. We tested every feature of GlideMix, one by one, on Mac and Windows, and fixed what we found.</h3>
+      <description><![CDATA[<p># GlideMix Studio v1.4.27</p>
+<h3>About 50 fixes. We tested every feature of GlideMix, one by one, on Mac and Windows, and fixed what we found.</h3>
 <ul>
 <li><b>Crashes and freezes:</b> no more crash when you quit with an effect window open, when you resize or scroll songs that show cue flags, or when you open some projects. No more freeze in the library sidebar.</li>
 <li><b>Your work comes back after a crash:</b> GlideMix reopens your newest session with its Main FX. If there were more unsaved sessions, they wait at the top of File &gt; Open Recent, and a note tells you so. The project is also backed up after Undo and Redo.</li>
@@ -59,7 +88,8 @@
       <sparkle:version>1.4.25</sparkle:version>
       <sparkle:shortVersionString>1.4.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>Two decks, a Stream Deck and OSC: control the transition mixer and the effects from any controller.</h3>
+      <description><![CDATA[<p># GlideMix Studio v1.4.25</p>
+<h3>Two decks, a Stream Deck and OSC: control the transition mixer and the effects from any controller.</h3>
 <ul>
 <li><b>Two decks, like a DJ app:</b> the songs of your mix take turns on Deck 1 and Deck 2 (song 1 on deck 1, song 2 on deck 2, song 3 on deck 1 again), and each song shows its deck while a controller is connected. PLAY on the deck you hear pauses or plays the mix; on the other deck it brings that song in from its CUE point (Mix Now). CUE sets the CUE point when stopped and returns to it while playing. The crossfader fades between the two decks inside a transition and holds where you let go. The tempo faders write the TEMPO line (±8 % around the project tempo). MASTER and HEADPHONES set what the audience and your headphones hear. Hot-cue pads A to H jump to a cue or set one, loop pads loop 1/8 to 8 beats, jog wheels move the playhead. The <b>Hercules DJControl MIX</b> mapping has all of it, with its lights; on other controllers, map these with MIDI learn.</li>
 <li><b>The transition mixer from your controller:</b> each deck&#x27;s channel fader, HI, MID, LOW, COLOR and KILL HI / MID / LOW write the lines of the transition under the playhead. While the mix plays your move is recorded as it goes; stopped, it sets one point at the playhead; the value holds to the end of the transition. Soft takeover, one undo step per move.</li>
@@ -96,7 +126,7 @@
 <li><b>Mac:</b> macOS 13 or later. USB controllers on Mac and Windows; Bluetooth MIDI on the Mac after pairing in Audio MIDI Setup.</li>
 </ul>
 <h3>Thanks to the Mixxx project and its mapping authors: 122 of the ready-made mappings are converted from Mixxx&#x27;s controller library (GPL-2.0-or-later), and each names its authors in GlideMix (Install button tooltip, and under the controller once installed). The Hercules DJControl MIX mapping is GlideMix&#x27;s own.</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.24/GlideMix-Beta-v1.4.24.dmg" sparkle:edSignature="QJDm1nmNYd7T0EWtzyoQKhYa/vgS+jN3GR9ZL7h6aqgSSul+71Lc+gcjFmgpBSbdUeujNhXrUtPHoQ5ZKa7BBw==" length="470678016" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.24/GlideMix-Beta-v1.4.24.dmg" length="470678016" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.23</title>
@@ -116,7 +146,7 @@
 <li><b>No pause when rekordbox finishes loading:</b> the first read of a big rekordbox library froze the screen for a moment when it finished (653 ms on a small Windows PC with 32,743 songs); now 21 ms.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.23/GlideMix-Beta-v1.4.23.dmg" sparkle:edSignature="xNEu5+nS2UqpI42Ktv0Z7x8JJwPvBTu6z58N4VvI7QCnYGnOjDHqXtokUHz0+q8SrStbOQZrfM50j69nyYB3Cw==" length="470427136" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.23/GlideMix-Beta-v1.4.23.dmg" length="470427136" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.22</title>
@@ -135,7 +165,7 @@
 <li><b>An S.O.S. loop on every song:</b> a stretch near the end that loops cleanly, for when you need more time. One you set in the Beatgrid editor, else your DJ app&#x27;s S.O.S. loop, else GlideMix&#x27;s own. Right-click a song &gt; Loop S.O.S. to hear it, or Extend with S.O.S. loop to play it once, twice or four times more, on the beat, with the rest of the mix moving later. A loop you set goes into the rekordbox XML as a memory loop named &quot;S.O.S.&quot;.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.22/GlideMix-Beta-v1.4.22.dmg" sparkle:edSignature="Qe1dzc5vGW9/6R/j0A26ClZnaeZvHHniqoSd1qojXz4an2+bTJsWgbJq2X8nDxCmU9gUzoDbIiZlX19dq74XCA==" length="470344192" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.22/GlideMix-Beta-v1.4.22.dmg" length="470344192" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.21</title>
@@ -152,7 +182,7 @@
 <li><b>Volume line:</b> dragging a point you added on a flat volume line left an extra point at the start of the line. Now the line stays flat from the song&#x27;s start, as it already did at the end.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.21/GlideMix-Beta-v1.4.21.dmg" sparkle:edSignature="WHF9gIQjcdEkcuGYoKaorsJyU5hWoP2uKMfBs3v9EW9lrr1XliL7cnxIneRiblC0YLQf6pUkAaxiINtBjpZ5AQ==" length="469929984" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.21/GlideMix-Beta-v1.4.21.dmg" length="469929984" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.20</title>
@@ -169,7 +199,7 @@
 <li><b>Windows: the window keeps its size:</b> opening a project while GlideMix was already open (for example with a double-click in Explorer) made a full-size window small and pushed it half off the screen. It now stays as it was.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.20/GlideMix-Beta-v1.4.20.dmg" sparkle:edSignature="oltAUqPs8dx7jPl9sIOIHJt9oKP8q+00IqeEOO+LN1JkbQ6v6eZXXh4DkxAUumCxZavvuxPuk6j4aDisd5FxBQ==" length="469942272" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.20/GlideMix-Beta-v1.4.20.dmg" length="469942272" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.19</title>
@@ -185,7 +215,7 @@
 <li><b>Windows: projects in folders with accents:</b> a project saved in a folder like &quot;Músicas&quot; or &quot;Música&quot; failed to save (the file disappeared) or failed to open. Fixed.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.19/GlideMix-Beta-v1.4.19.dmg" sparkle:edSignature="YkTaKQ5DpVaVCK0uyKzzH9MZNjwjgW9jq/Jwvt7gwEIdruiGdMI7FYds6TlvxslHIJ/i3SOsNEYkCj6IAtIICg==" length="469917184" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.19/GlideMix-Beta-v1.4.19.dmg" length="469917184" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.18</title>
@@ -201,7 +231,7 @@
 <li><b>Project icon on the Mac:</b> saved GlideMix projects (.aup4) now show a GlideMix icon in Finder instead of the old Audacity one. Finder may keep the old icon until you restart.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.18/GlideMix-Beta-v1.4.18.dmg" sparkle:edSignature="f+tD5jIFdLpNjsXRn8XTPBV0E8p0iO5RIDO8OkeArU4j+rpMsQ3KWiz0yamHiQqQDULa93p2esS8rP8tDhJQCQ==" length="469863936" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.18/GlideMix-Beta-v1.4.18.dmg" length="469863936" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.17</title>
@@ -222,7 +252,7 @@
 <li><b>Thanks to Marcel (Marc Mont)</b> for the Track # idea, the Keylock idea and for testing.</li>
 <li><b>Mac:</b> macOS 13 or later.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.17/GlideMix-Beta-v1.4.17.dmg" sparkle:edSignature="OLe+ksp3OK+u9x71Tdgb7NX1d9lNx9CqQ1ON3fDY5cuAy687NDrq7KqSgmLZBy5lkko+EfkdPUyBavKyGL2SBA==" length="468936192" type="application/octet-stream"/>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.17/GlideMix-Beta-v1.4.17.dmg" length="468936192" type="application/octet-stream"/>
     </item>
     <item>
       <title>GlideMix 1.4.16</title>

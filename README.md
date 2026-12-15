@@ -67,6 +67,15 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 1.4.28: over 30 fixes, the second round from the full test**
+- **Transitions stay as you made them:** a bass swap keeps its type when you drag it, and a cut song (Split, Cmd+D) keeps its transitions on the right pieces.
+- **Legendary never rearranges your mix:** switching to it changes the view only; songs move onto lanes only when you pick a number in Lanes.
+- **Cleaner MP3s:** MP3s under 192 kbps are limited a little lower so the file stays under 0 dB, and an exported MP3 carries the mix's own tags.
+- **Perform:** the time readout shows what the room hears; on a 2-output device the headphone preview never reaches the room.
+- **Undo and History:** Main FX plug-ins, transition on/off, presets and S.O.S. extend are one step each, named for what you did.
+- **Follow tracks tells you why** it turned on, and double-time matching only happens within 8% of the mix tempo.
+- **Each workspace keeps its own waveform look and track view.** Collapse all tracks moved to Cmd+Option+C (Ctrl+Alt+C); Windows Redo also on Ctrl+Y.
+
 **New in 1.4.27: about 50 fixes from a full test of every feature**
 - **Crashes and freezes fixed:** quitting with an effect window open, resizing or scrolling songs with cue flags, opening some projects, and a freeze in the library sidebar.
 - **Your work comes back after a crash:** the newest session reopens with its Main FX; older unsaved sessions wait at the top of File > Open Recent.
