@@ -25,6 +25,7 @@ GlideMix is a DJ mixing studio. Instead of mixing live on two decks, you lay you
 out on a timeline, like in a DAW, and shape every transition at your own pace:
 when the next song comes in, how long the blend lasts, which effects ride on it.
 Then you play it back, perform it live, or export the finished mix.
+Since 2.0 there is a **Live** tab too: two or four DJ decks for playing live, next to the timeline.
 
 It knows your music the way DJ software does: tempo, beat grid, key and the song's
 structure (intro, chorus, drop, outro). Drop a song after another and GlideMix
@@ -66,6 +67,17 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 2.0.0: Live, DJ decks next to your timeline, and the FX RACK**
+- **Live tab:** two or four DJ decks with SYNC, key lock and KEY match, hot cues, loops, beat jumps and a slicer, a mixer with trim, EQ and filter, and a crossfader with its own effects and TRANSITION. It plays the songs of your GlideMix library, with their beat grids, keys and sections.
+- **Big waveforms you can drag like a record**, with bar numbers and sections; a tempo dial on each deck shows the section and the bars left.
+- **Deck effects:** three FX slots per deck, Pad FX on the pads, and an FX pad: hold and move for a Loop Roll or an effect, up for high-pass, down for low-pass.
+- **Stems on the decks:** vocals, melody, bass and drums, separated on your computer in the background. Mute, solo, ACAP and INST.
+- **Record your set** as WAV, FLAC or M4A with a track list (.cue and .txt), ready for Mixcloud or SoundCloud.
+- **A finished mix on a deck:** Render for Live, then load it from Arrangements in the library.
+- **Controllers, keys and Stream Deck** play the decks; crossfader curves and Split cue are in Preferences > Live.
+- **Main FX:** one FX RACK replaces Filter, Echo, Reverb, Roll, Build/Drop and Release. MANUAL gives three slots (Filter, Echo, Reverb, Roll or Flanger), INSTANT eight held one-shots (Echo out, Brake, Backspin, Riser, Filter up, Spiral, Filter down, Crush). Saved racks and recorded moves carry over.
+- **Your licence covers it:** every Beta version is included.
 
 **New in 1.4.29 (quick fix): Windows starts again**
 - **Windows:** 1.4.28 closed by itself at every start once the setup wizard had saved your waveform choice. 1.4.29 reads that setting correctly; your library, projects and settings are kept.

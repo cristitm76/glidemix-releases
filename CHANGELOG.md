@@ -8,6 +8,16 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.0.0 Beta · 17 Dec 2026
+- **Live tab:** two or four DJ decks next to the timeline (own engine on the audio thread): SYNC and key lock, KEY match (Closest), hot cues, loops, beat jumps, slicer, pad tabs 5-8 (Pitch cue, Slice, saved loops), mixer with trim, EQ/stems knobs and filter, master limiter and auto gain, crossfader curves and crossfader effects with TRANSITION, Split cue.
+- **Waveforms:** scrolling waveforms with bars and sections, a zoom slider, drag to scrub (also before the first Play), a tempo dial with section and bars left; decks and crossfader sized after djay's on tall screens.
+- **Deck effects:** three FX slots per deck (11 beat-synced effects), Pad FX 1 and 2, and the FX pad (Loop Roll or an effect across, filter up and down).
+- **Stems on the decks:** separated in the background with the High model; residual mix so muted stems are silent.
+- **Record the set:** WAV, FLAC or M4A with .cue and .txt track lists.
+- **Arrangements:** Render for Live writes a mix as one file with song bands and cues; the Arrangements list loads it onto a deck.
+- **Main FX:** the FX RACK replaces Filter, Echo, Reverb, Roll, Build/Drop and Release (MANUAL three slots incl. Flanger, INSTANT eight one-shots); saved racks are converted.
+- **Attribution:** NOTICE.txt (GPLv3 section 7(b) attribution term), copyright notice on our own source files and in About; our own models, manual and artwork are all rights reserved (ASSETS-LICENSE.txt) and stay out of the source package.
+
 ### v1.4.29 Beta · 15 Dec 2026
 - **Windows start crash fixed:** 1.4.28 read the waveform switch (each workspace keeps its own look, new in 1.4.28) as a number; the Windows .ini keeps it as the text "false", and the text-to-number step threw and stopped the app at start. Text values read as numbers now never throw ("true" = 1, "false" = 0). The 1.4.28 Windows setup was taken off its release once found.
 

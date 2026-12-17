@@ -6,19 +6,29 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
-      <title>GlideMix 1.4.29</title>
-      <pubDate>Tue, 15 Dec 2026 11:33:19 +0000</pubDate>
-      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v1.4.29</link>
-      <sparkle:version>1.4.29</sparkle:version>
-      <sparkle:shortVersionString>1.4.29</sparkle:shortVersionString>
+      <title>GlideMix 2.0.0</title>
+      <pubDate>Thu, 17 Dec 2026 03:05:27 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.0.0</link>
+      <sparkle:version>2.0.0</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v1.4.29 · quick fix</p>
-<h3>Windows: 1.4.28 stopped right at start. Once the setup wizard had saved your waveform choice, GlideMix 1.4.28 for Windows closed by itself every time it started. 1.4.29 reads that setting correctly. Nothing you saved is lost: your library, projects and settings come back as they were.</h3>
-<p>If you are on 1.4.28 for Windows, download the 1.4.29 setup below and run it over your install.</p>
-<p>On the Mac 1.4.28 worked; 1.4.29 is the same as 1.4.28 there, with this fix inside.</p>
-<p>Everything new in 1.4.28 (over 30 fixes from the second round of our full test) is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v1.4.29.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v1.4.29-x64-setup.exe` · source `GlideMix-1.4.29-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v1.4.29/GlideMix-Beta-v1.4.29.dmg" sparkle:edSignature="nUemKOyo07pxchzWJDURSMD2E9ITQzHnJiTddHLxiQqLeTO6O49+F5gslg8eJ6c978tVP2Iyup03RUpPGYiYCw==" length="470825472" type="application/octet-stream"/>
+      <description><![CDATA[<p>## GlideMix Studio Beta v2.0.0 · Live</p>
+<h3>New in 2.0: Live, DJ decks next to your timeline. Build a mix on the timeline when you want every transition exact, and click Live when you want to play.</h3>
+<ul>
+<li><b>Two or four decks</b> with SYNC, key lock and KEY match, hot cues, loops, beat jumps and the slicer, a mixer with trim, EQ and filter, and a crossfader with its own effects and TRANSITION.</li>
+<li><b>Big waveforms you can grab and drag like a record</b>, with bar numbers and sections, and a tempo dial on each deck that shows the section and the bars left.</li>
+<li><b>Deck effects</b>: three FX slots per deck, Pad FX on the pads, and the <b>FX pad</b>: hold and move for a Loop Roll or an effect, up for high-pass, down for low-pass.</li>
+<li><b>Stems on the decks</b>: vocals, melody, bass and drums, separated on your computer in the background while you play. Mute, solo, ACAP and INST.</li>
+<li><b>Record your set</b> as WAV, FLAC or M4A, with the track list beside it (.cue and .txt).</li>
+<li><b>Play a finished mix on a deck</b>: Render for Live in the Project menu, then load it from Arrangements in the library.</li>
+<li><b>The library in Live</b> shows the songs that match the deck on air (Match, Related), with your waveform colours.</li>
+<li><b>Controllers, keys and Stream Deck</b> play the decks. Crossfader curves and Split cue are in Preferences &gt; Live.</li>
+</ul>
+<h3>Main FX: the FX RACK. One module now holds the everyday effects: MANUAL gives three slots (Filter, Echo, Reverb, Roll or the new Flanger), INSTANT eight held one-shots (Echo out, Brake, Backspin, Riser, Filter up, Spiral, Filter down, Crush). Your saved rack and recorded moves carry over.</h3>
+<h3>Your licence covers it: every Beta version is included.</h3>
+<p>How it all works: [Live DJ decks](https://glidemix.com/live-dj-decks) and the [manual](https://glidemix.com/manual#live). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.0.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.0.0-x64-setup.exe` · source `GlideMix-2.0.0-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.0.0/GlideMix-Beta-v2.0.0.dmg" sparkle:edSignature="sSWuTnOBcKHJXvGQZqYNhvVbMXSd82SsxP815ZlU+UYjwbYqae1HQ4c+hkU2o/A3M9mZ3dRV8hIDucNc4rMPBg==" length="472100864" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
