@@ -6,29 +6,30 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
-      <title>GlideMix 2.0.0</title>
-      <pubDate>Thu, 17 Dec 2026 03:05:27 +0000</pubDate>
-      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.0.0</link>
-      <sparkle:version>2.0.0</sparkle:version>
-      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <title>GlideMix 2.1.0</title>
+      <pubDate>Sun, 20 Dec 2026 14:25:03 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.1.0</link>
+      <sparkle:version>2.1.0</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v2.0.0 · Live</p>
-<h3>New in 2.0: Live, DJ decks next to your timeline. Build a mix on the timeline when you want every transition exact, and click Live when you want to play.</h3>
+      <description><![CDATA[<p>## GlideMix Studio Beta v2.1.0 · Live, ready for the gig</p>
+<h3>New in 2.1: everything a DJ needs on a real night.</h3>
 <ul>
-<li><b>Two or four decks</b> with SYNC, key lock and KEY match, hot cues, loops, beat jumps and the slicer, a mixer with trim, EQ and filter, and a crossfader with its own effects and TRANSITION.</li>
-<li><b>Big waveforms you can grab and drag like a record</b>, with bar numbers and sections, and a tempo dial on each deck that shows the section and the bars left.</li>
-<li><b>Deck effects</b>: three FX slots per deck, Pad FX on the pads, and the <b>FX pad</b>: hold and move for a Loop Roll or an effect, up for high-pass, down for low-pass.</li>
-<li><b>Stems on the decks</b>: vocals, melody, bass and drums, separated on your computer in the background while you play. Mute, solo, ACAP and INST.</li>
-<li><b>Record your set</b> as WAV, FLAC or M4A, with the track list beside it (.cue and .txt).</li>
-<li><b>Play a finished mix on a deck</b>: Render for Live in the Project menu, then load it from Arrangements in the library.</li>
-<li><b>The library in Live</b> shows the songs that match the deck on air (Match, Related), with your waveform colours.</li>
-<li><b>Controllers, keys and Stream Deck</b> play the decks. Crossfader curves and Split cue are in Preferences &gt; Live.</li>
+<li><b>Automix</b>: put songs on the Automix list and press <b>AUTOMIX</b>. GlideMix mixes them on the phrase with TRANSITION, and pauses the moment you touch a deck: perfect for a break.</li>
+<li><b>Slip mode</b>: scratch, loop or hold a hot cue while the song keeps its place underneath, then drop back in exactly in time. Press <b>SLIP</b> on the deck (Hercules DJControl MIX: SHIFT + VINYL).</li>
+<li><b>Phrase meter</b> under the waveforms: both decks&#x27; bar and section side by side, with a mark when they are in phrase.</li>
+<li><b>Fix the beat grid while playing</b>: nudge it by 5 ms or a quarter beat, or set bar 1 at the playhead, with no jump in the sound. Save it to your library only if you want.</li>
+<li><b>Crash recovery</b>: if GlideMix ever closes unexpectedly, the decks come back paused where they were.</li>
+<li><b>Played songs</b>: every song the room heard for 30 seconds gets a tick in your library, and each set is kept in History with its start times. <b>Export the track list</b> for Mixcloud or 1001Tracklists.</li>
+<li><b>Booth output</b> with its own BOOTH knob, a Live audio buffer, and on Windows <b>WASAPI exclusive or ASIO</b> (Preferences &gt; Live).</li>
+<li><b>Ready-made Live controls</b> for the Pioneer DDJ-FLX4 and DDJ-400, Hercules DJControl Inpulse 300 and 500, and Numark Mixtrack Pro FX (thanks to the Mixxx mapping authors).</li>
+<li><b>Mix points from your own mix</b>: a song you placed on the timeline brings its mix-in and MIX OUT points to the Live deck.</li>
+<li><b>Your DJ apps in the collection</b>: import Engine DJ, Traktor, Serato, VirtualDJ, djay, Lexicon or Mixed In Key into the Music Collection, and load their cue points song by song.</li>
 </ul>
-<h3>Main FX: the FX RACK. One module now holds the everyday effects: MANUAL gives three slots (Filter, Echo, Reverb, Roll or the new Flanger), INSTANT eight held one-shots (Echo out, Brake, Backspin, Riser, Filter up, Spiral, Filter down, Crush). Your saved rack and recorded moves carry over.</h3>
 <h3>Your licence covers it: every Beta version is included.</h3>
 <p>How it all works: [Live DJ decks](https://glidemix.com/live-dj-decks) and the [manual](https://glidemix.com/manual#live). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.0.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.0.0-x64-setup.exe` · source `GlideMix-2.0.0-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.0.0/GlideMix-Beta-v2.0.0.dmg" sparkle:edSignature="sSWuTnOBcKHJXvGQZqYNhvVbMXSd82SsxP815ZlU+UYjwbYqae1HQ4c+hkU2o/A3M9mZ3dRV8hIDucNc4rMPBg==" length="472100864" type="application/octet-stream"/>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.1.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.1.0-x64-setup.exe` · source `GlideMix-2.1.0-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.1.0/GlideMix-Beta-v2.1.0.dmg" sparkle:edSignature="IgO4gJIH2hXDajGB2xdelP/zG4iwx/N7iAuL0ZK7krgl8SDu4Ceqb7wYY4VS8yE/d6nG1ZN+oIc0jMrT5/FABQ==" length="472406528" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
