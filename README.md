@@ -68,6 +68,17 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.1.0: Live, ready for the gig**
+- **Automix:** put songs on the Automix list and press AUTOMIX. GlideMix syncs each song and mixes it in on the phrase with TRANSITION, and pauses the moment you touch a deck.
+- **Slip mode:** scratch, loop or hold a hot cue while the song keeps its place underneath (Hercules DJControl MIX: SHIFT + VINYL).
+- **Phrase meter** under the waveforms: both decks' bar and section side by side, with a mark when they are in phrase.
+- **Fix the beat grid while playing:** nudge it or set bar 1 at the playhead with no jump in the sound; save it to the library only if you want.
+- **Crash recovery:** the decks come back paused where they were.
+- **Played songs:** a tick in the library after 30 seconds on air, every set kept in History, and a track list export for Mixcloud or 1001Tracklists.
+- **Booth output**, a Live audio buffer, and on Windows WASAPI exclusive or ASIO.
+- **Ready-made Live controls** for the Pioneer DDJ-FLX4 and DDJ-400, Hercules DJControl Inpulse 300 and 500, and Numark Mixtrack Pro FX.
+- **Mix points from your own mix** on the Live deck, and **your DJ apps in the collection:** import Engine DJ, Traktor, Serato, VirtualDJ, djay, Lexicon or Mixed In Key and load their cue points.
+
 **New in 2.0.0: Live, DJ decks next to your timeline, and the FX RACK**
 - **Live tab:** two or four DJ decks with SYNC, key lock and KEY match, hot cues, loops, beat jumps and a slicer, a mixer with trim, EQ and filter, and a crossfader with its own effects and TRANSITION. It plays the songs of your GlideMix library, with their beat grids, keys and sections.
 - **Big waveforms you can drag like a record**, with bar numbers and sections; a tempo dial on each deck shows the section and the bars left.

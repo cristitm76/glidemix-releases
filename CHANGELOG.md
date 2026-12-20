@@ -8,6 +8,19 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.1.0 Beta · 20 Dec 2026
+- **Automix:** the library's Automix list plays by itself on the Live decks: each next song loaded on the free deck, synced, and brought in with TRANSITION at the mix's OUT point, the Outro start, or two phrases before the end; touching a deck (play, cue, jog, faders) pauses it.
+- **Slip mode:** SLIP per deck; scratch, loops and hot-cue holds keep the song's place underneath and drop back in time; a tapped hot cue is an ordinary cue. Hercules DJControl MIX: SHIFT + VINYL.
+- **Phrase meter:** a row between the waveforms and the decks with each deck's bar and section length, the section name, phrase strips that count back from the section's end, and an in/out-of-phrase mark; Preferences > Live can hide it.
+- **Beat grid while playing:** nudge ±5 ms or a quarter beat, set bar 1 at the playhead (tempo menu or shortcuts), session-only until "Save BPM and Grid to Library"; synced decks follow without a jump.
+- **Crash recovery:** the decks' state is saved every 2 seconds; after an unexpected close the songs return paused with loops, tempo, key and mixer settings (Preferences > Live can turn it off).
+- **Played songs and set history:** a song heard on the master for 30 seconds gets a tick (or dimmed row); each set is a History list "Live set <date time>"; Start new set; track list export as .txt, .cue and a 1001Tracklists/Mixcloud list.
+- **Audio:** booth output with a BOOTH knob, Live buffer size, a dropout counter on the MASTER meter; on Windows WASAPI exclusive and ASIO.
+- **Controllers:** Live rows for the Pioneer DDJ-FLX4 and DDJ-400, Hercules DJControl Inpulse 300 and 500 and Numark Mixtrack Pro FX (from Mixxx's mappings, credited); Hercules DJControl MIX slip on SHIFT + VINYL.
+- **Mix points from my mix:** a song placed on the timeline brings its IN as a cue and its OUT as a MIX OUT line to the Live deck.
+- **DJ apps in the collection:** import Engine DJ, Traktor, Serato, VirtualDJ, djay, Lexicon or Mixed In Key libraries into the Music Collection; "Load cue points from" per song.
+- **Windows:** clean MSVC build (no warnings).
+
 ### v2.0.0 Beta · 17 Dec 2026
 - **Live tab:** two or four DJ decks next to the timeline (own engine on the audio thread): SYNC and key lock, KEY match (Closest), hot cues, loops, beat jumps, slicer, pad tabs 5-8 (Pitch cue, Slice, saved loops), mixer with trim, EQ/stems knobs and filter, master limiter and auto gain, crossfader curves and crossfader effects with TRANSITION, Split cue.
 - **Waveforms:** scrolling waveforms with bars and sections, a zoom slider, drag to scrub (also before the first Play), a tempo dial with section and bars left; decks and crossfader sized after djay's on tall screens.
