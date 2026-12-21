@@ -6,30 +6,23 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
-      <title>GlideMix 2.1.0</title>
-      <pubDate>Sun, 20 Dec 2026 14:25:03 +0000</pubDate>
-      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.1.0</link>
-      <sparkle:version>2.1.0</sparkle:version>
-      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <title>GlideMix 2.1.1</title>
+      <pubDate>Mon, 21 Dec 2026 04:26:38 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.1.1</link>
+      <sparkle:version>2.1.1</sparkle:version>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v2.1.0 · Live, ready for the gig</p>
-<h3>New in 2.1: everything a DJ needs on a real night.</h3>
+      <description><![CDATA[<p>## GlideMix Studio Beta v2.1.1 · BPM on every song</p>
+<h3>New in 2.1.1: two things a DJ asked for on the timeline.</h3>
 <ul>
-<li><b>Automix</b>: put songs on the Automix list and press <b>AUTOMIX</b>. GlideMix mixes them on the phrase with TRANSITION, and pauses the moment you touch a deck: perfect for a break.</li>
-<li><b>Slip mode</b>: scratch, loop or hold a hot cue while the song keeps its place underneath, then drop back in exactly in time. Press <b>SLIP</b> on the deck (Hercules DJControl MIX: SHIFT + VINYL).</li>
-<li><b>Phrase meter</b> under the waveforms: both decks&#x27; bar and section side by side, with a mark when they are in phrase.</li>
-<li><b>Fix the beat grid while playing</b>: nudge it by 5 ms or a quarter beat, or set bar 1 at the playhead, with no jump in the sound. Save it to your library only if you want.</li>
-<li><b>Crash recovery</b>: if GlideMix ever closes unexpectedly, the decks come back paused where they were.</li>
-<li><b>Played songs</b>: every song the room heard for 30 seconds gets a tick in your library, and each set is kept in History with its start times. <b>Export the track list</b> for Mixcloud or 1001Tracklists.</li>
-<li><b>Booth output</b> with its own BOOTH knob, a Live audio buffer, and on Windows <b>WASAPI exclusive or ASIO</b> (Preferences &gt; Live).</li>
-<li><b>Ready-made Live controls</b> for the Pioneer DDJ-FLX4 and DDJ-400, Hercules DJControl Inpulse 300 and 500, and Numark Mixtrack Pro FX (thanks to the Mixxx mapping authors).</li>
-<li><b>Mix points from your own mix</b>: a song you placed on the timeline brings its mix-in and MIX OUT points to the Live deck.</li>
-<li><b>Your DJ apps in the collection</b>: import Engine DJ, Traktor, Serato, VirtualDJ, djay, Lexicon or Mixed In Key into the Music Collection, and load their cue points song by song.</li>
+<li><b>BPM on every song</b>: each song on the timeline shows the tempo it plays at, next to its key. Click it, type a tempo (50 to 300) and press Enter to give that one song a tempo of its own. <b>Follow tracks</b> turns on, and the tempo still glides to and from the songs next to it. Clear the field and press Enter to take it back; <b>Reset</b> in the TEMPO lane takes all of them back.</li>
+<li><b>Track names that keep up</b>: the name on the left of a row now shows the song at the playhead, not the first song you ever dropped there. A name you typed yourself stays.</li>
 </ul>
+<h3>Already there, for the same job: Follow tracks in the TEMPO lane lets every song play at its own BPM, with a glide across each overlap, and the − and + buttons move the whole mix 1 BPM at a time.</h3>
 <h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it all works: [Live DJ decks](https://glidemix.com/live-dj-decks) and the [manual](https://glidemix.com/manual#live). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.1.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.1.0-x64-setup.exe` · source `GlideMix-2.1.0-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.1.0/GlideMix-Beta-v2.1.0.dmg" sparkle:edSignature="IgO4gJIH2hXDajGB2xdelP/zG4iwx/N7iAuL0ZK7krgl8SDu4Ceqb7wYY4VS8yE/d6nG1ZN+oIc0jMrT5/FABQ==" length="472406528" type="application/octet-stream"/>
+<p>How it works: the [manual](https://glidemix.com/manual). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.1.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.1.1-x64-setup.exe` · source `GlideMix-2.1.1-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.1.1/GlideMix-Beta-v2.1.1.dmg" sparkle:edSignature="F5Km6BU/zW1twey/ZYRlAfzFPj76ed22EQdKQxziHaNgOYd57tOIqhEkFy9+0pRitlhbmmD1t1Q+fAAUu7BaAg==" length="472336896" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
