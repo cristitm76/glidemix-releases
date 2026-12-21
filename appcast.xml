@@ -6,23 +6,27 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
-      <title>GlideMix 2.1.1</title>
-      <pubDate>Mon, 21 Dec 2026 04:26:38 +0000</pubDate>
-      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.1.1</link>
-      <sparkle:version>2.1.1</sparkle:version>
-      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+      <title>GlideMix 2.2.0</title>
+      <pubDate>Mon, 21 Dec 2026 16:59:49 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.2.0</link>
+      <sparkle:version>2.2.0</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v2.1.1 · BPM on every song</p>
-<h3>New in 2.1.1: two things a DJ asked for on the timeline.</h3>
+      <description><![CDATA[<p>## GlideMix Studio Beta v2.2.0 · Mix by phrases</p>
+<h3>New in 2.2: mix by phrases, and Related that listens.</h3>
 <ul>
-<li><b>BPM on every song</b>: each song on the timeline shows the tempo it plays at, next to its key. Click it, type a tempo (50 to 300) and press Enter to give that one song a tempo of its own. <b>Follow tracks</b> turns on, and the tempo still glides to and from the songs next to it. Clear the field and press Enter to take it back; <b>Reset</b> in the TEMPO lane takes all of them back.</li>
-<li><b>Track names that keep up</b>: the name on the left of a row now shows the song at the playhead, not the first song you ever dropped there. A name you typed yourself stays.</li>
+<li><b>Sections on every song</b>: the ribbon under each song names its sections the way DJ apps do (Intro, Buildup, Drop, Groove, Breakdown, Outro), once per section with the bar count after it (DROP 8 8 8). Zoom in and every bar line gets its number, 1 where a section starts.</li>
+<li><b>Mix styles</b>: right-click the song coming in &gt; <b>Mix style</b> and pick one of the five blends DJs use: <b>Intro over Outro</b>, <b>Intro over Chorus</b>, <b>Drop swap</b>, <b>Chorus into Buildup</b>, <b>Chorus into Chorus</b>. GlideMix lines the sections up, puts the IN and OUT there, and writes the fade, the cut on the drop, or the filter and echo out.</li>
+<li><b>Best fit</b>: let GlideMix pick the style from where the energy goes, whether the keys fit and, with the stems engine installed, where both songs sing at once. Or say it yourself: <b>energy up</b>, <b>keep the energy</b> or <b>energy down</b>.</li>
+<li><b>Sections catch each other</b>: with Snap on, drag a song over another and a drop lands on a drop.</li>
+<li><b>Related by sound</b>: inside your BPM and key rules, the songs that sound most alike now come first. In the cog beside Related: <b>One version per song</b> (on), <b>Closest keys first</b>, and <b>One change at a time first</b> (tempo, key or energy).</li>
 </ul>
-<h3>Already there, for the same job: Follow tracks in the TEMPO lane lets every song play at its own BPM, with a glide across each overlap, and the − and + buttons move the whole mix 1 BPM at a time.</h3>
+<h3>Also fixed: two new songs opened at once (from Finder or Explorer, or at start) now get their transition between them; before, the pair could end up with none.</h3>
+<p>The download is about 150 MB bigger: it carries the sound model. After the update GlideMix measures your songs once in the background, about a second per song, and waits while music plays.</p>
 <h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it works: the [manual](https://glidemix.com/manual). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.1.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.1.1-x64-setup.exe` · source `GlideMix-2.1.1-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.1.1/GlideMix-Beta-v2.1.1.dmg" sparkle:edSignature="F5Km6BU/zW1twey/ZYRlAfzFPj76ed22EQdKQxziHaNgOYd57tOIqhEkFy9+0pRitlhbmmD1t1Q+fAAUu7BaAg==" length="472336896" type="application/octet-stream"/>
+<p>How it works: the [manual](https://glidemix.com/manual#phrase-mixing) and the new guide [How to phrase mix](https://glidemix.com/howto-phrase-mixing). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.2.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.2.0-x64-setup.exe` · source `GlideMix-2.2.0-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.2.0/GlideMix-Beta-v2.2.0.dmg" sparkle:edSignature="hvUgo4cAczAFaJ5JLayrAC/nrrEEVnGAsKA+j9amhUC7nMsZm6O60eNlphcu7msBzE0l74LiZQDX6x3Kpg8IAg==" length="602697216" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
