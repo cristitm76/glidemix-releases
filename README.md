@@ -68,6 +68,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.1.1: two things a DJ asked for on the timeline**
+- **BPM on every song:** each song on the timeline shows the tempo it plays at, next to its key. Click it, type a tempo and press Enter to give that one song a tempo of its own; the tempo still glides to and from the songs next to it.
+- **Track names that keep up:** the name on the left of a row shows the song at the playhead, not the first song you ever dropped there. A name you typed yourself stays.
+
 **New in 2.1.0: Live, ready for the gig**
 - **Automix:** put songs on the Automix list and press AUTOMIX. GlideMix syncs each song and mixes it in on the phrase with TRANSITION, and pauses the moment you touch a deck.
 - **Slip mode:** scratch, loop or hold a hot cue while the song keeps its place underneath (Hercules DJControl MIX: SHIFT + VINYL).

@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.1.1 Beta · 21 Dec 2026
+- **BPM on every song:** a BPM badge next to the key on each timeline song shows the tempo it plays at; click, type 50 to 300 and Enter gives that song its own tempo (Follow tracks turns on, glides across overlaps stay); an empty field takes it back, Reset in the TEMPO lane takes all back; saved with the project, one undo step.
+- **Track names that keep up:** a row named after a song shows the song at the playhead (between songs the next one, after the last the last); typed names, lanes and sample lines stay as they are.
+
 ### v2.1.0 Beta · 20 Dec 2026
 - **Automix:** the library's Automix list plays by itself on the Live decks: each next song loaded on the free deck, synced, and brought in with TRANSITION at the mix's OUT point, the Outro start, or two phrases before the end; touching a deck (play, cue, jog, faders) pauses it.
 - **Slip mode:** SLIP per deck; scratch, loops and hot-cue holds keep the song's place underneath and drop back in time; a tapped hot cue is an ordinary cue. Hercules DJControl MIX: SHIFT + VINYL.
