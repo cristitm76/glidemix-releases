@@ -8,6 +8,14 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.2.0 Beta · 21 Dec 2026
+- **Sections on the ribbon:** each song's ribbon names its sections like DJ apps do (Intro, Buildup, Drop, Groove, Breakdown, Outro), once per section with its bar counts (DROP 8 8 8); bar numbers on every bar line when zoomed in, 1 where a section starts.
+- **Mix styles:** right-click the incoming song > Mix style: Intro over Outro, Intro over Chorus, Drop swap, Chorus into Buildup, Chorus into Chorus. The sections are lined up, IN and OUT placed, and the style's exit written (fade, cut on the drop, filter and echo out); one Undo step per moved song plus one for the transition, three at most.
+- **Best fit:** picks the style from the energy direction, key fit and, with the stems engine, overlapping vocals; or choose energy up, keep or down yourself. Two new transition presets in the pill list and Preferences > Transitions.
+- **Section magnet:** with Snap on, dragged songs catch on the other song's section lines.
+- **Related by sound:** a sound model (LAION-CLAP, about 148 MB in the installer) orders Related inside the BPM and key rules; cog options One version per song (on), Closest keys first, One change at a time first. Songs are measured once in the background, about a second each, paused while music plays.
+- **Fixed:** two new songs opened together (Finder, Explorer or at start) were chained the wrong way round and could end up with no transition between them.
+
 ### v2.1.1 Beta · 21 Dec 2026
 - **BPM on every song:** a BPM badge next to the key on each timeline song shows the tempo it plays at; click, type 50 to 300 and Enter gives that song its own tempo (Follow tracks turns on, glides across overlaps stay); an empty field takes it back, Reset in the TEMPO lane takes all back; saved with the project, one undo step.
 - **Track names that keep up:** a row named after a song shows the song at the playhead (between songs the next one, after the last the last); typed names, lanes and sample lines stay as they are.

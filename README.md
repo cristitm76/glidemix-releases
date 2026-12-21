@@ -44,7 +44,7 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 2. **Your DJ library, as it is:** reads the libraries and metadata of rekordbox, Lexicon, Serato, Engine DJ, Traktor, VirtualDJ and djay, plus rekordbox XML and playlists.
 3. **Music analysis:** BPM, beat grids and beat maps, key, phrases, energy, colour waveforms and sound similarity. Reanalyze with a constant or a variable tempo.
 4. **Beat grid and phrase editing:** move beats, set bar 1, tap or halve/double the tempo, use other apps' grids, lock grids, edit phrases, and check it all with a metronome that follows the song.
-5. **Timeline mixing:** a DAW-style timeline counted in bars and beats, with the grid running through the songs, IN/OUT markers, linked songs and a Project tab to reorder them.
+5. **Timeline mixing:** a DAW-style timeline counted in bars and beats, with the grid running through the songs, named sections and bar numbers on every song, IN/OUT markers, linked songs, five mix styles with Best fit, and a Project tab to reorder them.
 6. **Tempo across the mix:** a tempo lane with smooth or straight glides.
 7. **Transitions and fades:** Volume Fade or DJ-style crossfades, bass swaps, EQ fades, filters, risers, echo and reverb, with your own fade shapes and automated controls.
 8. **DJ mixer:** two channels with EQ, kills, filters, channel faders, crossfader curves and beat effects; record your knob moves into the transition.
@@ -67,6 +67,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 2.2.0: mix by phrases, and Related that listens**
+- **Sections on every song:** the ribbon under each song names its sections (Intro, Buildup, Drop, Groove, Breakdown, Outro) with their bar counts; zoom in and every bar gets its number.
+- **Mix styles:** right-click the song coming in and pick Intro over Outro, Intro over Chorus, Drop swap, Chorus into Buildup or Chorus into Chorus. GlideMix lines up the sections, sets IN and OUT and writes the fade, the cut on the drop or the filter and echo out. Undo takes it back step by step.
+- **Best fit:** GlideMix picks the style from where the energy goes, whether the keys fit and, with the stems engine, where both songs sing at once. Or ask for energy up, keep or down.
+- **Sections catch each other:** with Snap on, a drop lands on a drop.
+- **Related by sound:** inside your BPM and key rules, the songs that sound most alike come first, with One version per song, Closest keys first and One change at a time first in the cog.
 
 **New in 2.1.1: two things a DJ asked for on the timeline**
 - **BPM on every song:** each song on the timeline shows the tempo it plays at, next to its key. Click it, type a tempo and press Enter to give that one song a tempo of its own; the tempo still glides to and from the songs next to it.
