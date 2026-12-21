@@ -68,6 +68,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.2.1: two things a DJ asked for**
+- **One song's tempo from the tempo line:** with Follow tracks on, drag a point of the TEMPO line up or down (or right-click it > Set tempo) and only that song changes. Follow tracks stays on and the next song keeps its own tempo.
+- **Track view and waveform colours in Legendary:** the MixMeister half waveform is now View > Track view > MixMeister wave, where Legendary starts. Pick Waveform, Single wave or any waveform colour and Legendary shows it.
+
 **New in 2.2.0: mix by phrases, and Related that listens**
 - **Sections on every song:** the ribbon under each song names its sections (Intro, Buildup, Drop, Groove, Breakdown, Outro) with their bar counts; zoom in and every bar gets its number.
 - **Mix styles:** right-click the song coming in and pick Intro over Outro, Intro over Chorus, Drop swap, Chorus into Buildup or Chorus into Chorus. GlideMix lines up the sections, sets IN and OUT and writes the fade, the cut on the drop or the filter and echo out. Undo takes it back step by step.

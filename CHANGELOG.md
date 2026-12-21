@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.2.1 Beta · 22 Dec 2026
+- **Tempo line, one song at a time:** with Follow tracks on, dragging a point of the TEMPO line up or down, or Set tempo on it, gives only the song it belongs to a tempo of its own (as the BPM on the song); Follow tracks stays on, the next song keeps its tempo, one Undo step. Adding, deleting or bending points still draws the line by hand.
+- **Legendary takes your look:** the MixMeister half waveform is a Track view of its own, "MixMeister wave" (View > Track view, Preferences > Waveforms), where the Legendary workspace starts; a Track view or waveform colour chosen in Legendary is drawn there, and choosing a colour while MixMeister wave is on switches to Waveform. MixMeister wave keeps the song colour with the colour waveform on.
+- **Fixed:** undoing a song's own tempo (the BPM on the song) reloaded the whole timeline.
+
 ### v2.2.0 Beta · 21 Dec 2026
 - **Sections on the ribbon:** each song's ribbon names its sections like DJ apps do (Intro, Buildup, Drop, Groove, Breakdown, Outro), once per section with its bar counts (DROP 8 8 8); bar numbers on every bar line when zoomed in, 1 where a section starts.
 - **Mix styles:** right-click the incoming song > Mix style: Intro over Outro, Intro over Chorus, Drop swap, Chorus into Buildup, Chorus into Chorus. The sections are lined up, IN and OUT placed, and the style's exit written (fade, cut on the drop, filter and echo out); one Undo step per moved song plus one for the transition, three at most.
