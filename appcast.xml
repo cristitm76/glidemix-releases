@@ -6,23 +6,26 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
-      <title>GlideMix 2.2.1</title>
-      <pubDate>Mon, 21 Dec 2026 23:13:54 +0000</pubDate>
-      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.2.1</link>
-      <sparkle:version>2.2.1</sparkle:version>
-      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <title>GlideMix 2.2.2</title>
+      <pubDate>Tue, 22 Dec 2026 14:35:08 +0000</pubDate>
+      <link>https://github.com/cristitm76/glidemix-releases/releases/tag/v2.2.2</link>
+      <sparkle:version>2.2.2</sparkle:version>
+      <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v2.2.1 · One song&#x27;s tempo, your look in Legendary</p>
-<h3>New in 2.2.1: two things a DJ asked for.</h3>
+      <description><![CDATA[<p>## GlideMix Studio Beta v2.2.2 · Better section names, on every phrase</p>
+<h3>New in 2.2.2: every phrase on the ribbon has a name, and the names are better.</h3>
 <ul>
-<li><b>One song&#x27;s tempo from the tempo line</b>: with <b>Follow tracks</b> on, drag a point of the TEMPO line up or down, or right-click it &gt; <b>Set tempo</b>, and only that song changes. Follow tracks stays on, the next song keeps its own tempo, and the tempo still glides between them, as with the BPM on the song. Adding, deleting or bending points still draws a line of your own.</li>
-<li><b>Track view and waveform colours in Legendary</b>: the MixMeister half waveform is now <b>View &gt; Track view &gt; MixMeister wave</b> (also in Preferences &gt; Waveforms), and the Legendary workspace starts on it. Pick Waveform, Single wave or any of the waveform colours and Legendary shows it, over its beat stripes; MixMeister wave brings the half waveform back.</li>
+<li><b>A name on every phrase</b>: the ribbon now says DROP DROP DROP instead of one name followed by bar counts. A phrase too short for its name shows its colour; zoom in to read it.</li>
+<li><b>Better names</b>: a new GlideMix model listens to each song bar by bar and names every phrase: Intro, Buildup, Drop, Groove, Breakdown, Break, Outro, and Verse and Chorus in songs with vocals. Songs you analysed before get the new names too, nothing to do. Mix styles, Best fit and snapping use them, so they can line songs up differently than before.</li>
+<li><b>The same names on cue points and in the editor</b>: GlideMix&#x27;s own cue points and the Beatgrid editor show what the ribbon shows. With cue points from djay, the ribbon takes djay&#x27;s section names. The section strip on the Live decks keeps its own names for now.</li>
+<li><b>Rename one phrase and only that one changes</b>: no app gets every name right, so pick or type your own in the Beatgrid editor. Its cue point says it too; the other phrases keep their names, and on songs with rekordbox phrases your edits no longer move the cue points.</li>
+<li><b>The transition label steps aside</b>: it now sits above the line between two tracks, so the next song&#x27;s BPM and title stay free to click, and it moves over when it would cover a fade point.</li>
 </ul>
-<h3>Also fixed: undoing a song&#x27;s own tempo (the BPM on the song) no longer redraws the whole window.</h3>
+<h3>Also fixed: Cue points from &gt; djay (Preferences &gt; Music library) went back to Automatic.</h3>
 <h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it works: the [manual](https://glidemix.com/manual). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.2.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.2.1-x64-setup.exe` · source `GlideMix-2.2.1-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.2.1/GlideMix-Beta-v2.2.1.dmg" sparkle:edSignature="kDNJbadYzsinA/ffLwNTu7sbqT5EqZusV0rTLz7TRdXPcmoX2b/L+ZZCGqJc0S9+qdBOspfk25T/XciYpWO6Bg==" length="602715136" type="application/octet-stream"/>
+<p>How it works: the [manual](https://glidemix.com/manual#phrase-mixing). Everything in detail is in the [changelog](https://github.com/cristitm76/glidemix-releases/blob/main/CHANGELOG.md).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.2.2.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.2.2-x64-setup.exe` · source `GlideMix-2.2.2-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/cristitm76/glidemix-releases/releases/download/v2.2.2/GlideMix-Beta-v2.2.2.dmg" sparkle:edSignature="7pzruyHeD1t3Konn2HvA+2IQoo8BAUwdL8iODn3PejivUMSzCmR/mBVNQ4sV6rRBeo0u/9eYk7Ru0jDXcozbAg==" length="603431936" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
