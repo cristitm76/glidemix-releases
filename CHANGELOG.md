@@ -8,6 +8,14 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.2.2 Beta · 22 Dec 2026
+- **A name on every phrase:** every block of a song's ribbon shows its section's name (DROP DROP DROP) instead of one name and bar counts; a block too short for the name shows its colour.
+- **Better names:** a new GlideMix model reads each song bar by bar (level of the lows, mids and highs) and names every phrase, not only the ones with a cue point; it runs on the analysis already stored, songs need no new analysis. Songs with djay sections use djay's names; rekordbox phrases stay rekordbox's. A "Breakdown" after the last Drop whose bass plays on is called Groove. Mix styles, Best fit and section snapping follow the new names.
+- **Cue points and Beatgrid editor:** GlideMix's own cue points say what the ribbon says, their places are unchanged; the Beatgrid editor shows and offers the same names, and changing one phrase leaves the names of the others alone. A renamed phrase names the cue point at its start. On songs with rekordbox phrases, editing phrases no longer moves the cue points (edits saved before 2.2.2 keep working as they did).
+- **Transition label:** sits above the line between two tracks and moves right when it would cover a fade point; the next song's BPM badge and title stay clickable.
+- **Fixed:** Preferences > Music library > Cue points from > djay fell back to Automatic. Cue flags without a colour of their own are readable.
+- Known: the section strip on the Live decks keeps its earlier names.
+
 ### v2.2.1 Beta · 22 Dec 2026
 - **Tempo line, one song at a time:** with Follow tracks on, dragging a point of the TEMPO line up or down, or Set tempo on it, gives only the song it belongs to a tempo of its own (as the BPM on the song); Follow tracks stays on, the next song keeps its tempo, one Undo step. Adding, deleting or bending points still draws the line by hand.
 - **Legendary takes your look:** the MixMeister half waveform is a Track view of its own, "MixMeister wave" (View > Track view, Preferences > Waveforms), where the Legendary workspace starts; a Track view or waveform colour chosen in Legendary is drawn there, and choosing a colour while MixMeister wave is on switches to Waveform. MixMeister wave keeps the song colour with the colour waveform on.

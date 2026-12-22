@@ -68,12 +68,17 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.2.2: better section names, on every phrase**
+- **A name on every phrase:** the ribbon says DROP DROP DROP instead of a name and bar counts, and a new GlideMix model that listens bar by bar picks the names. Songs you analysed before get them too.
+- **The same names on GlideMix's cue points and in the Beatgrid editor**, where renaming one phrase changes only that one.
+- **The transition label steps aside**, so the next song's BPM and title stay free to click.
+
 **New in 2.2.1: two things a DJ asked for**
 - **One song's tempo from the tempo line:** with Follow tracks on, drag a point of the TEMPO line up or down (or right-click it > Set tempo) and only that song changes. Follow tracks stays on and the next song keeps its own tempo.
 - **Track view and waveform colours in Legendary:** the MixMeister half waveform is now View > Track view > MixMeister wave, where Legendary starts. Pick Waveform, Single wave or any waveform colour and Legendary shows it.
 
 **New in 2.2.0: mix by phrases, and Related that listens**
-- **Sections on every song:** the ribbon under each song names its sections (Intro, Buildup, Drop, Groove, Breakdown, Outro) with their bar counts; zoom in and every bar gets its number.
+- **Sections on every song:** the ribbon under each song names its sections (Intro, Buildup, Drop, Groove, Breakdown, Outro); zoom in and every bar gets its number.
 - **Mix styles:** right-click the song coming in and pick Intro over Outro, Intro over Chorus, Drop swap, Chorus into Buildup or Chorus into Chorus. GlideMix lines up the sections, sets IN and OUT and writes the fade, the cut on the drop or the filter and echo out. Undo takes it back step by step.
 - **Best fit:** GlideMix picks the style from where the energy goes, whether the keys fit and, with the stems engine, where both songs sing at once. Or ask for energy up, keep or down.
 - **Sections catch each other:** with Snap on, a drop lands on a drop.
