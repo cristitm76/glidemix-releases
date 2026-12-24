@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.2.4 Beta · 24 Dec 2026
+- **Fixed (Mac):** GlideMix could crash when a drive appeared (a USB stick, an SD card, or the disk image of an update) while two song lists checked the drives for other DJ apps at the same moment; in every Mac version since 8 November 2026. An update that crashed this way was cancelled and left the installed version as it was: repeat Check for update.
+- Windows: same number, no other change.
+
 ### v2.2.3 Beta · 24 Dec 2026
 - **Volume Fade, early start:** a new built-in transition: the next song is heard from its first beat, fades in over one bar to just under full and is full on its IN; the outgoing side is Volume Fade's. Volume Fade stays the default. Mix Now brings the song in at the playhead, so it starts on its IN as before.
 - **Draw your own mix:** in Preferences > Transitions the Preview shows what is heard before the IN, and the points of both volume lines can be dragged, added and removed; Undo drawing takes it back. Saved with your own transitions.

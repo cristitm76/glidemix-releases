@@ -68,6 +68,8 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.2.4: a fix for a crash on the Mac when a drive appears (USB stick, SD card, or an update)**
+
 **New in 2.2.3: the next song from its first beat, or a mix you draw yourself**
 - **Volume Fade, early start:** the next song is heard from its first beat, nearly full after one bar and full on its IN. Pick it from the transition label or make it your default.
 - **Draw your own mix:** drag, add and remove points on the two volume lines in the Preview (Preferences > Transitions), and save it under your own name.
