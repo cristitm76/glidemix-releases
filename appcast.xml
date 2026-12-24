@@ -6,6 +6,28 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 2.2.4</title>
+      <pubDate>Thu, 24 Dec 2026 02:19:47 +0000</pubDate>
+      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.2.4</link>
+      <sparkle:version>2.2.4</sparkle:version>
+      <sparkle:shortVersionString>2.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>## GlideMix Studio Beta v2.2.4 · A crash fix for the Mac</p>
+<h3>Fixed in 2.2.4 (Mac): GlideMix could crash when a drive appeared: a USB stick, an SD card, or the update itself, which opens as a drive. Windows was not affected; both versions get the same number.</h3>
+<h3>Updating on the Mac: if GlideMix closes while it updates, open it again and repeat Help &gt; Check for update, or download the DMG below. From 2.2.4 on this is fixed.</h3>
+<h3>New in 2.2.3: let the next song play from its first beat, or draw the mix yourself.</h3>
+<ul>
+<li><b>Volume Fade, early start</b>: a new transition. The next song is heard from its first beat, nearly full after one bar and full on its IN; the song going out fades as with Volume Fade. Pick it from the transition label, or make it your default in Preferences &gt; Transitions.</li>
+<li><b>Draw your own mix</b>: in the Preview on that page, drag the points of the two volume lines, double-click a line to add a point, or a point to remove it. Save it under your own name and use it on any mix.</li>
+<li><b>The next song plays from its start, before its IN</b>: a new checkbox for your own transitions.</li>
+</ul>
+<h3>Also fixed in 2.2.3: a duplicate of a transition that starts before the IN (Bass swap, 16 bars and others) lost that early start; the message about a song that could not be added reads right for one file.</h3>
+<h3>Your licence covers it: every Beta version is included.</h3>
+<p>How it works: the [manual](https://glidemix.com/manual). Everything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.2.4.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.2.4-x64-setup.exe` · source `GlideMix-2.2.4-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.2.4/GlideMix-Beta-v2.2.4.dmg" sparkle:edSignature="rUMxdfgSitMP8LP+5ftRWA0e7xUiNcyoR+NTP+A9nGXri/PtPBOw6OUjU1zBV0+RSahqIoUrpPe3DrZwJmhJDQ==" length="603465216" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 2.2.3</title>
       <pubDate>Thu, 24 Dec 2026 01:08:23 +0000</pubDate>
       <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.2.3</link>
