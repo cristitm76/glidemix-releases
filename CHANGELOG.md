@@ -8,6 +8,18 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.3.0 Beta · 24 Dec 2026
+- **New toolbar buttons:** every button redrawn in one style; a button that is on has a tinted tile and a light icon. Red is for the audience (Perform, Broadcast on air, Arm), S.O.S. turns amber while it holds. Perform shows a pause sign while it plays, with its menu arrow and Stop joined to it.
+- **Your own groups:** Customize Toolbar (the gear) moves whole groups by their dots and single buttons between groups; + New group starts one.
+- **Interface size without a restart:** 50 to 200 % at once, while the music plays; Custom... has a slider in steps of 1 %, also in Preferences > Appearance and Getting started.
+- **Shorter song menu:** Cut, Copy, Duplicate, Delete and Split first, the rest in Edit tools, Stems, Mix style, Pitch, key and tempo, Loops and S.O.S., Cues and anchors, Beat grid, View and color, Song file.
+- **Stems for a part of a song:** split a selection onto four lanes, or keep or remove single stems right in the song; saving stems as samples is in the same menu.
+- **MASTER** instead of ROOM on the meter. The library's search field is easier to see.
+- **Fixed:** after a crash, No to Restore session deleted a saved project that could not be read (made with a newer version, or damaged). Only never-saved projects are removed now, and a project that cannot be read always says why.
+- **Project files:** their format number no longer follows the app's version, so projects do not lock out other versions of GlideMix without a reason.
+- **Fixed:** dividers and side panels come back exactly after a new window or interface size, and Perform no longer moves the divider; the Tracks panel keeps its width when the window changes; the window, its header and Getting started fit at 150 and 200 % on small screens; text on light accent colors such as cyan is readable.
+- Known: a toolbar docked at the bottom sometimes stays two rows high after a narrow window is made wide again.
+
 ### v2.2.4 Beta · 24 Dec 2026
 - **Fixed (Mac):** GlideMix could crash when a drive appeared (a USB stick, an SD card, or the disk image of an update) while two song lists checked the drives for other DJ apps at the same moment; in every Mac version since 8 November 2026. An update that crashed this way was cancelled and left the installed version as it was: repeat Check for update.
 - Windows: same number, no other change.

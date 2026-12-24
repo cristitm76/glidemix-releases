@@ -49,7 +49,7 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 7. **Transitions and fades:** Volume Fade or DJ-style crossfades, bass swaps, EQ fades, filters, risers, echo and reverb, with your own fade shapes and automated controls.
 8. **DJ mixer:** two channels with EQ, kills, filters, channel faders, crossfader curves and beat effects; record your knob moves into the transition.
 9. **Automation and effects:** draw or record volume, tempo and effect changes; built-in effects plus VST3 and Audio Unit plug-ins.
-10. **Stems:** split songs into drums, bass, vocals and other; mute, fade, move or process stems, split a selection, or save stems as samples.
+10. **Stems:** split songs into drums, bass, vocals and other; mute, fade, move or process stems, split or change just the part you select, or save stems as samples.
 11. **Samples:** scan your own sample folders, browse and preview loops and one-shots, and place them on a song's sample line.
 12. **Beat sequencer:** drum patterns from your one-shots with swing, triplets, accents, fills, per-step controls and genre beat starters, rendered as loops.
 13. **Sample and clip tools:** find similar sounds, add compatible samples, resample, make variations, reverse, consolidate, export or disable clips.
@@ -67,6 +67,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**New in 2.3.0: new buttons, your own groups, and a window that changes size while you work**
+- **New toolbar buttons in your own groups:** click the gear and drag groups or single buttons where you want them.
+- **Interface size without a restart:** 50 to 200 %, in steps of 1 % if you like, while the music plays.
+- **A shorter right-click menu** in clear groups, and **stems for just the part of a song you select**.
+- **Fixed:** after a crash, No to Restore session could delete a saved project GlideMix could not read. It now always stays.
 
 **New in 2.2.4: a fix for a crash on the Mac when a drive appears (USB stick, SD card, or an update)**
 
