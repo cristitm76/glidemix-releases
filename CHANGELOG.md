@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.2.3 Beta · 24 Dec 2026
+- **Volume Fade, early start:** a new built-in transition: the next song is heard from its first beat, fades in over one bar to just under full and is full on its IN; the outgoing side is Volume Fade's. Volume Fade stays the default. Mix Now brings the song in at the playhead, so it starts on its IN as before.
+- **Draw your own mix:** in Preferences > Transitions the Preview shows what is heard before the IN, and the points of both volume lines can be dragged, added and removed; Undo drawing takes it back. Saved with your own transitions.
+- **Checkbox "The next song plays from its start, before its IN"** for your own transitions.
+- **Fixed:** duplicating a transition that starts before the IN (Bass swap, 16 bars and others) lost that start; the message about files that could not be added reads right for one file; a script error in question dialogs without a highlighted button.
+- The downloads moved to github.com/glidemix; old links and older versions keep finding updates.
+
 ### v2.2.2 Beta · 22 Dec 2026
 - **A name on every phrase:** every block of a song's ribbon shows its section's name (DROP DROP DROP) instead of one name and bar counts; a block too short for the name shows its colour.
 - **Better names:** a new GlideMix model reads each song bar by bar (level of the lows, mids and highs) and names every phrase, not only the ones with a cue point; it runs on the analysis already stored, songs need no new analysis. Songs with djay sections use djay's names; rekordbox phrases stay rekordbox's. A "Breakdown" after the last Drop whose bass plays on is called Groove. Mix styles, Best fit and section snapping follow the new names.

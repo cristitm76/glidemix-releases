@@ -3,7 +3,7 @@
 ## Supported versions
 
 Only the latest GlideMix Studio release gets security fixes. The app checks for updates itself
-(**Help → Check for update**), and every release is listed under [Releases](https://github.com/cristitm76/glidemix-releases/releases).
+(**Help → Check for update**), and every release is listed under [Releases](https://github.com/glidemix/glidemix-releases/releases).
 
 ## Reporting a problem
 
