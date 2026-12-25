@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.4.2 Beta · 25 Dec 2026
+- **Windows, sound device returns:** when every device of a host (WASAPI, ASIO...) disappears, GlideMix remembers that host and goes back to it as soon as it has an output again, also after a restart. A device or host chosen by hand meanwhile is kept. During Play, Perform and Live the change waits until they stop.
+- **Fixed:** Preferences > Audio settings read the Host list only once and could name the wrong host after devices changed.
+
 ### v2.4.1 Beta · 25 Dec 2026
 - **Popups for devices:** headphones, sound devices, microphones and MIDI controllers, on connect and on disconnect, also while music plays. When the new device can't be chosen yet, the popup says when.
 - **Device lists without a restart:** a new device is found at once, or when the last thing that plays stops. The menu of the PERFORM button follows the list.

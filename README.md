@@ -68,6 +68,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.4.2: your sound device comes back by itself**
+- **Windows:** when your sound device disconnects and comes back, GlideMix goes back to it. If you choose another device yourself, GlideMix keeps your choice.
+- **Fixed:** Audio settings could show the wrong Host when devices changed while the page was open.
+
 **New in 2.4.1: plug something in and GlideMix tells you**
 - **Popups for your gear:** connect or disconnect headphones, speakers, a microphone or a DJ controller, and a popup names it.
 - **New headphones without a restart:** they are in the lists at once, or as soon as the music stops.
