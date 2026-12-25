@@ -8,6 +8,15 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.4.1 Beta · 25 Dec 2026
+- **Popups for devices:** headphones, sound devices, microphones and MIDI controllers, on connect and on disconnect, also while music plays. When the new device can't be chosen yet, the popup says when.
+- **Device lists without a restart:** a new device is found at once, or when the last thing that plays stops. The menu of the PERFORM button follows the list.
+- **Audio settings:** Master volume and Cue volume (the same levels as the meter's fader). Device, sample rate, buffer and cue output changes wait for Apply; Cancel drops them; Done or closing the window applies them.
+- **Preferences:** a Done button on every page. On all other pages changes are saved automatically, as before.
+- **Changed:** in Perform, Play stays silent when the chosen headphones are not connected; before, it could fall back to the room's output.
+- **Fixed:** a paused Beatgrid editor kept new devices out of the lists; it stayed silent after the only sound device was unplugged and came back.
+- Known (Windows): the Play button of a one-shot sample stays on Stop after the sample ends.
+
 ### v2.4.0 Beta · 25 Dec 2026
 - **Heal mix:** Edit menu (Shift+Cmd+H / Ctrl+Shift+H), right-click on a gap, or the line "Song removed. Heal mix" at the bottom left. The later songs move up, the old transition's fades, EQ moves and effects are cleared from the two songs, and the pair gets a transition. With a track per song the gap closes at once, also with the Project tab closed. One Undo step.
 - **Export Tracklist…:** File menu, or Copy tracklist on a song in the Project tab. Text, CUE sheet, YouTube chapters, 1001Tracklists. A song is listed where it takes over (the louder one in the transition) or where it is first heard; one setting, also for the .txt and .cue beside an exported mix.
