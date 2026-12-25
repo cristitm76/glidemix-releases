@@ -12,7 +12,7 @@
       <sparkle:version>2.3.1</sparkle:version>
       <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v2.3.1 · Plug-in windows stay at 100 %</p>
+      <description><![CDATA[<h2>GlideMix Studio Beta v2.3.1 · Plug-in windows stay at 100 %</h2>
 <h3>Fixed</h3>
 <ul>
 <li><b>Plug-in windows were cut off or drawn wrongly</b> when the Interface size was not 100 %. Every effect window now stays at 100 %, your plug-ins and GlideMix&#x27;s own effects, and stays where you put it.</li>
@@ -29,35 +29,6 @@
 <p>How it works: the [manual](https://glidemix.com/manual#interface-size). Everything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).</p>
 <h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.3.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.3.1-x64-setup.exe` · source `GlideMix-2.3.1-source.tar.xz` (GPL).</h3>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.3.1/GlideMix-Beta-v2.3.1.dmg" sparkle:edSignature="qlGDlG/yZoBNWTjUd6isbkj7OPAjM4a2IPP641ycFuer68Kn/gEXCKxsWnMfiO6IAGkUQF00z5jmWs2J3JD6DA==" length="603422720" type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>GlideMix 2.3.0</title>
-      <pubDate>Thu, 24 Dec 2026 14:53:10 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.3.0</link>
-      <sparkle:version>2.3.0</sparkle:version>
-      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>## GlideMix Studio Beta v2.3.0 · New buttons, your own groups, and a window that changes size while you work</p>
-<h3>New in 2.3.0</h3>
-<ul>
-<li><b>New toolbar buttons</b>: every button is redrawn in one style. A button that is on has a tinted tile. Red is for what the audience hears: Perform, Broadcast on air and Arm.</li>
-<li><b>Your own groups</b>: click the gear at the right end of the toolbar and drag groups or single buttons where you want them, or start a new group.</li>
-<li><b>Interface size without a restart</b>: View &gt; Interface size, 50 % to 200 %, or a slider in steps of 1 %. The music keeps playing.</li>
-<li><b>A shorter right-click menu</b>: Cut, Copy, Duplicate, Delete and Split at the top, the rest in clear groups such as Edit tools, Stems and Beat grid.</li>
-<li><b>Stems for a part of a song</b>: drag over a part, right-click, Stems. Only that part is split or changed; the rest of the song stays as it was.</li>
-<li><b>MASTER</b>: the meter is labelled like on a DJ mixer.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li><b>After a crash, No to Restore session could delete a saved project</b> that GlideMix could not read, such as one from a newer version. A saved project now always stays.</li>
-<li>The dividers and side panels come back exactly after a new window or interface size, and Perform no longer moves them.</li>
-<li>At 150 % or 200 % on a small screen, the window and Getting started are no longer cut off.</li>
-<li>Text stays readable with a light accent color such as cyan, and the search field in the Music library is easier to see.</li>
-</ul>
-<h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it works: the [manual](https://glidemix.com/manual#toolbar). Everything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.3.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.3.0-x64-setup.exe` · source `GlideMix-2.3.0-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.3.0/GlideMix-Beta-v2.3.0.dmg" sparkle:edSignature="QiwBFp0EKeszokoayqxYjVP9Hs5fHdU9wqRFJB4QzTJAlfxPlxIQVtjKUiAkcj9veIBfveGPJXlmG6mAEWA6Aw==" length="603478016" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
