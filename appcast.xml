@@ -35,39 +35,5 @@
 <h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.1-x64-setup.exe` · source `GlideMix-2.4.1-source.tar.xz` (GPL).</h3>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.1/GlideMix-Beta-v2.4.1.dmg" sparkle:edSignature="DzzhjxJbLWSaVY1Quy7QwplOmj2ofKOQtR/6CHuJ7uhsz8k+Ml5bZ+hCyKkN9G4oGXt/Z+r+nrF7ZeLsN9V/Dg==" length="603524096" type="application/octet-stream"/>
     </item>
-    <item>
-      <title>GlideMix 2.4.0</title>
-      <pubDate>Fri, 25 Dec 2026 15:26:13 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.0</link>
-      <sparkle:version>2.4.0</sparkle:version>
-      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.4.0 · Take a song out and the mix closes up</h2>
-<h3>New</h3>
-<ul>
-<li><b>Heal mix</b>: remove a song, and the later songs move up and its two neighbours get a transition. With songs on shared lanes, click <b>Heal mix</b> at the bottom left, or right-click any gap between two songs. One Undo brings everything back.</li>
-<li><b>Export Tracklist…</b> (File menu): as text, CUE sheet, YouTube chapters or for 1001Tracklists, without exporting the mix. Songs are listed where they take over, also in the files beside an exported mix. Prefer where a song is first heard? Choose it in the same window.</li>
-<li><b>How much too loud</b>: a red number at the Master meter, such as +2.3, tells you how many dB to lower the fader. Click it to clear it.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li>With one line in front (B, M, T, C or V), the EQ lines you have not changed are hidden.</li>
-<li>The dashed &quot;Click to add a track&quot; box is gone. Drop a song there as before; for an empty track use Add track.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>After removing a song and loading more, the songs could vanish from the timeline. Nothing was lost, and now they stay in view.</li>
-<li>A project could fail to open when GlideMix started with it while new songs were being scanned.</li>
-<li>Apply in the Effect menu took away a song&#x27;s tempo, its fade and its transition.</li>
-<li>Mac: a crash when you removed a song and the next one had a transition effect.</li>
-<li>&quot;Line: straight&quot; and &quot;Line: S-curve&quot; now also work at the end of a fade.</li>
-<li>Mute and Solo tell you what they do when the mouse rests on them.</li>
-</ul>
-<h3>Good to know: every audio export also writes the tracklist as a text file and a CUE sheet, and a true-peak limiter keeps the file from clipping.</h3>
-<h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it works: the [manual](https://glidemix.com/manual#heal-mix). Everything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.0-x64-setup.exe` · source `GlideMix-2.4.0-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.0/GlideMix-Beta-v2.4.0.dmg" sparkle:edSignature="rjRnCuoLsCu/Kn44/Lqt0H5e0AAMfAWWoFlnequDISwxGUFEuVYkR2Yj8pI15fpuq1YQ9Tzkpj4aK3uK3fjtDQ==" length="603463680" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
