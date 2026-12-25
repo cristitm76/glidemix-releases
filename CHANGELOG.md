@@ -8,6 +8,20 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.4.0 Beta · 25 Dec 2026
+- **Heal mix:** Edit menu (Shift+Cmd+H / Ctrl+Shift+H), right-click on a gap, or the line "Song removed. Heal mix" at the bottom left. The later songs move up, the old transition's fades, EQ moves and effects are cleared from the two songs, and the pair gets a transition. With a track per song the gap closes at once, also with the Project tab closed. One Undo step.
+- **Export Tracklist…:** File menu, or Copy tracklist on a song in the Project tab. Text, CUE sheet, YouTube chapters, 1001Tracklists. A song is listed where it takes over (the louder one in the transition) or where it is first heard; one setting, also for the .txt and .cue beside an exported mix.
+- **Too loud, in dB:** a red number at the top of the Master / Cue meter shows the most the mix went over the limiter's ceiling since Play or a fader move. A click clears it.
+- **One line at a time:** with a line in front, EQ lines without any change are hidden; changed ones stay, dimmed.
+- **Gone:** the dashed "Click to add a track" box. A dropped song still gets its own track.
+- **Fixed:** songs could vanish from the timeline after a song was removed and more were loaded (only headers and transition labels stayed). Nothing was lost.
+- **Fixed:** a project did not open when GlideMix started with it while a watched folder added new songs.
+- **Fixed:** Effect > Apply on a tempo-matched song lost its BPM, fades, markers and transition; now kept, also when only a part is processed.
+- **Fixed:** crash when a song was removed and the next one had a transition effect.
+- **Fixed:** with three songs on two lanes, removing the middle one could cut a song; a mono sample stayed behind when its song changed lane.
+- **Fixed:** Line: straight / S-curve at the end of a fade shapes that fade. Tooltips on Mute, Solo and the automation button.
+- Known (Windows): the Play button of a one-shot sample stays on Stop after the sample ends.
+
 ### v2.3.1 Beta · 25 Dec 2026
 - **Fixed:** effect windows were cut off or misdrawn when Interface size was not 100 %. Every effect window (VST3, Audio Unit, GlideMix's own effects) now stays at 100 % at every size and stays where it is when the size changes; lists and menus opened from it follow the Interface size. Plug-ins that scale themselves, such as Serato Hex FX, are covered too.
 - **Fixed:** with Use vendor UI off, a plug-in with thousands of parameters (FabFilter Pro-Q 4) froze GlideMix and filled the memory, again after every restart. The list now builds only the rows in sight and opens at once.

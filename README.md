@@ -68,6 +68,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.4.0: take a song out and the mix closes up**
+- **Heal mix:** remove a song, and the later songs move up and its two neighbours get a transition. On shared lanes, click Heal mix at the bottom left or right-click any gap. One Undo brings everything back.
+- **Export Tracklist:** as text, CUE sheet, YouTube chapters or for 1001Tracklists, without exporting the mix. Every audio export still writes the text and CUE files beside it.
+- **How much too loud:** a red number at the Master meter tells you how many dB to lower the fader.
+- **Fixed:** songs no longer vanish from the timeline after you remove one, and a project opens also while new songs are being scanned.
+
 **New in 2.3.1: plug-in windows stay at 100 %**
 - **Fixed:** plug-in windows are no longer cut off when the Interface size is not 100 %, and plug-ins with thousands of parameters, such as Pro-Q 4, open at once in the plain view.
 - **Delete all points of this line** with a right-click, and the line you picked with B, M, T or C lights up under its knob.
