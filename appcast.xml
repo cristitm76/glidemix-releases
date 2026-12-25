@@ -6,6 +6,36 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 2.4.1</title>
+      <pubDate>Fri, 25 Dec 2026 18:13:01 +0000</pubDate>
+      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.1</link>
+      <sparkle:version>2.4.1</sparkle:version>
+      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>GlideMix Studio Beta v2.4.1 · Plug something in and GlideMix tells you</h2>
+<h3>New</h3>
+<ul>
+<li><b>Popups for your gear</b>: connect or disconnect headphones, speakers, a microphone or a DJ controller, and a popup names it.</li>
+<li><b>New headphones without a restart</b>: they are in the lists at once. If something is playing, you can choose them when it stops; in the Live tab, after you leave the tab. The popup says which.</li>
+<li><b>Master and Cue volume in Preferences &gt; Audio settings</b>: the room and your headphones side by side. They are the same levels as the fader at the meter. Double-click for 0 dB.</li>
+<li><b>Apply, Cancel and Done</b>: in Audio settings, a new device, sample rate or buffer waits for <b>Apply</b>, so the sound stops only when you say so. Every Preferences page has a <b>Done</b> button.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>If the headphones you chose for the cue are not connected, Play stays silent during Perform, so your preview never reaches the room.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Headphones plugged in while something played were missing from the lists until GlideMix was restarted, also with the Beatgrid editor open.</li>
+<li>The Beatgrid editor plays again after your only sound device was unplugged and came back.</li>
+</ul>
+<h3>Good to know: in Perform the room hears the mix while you listen ahead in your headphones and keep editing. No four outputs? Choose Split and use a headphone splitter cable.</h3>
+<h3>Your licence covers it: every Beta version is included.</h3>
+<p>How it works: the [manual](https://glidemix.com/manual#devices). Everything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.1-x64-setup.exe` · source `GlideMix-2.4.1-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.1/GlideMix-Beta-v2.4.1.dmg" sparkle:edSignature="DzzhjxJbLWSaVY1Quy7QwplOmj2ofKOQtR/6CHuJ7uhsz8k+Ml5bZ+hCyKkN9G4oGXt/Z+r+nrF7ZeLsN9V/Dg==" length="603524096" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 2.4.0</title>
       <pubDate>Fri, 25 Dec 2026 15:26:13 +0000</pubDate>
       <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.0</link>
