@@ -68,6 +68,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.3.1: plug-in windows stay at 100 %**
+- **Fixed:** plug-in windows are no longer cut off when the Interface size is not 100 %, and plug-ins with thousands of parameters, such as Pro-Q 4, open at once in the plain view.
+- **Delete all points of this line** with a right-click, and the line you picked with B, M, T or C lights up under its knob.
+
 **New in 2.3.0: new buttons, your own groups, and a window that changes size while you work**
 - **New toolbar buttons in your own groups:** click the gear and drag groups or single buttons where you want them.
 - **Interface size without a restart:** 50 to 200 %, in steps of 1 % if you like, while the music plays.

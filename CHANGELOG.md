@@ -8,6 +8,15 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.3.1 Beta · 25 Dec 2026
+- **Fixed:** effect windows were cut off or misdrawn when Interface size was not 100 %. Every effect window (VST3, Audio Unit, GlideMix's own effects) now stays at 100 % at every size and stays where it is when the size changes; lists and menus opened from it follow the Interface size. Plug-ins that scale themselves, such as Serato Hex FX, are covered too.
+- **Fixed:** with Use vendor UI off, a plug-in with thousands of parameters (FabFilter Pro-Q 4) froze GlideMix and filled the memory, again after every restart. The list now builds only the rows in sight and opens at once.
+- **Fixed:** effect lines in their own lane drew their points at the wrong bars; they sit where they sound at every zoom.
+- **Fixed:** in Samples, the time beside Play no longer jumps while a sample plays.
+- **Delete all points of this line:** right-click a point or the line, on songs, effect lanes and the Master; one Undo step. A transition's fade on that line goes with it.
+- **The line you picked lights up:** B, M, T and C light LOW, MID, HIGH and COLOR under their knobs.
+- Known (Windows): the Play button of a one-shot sample stays on Stop after the sample ends.
+
 ### v2.3.0 Beta · 24 Dec 2026
 - **New toolbar buttons:** every button redrawn in one style; a button that is on has a tinted tile and a light icon. Red is for the audience (Perform, Broadcast on air, Arm), S.O.S. turns amber while it holds. Perform shows a pause sign while it plays, with its menu arrow and Stop joined to it.
 - **Your own groups:** Customize Toolbar (the gear) moves whole groups by their dots and single buttons between groups; + New group starts one.
