@@ -39,30 +39,5 @@
 <h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.0-x64-setup.exe` · source `GlideMix-2.4.0-source.tar.xz` (GPL).</h3>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.0/GlideMix-Beta-v2.4.0.dmg" sparkle:edSignature="rjRnCuoLsCu/Kn44/Lqt0H5e0AAMfAWWoFlnequDISwxGUFEuVYkR2Yj8pI15fpuq1YQ9Tzkpj4aK3uK3fjtDQ==" length="603463680" type="application/octet-stream"/>
     </item>
-    <item>
-      <title>GlideMix 2.3.1</title>
-      <pubDate>Fri, 25 Dec 2026 01:15:16 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.3.1</link>
-      <sparkle:version>2.3.1</sparkle:version>
-      <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.3.1 · Plug-in windows stay at 100 %</h2>
-<h3>Fixed</h3>
-<ul>
-<li><b>Plug-in windows were cut off or drawn wrongly</b> when the Interface size was not 100 %. Every effect window now stays at 100 %, your plug-ins and GlideMix&#x27;s own effects, and stays where you put it.</li>
-<li><b>Plug-ins with thousands of parameters</b> (such as Pro-Q 4) froze GlideMix when &quot;Use vendor UI&quot; was off. They now open at once.</li>
-<li>An effect line in its own lane could show its points at the wrong bars. They now sit where you hear them.</li>
-<li>Samples: the time beside Play no longer jumps while a sample plays.</li>
-</ul>
-<h3>New</h3>
-<ul>
-<li><b>Delete all points of this line</b>: right-click a point or the line, on songs, effect lanes and the Master. Undo brings them back.</li>
-<li><b>See which line you picked</b>: LOW, MID, HIGH or COLOR lights up under its knob when you press B, M, T or C.</li>
-</ul>
-<h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it works: the [manual](https://glidemix.com/manual#interface-size). Everything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.3.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.3.1-x64-setup.exe` · source `GlideMix-2.3.1-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.3.1/GlideMix-Beta-v2.3.1.dmg" sparkle:edSignature="qlGDlG/yZoBNWTjUd6isbkj7OPAjM4a2IPP641ycFuer68Kn/gEXCKxsWnMfiO6IAGkUQF00z5jmWs2J3JD6DA==" length="603422720" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
