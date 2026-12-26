@@ -68,6 +68,9 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.4.4: Mix Now is saved the way you left it**
+- **Fixed:** after Mix Now, the OUT marker stays where the mix happened when you save and open the project again. It used to go back near the end of the song, and removing the next song then left a silent gap.
+
 **New in 2.4.3: a platter you can scratch**
 - **Live platter:** the needle turns with the song. Turn the centre to scratch, turn the rim to push the song a little faster or hold it back. Two fingers on a trackpad scratch too.
 - **Beats under beats:** with SYNC on, the beats of both songs stay under each other in the waveforms.
