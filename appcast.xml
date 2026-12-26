@@ -6,6 +6,40 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 2.5.0</title>
+      <pubDate>Sat, 26 Dec 2026 19:06:47 +0000</pubDate>
+      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.5.0</link>
+      <sparkle:version>2.5.0</sparkle:version>
+      <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>GlideMix Studio Beta v2.5.0 · Your Live layout, your decks, your controller</h2>
+<h3>New on the Live tab</h3>
+<ul>
+<li><b>Three new layouts</b>: 2 decks vertical, 4 decks vertical and Browse, with one player and a tall music library. Choose them at the top right, also while the music plays.</li>
+<li><b>Any two of your four decks</b>: in 2 decks view, click A or C at the upper waveform, B or D at the lower one. A deck you hide plays on, and a green dot tells you so.</li>
+<li><b>Crossfader sides</b>: choose left, right or off for every deck, right under the crossfader. Keep a loop on a third deck off the crossfader and it stays at its level while you mix.</li>
+<li><b>Click on the crossfader</b> and it goes there. Hold and drag on from that place.</li>
+<li><b>Eject</b>: point at the artwork of a paused deck and click the eject sign.</li>
+</ul>
+<h3>Controllers</h3>
+<ul>
+<li><b>Answers sooner</b>: every press and turn is handled the moment it arrives, on Mac and Windows. On the Mac, PLAY, CUE and the faders are heard sooner too, also when you use the mouse.</li>
+<li><b>Ready to play Live</b>: tempo faders on 94 controllers, crossfaders on 91, jog wheels on 81 and hot cue pads on 67. Before, six had them.</li>
+<li><b>Changed</b>: on the Live tab, PLAY, CUE and SYNC on these controllers now always work their own deck, and the hot cue pads play hot cues. On the Edit page the buttons keep their jobs.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>The tempo faders of ready-made controllers ran the wrong way round. Towards you is faster now. A controller you already installed is corrected by itself.</li>
+<li>Live Automix could stop in the middle of a fade.</li>
+<li>A deck&#x27;s message, such as &quot;Play deck A first&quot;, could stay invisible in 2 decks view.</li>
+</ul>
+<p><b>Please tell us</b>: the controller mappings come from Mixxx&#x27;s mapping library, and we can only try a few on real gear. If something is off on yours, write to support@glidemix.com or on Discord.</p>
+<p><b>Your licence covers it</b>: every Beta version is included.</p>
+<p>How it works: the <a href="https://glidemix.com/manual#live">manual</a>. Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
+<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.5.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.5.0-x64-setup.exe` · source `GlideMix-2.5.0-source.tar.xz` (GPL).</p>]]></description>
+      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.5.0/GlideMix-Beta-v2.5.0.dmg" sparkle:edSignature="+D3YkBmp25lddF4gahAOmaXmhjpXOgWASm21c+rhntAFZqRR7Cf4Ry35qKAoYuxo5lgiypDmu1m4cWddw6EeAA==" length="603664896" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 2.4.4</title>
       <pubDate>Sat, 26 Dec 2026 12:07:49 +0000</pubDate>
       <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.4</link>
