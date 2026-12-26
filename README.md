@@ -68,6 +68,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.5.0: your Live layout, your decks, your controller**
+
+- **Three new Live layouts:** 2 decks vertical, 4 decks vertical and Browse, with one player and a tall music library.
+- **Any two of four decks** on screen, the others play on. **Crossfader sides** for every deck, a click on the crossfader moves it, and **eject** empties a deck.
+- **Controllers answer sooner,** and most ready-made ones now play the Live decks with their tempo faders, crossfader, jog wheels and hot cue pads.
+- **Fixed:** tempo faders on ready-made controllers ran the wrong way round.
+
 **New in 2.4.4: Mix Now is saved the way you left it**
 - **Fixed:** after Mix Now, the OUT marker stays where the mix happened when you save and open the project again. It used to go back near the end of the song, and removing the next song then left a silent gap.
 

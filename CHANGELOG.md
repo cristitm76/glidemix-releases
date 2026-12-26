@@ -8,6 +8,14 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.5.0 Beta · 26 Dec 2026
+- **Live, layouts:** 2 decks vertical, 4 decks vertical and Browse (one player for all decks, a tall library), beside the 2 and 4 decks layouts. Changing the layout never stops a deck you can still see.
+- **Live, decks:** 2 decks view shows A or C and B or D; a hidden deck plays on. Crossfader sides (left, right, off) for every deck under the crossfader. Eject on the artwork of a paused deck. A click on the crossfader's track moves it there.
+- **Controllers, speed:** a message is handled when it arrives, not at the next 16 ms tick of the window. On the Mac, Live prepares 15 ms of sound ahead instead of 30, and goes back up by itself when the computer is busy.
+- **Controllers, Live maps:** 3600 more Live controls for the ready-made mappings, taken from what the Mixxx mapping scripts really do (GPL-2.0-or-later, authors credited). Tempo faders on 94 controllers, crossfaders on 91, jog wheels on 81, hot cue pads on 67.
+- **Fixed:** the tempo faders of ready-made mappings ran the wrong way round, on the Live and Edit pages. Installed controllers are corrected once; controls you learned yourself are not touched.
+- **Fixed:** Live Automix paused during its fade when the crossfader stood in the middle at the start. Deck messages could be invisible in 2 decks view.
+
 ### v2.4.4 Beta · 26 Dec 2026
 - **Fixed, Mix Now:** the OUT marker it moves is now saved with the project and with the automatic recovery copy. Before, a reopened project had OUT back near the end of the song, away from the fade, and removing the next song left a silent gap. Undo and Redo save the right place too.
 
