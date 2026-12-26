@@ -68,6 +68,13 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.4.3: a platter you can scratch**
+- **Live platter:** the needle turns with the song. Turn the centre to scratch, turn the rim to push the song a little faster or hold it back. Two fingers on a trackpad scratch too.
+- **Beats under beats:** with SYNC on, the beats of both songs stay under each other in the waveforms.
+- **Use for Mix Now** (Preferences > Transitions) uses the transition as you see it: your changes are saved first.
+- **Fixed on Windows:** a Live waveform could flash back to the last cue for a moment.
+- The platter and the waveform drawing are based on [openDJ](https://github.com/openwave-studio/opendj) by DJ Nahuel and the openDJ contributors.
+
 **New in 2.4.2: your sound device comes back by itself**
 - **Windows:** when your sound device disconnects and comes back, GlideMix goes back to it. If you choose another device yourself, GlideMix keeps your choice.
 - **Fixed:** Audio settings could show the wrong Host when devices changed while the page was open.
@@ -133,7 +140,7 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - **Mix points from your own mix** on the Live deck, and **your DJ apps in the collection:** import Engine DJ, Traktor, Serato, VirtualDJ, djay, Lexicon or Mixed In Key and load their cue points.
 
 **New in 2.0.0: Live, DJ decks next to your timeline, and the FX RACK**
-- **Live tab:** two or four DJ decks with SYNC, key lock and KEY match, hot cues, loops, beat jumps and a slicer, a mixer with trim, EQ and filter, and a crossfader with its own effects and TRANSITION. It plays the songs of your GlideMix library, with their beat grids, keys and sections.
+- **Live tab:** two or four DJ decks with a platter you can scratch, SYNC, key lock and KEY match, hot cues, loops, beat jumps and a slicer, a mixer with trim, EQ and filter, and a crossfader with its own effects and TRANSITION. It plays the songs of your GlideMix library, with their beat grids, keys and sections.
 - **Big waveforms you can drag like a record**, with bar numbers and sections; a tempo dial on each deck shows the section and the bars left.
 - **Deck effects:** three FX slots per deck, Pad FX on the pads, and an FX pad: hold and move for a Loop Roll or an effect, up for high-pass, down for low-pass.
 - **Stems on the decks:** vocals, melody, bass and drums, separated on your computer in the background. Mute, solo, ACAP and INST.

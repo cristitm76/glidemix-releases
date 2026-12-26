@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.4.3 Beta · 26 Dec 2026
+- **Live, platter:** the needle turns with the song (1.8 s a turn). The centre scratches, the rim bends the tempo while you turn; on a paused deck a full turn of the rim moves the song by one bar. Two fingers on a trackpad or the mouse wheel scratch too. Ported from openDJ (GPL-2.0-or-later), with credit in About.
+- **Live, waveforms:** drawn at the speed heard, with openDJ's drawing clock. Synced decks with different tempos stay beat under beat.
+- **Live:** the tips over the platter and SLIP close at once, so they no longer cover PLAY and CUE.
+- **Preferences > Transitions:** Use for Mix Now saves unsaved changes first. A changed built-in, or one without a name, asks for a name and changes nothing. The message is always in view and goes away with the next change.
+- **Fixed:** Windows, a Live waveform could jump to the last cue for one frame.
+
 ### v2.4.2 Beta · 25 Dec 2026
 - **Windows, sound device returns:** when every device of a host (WASAPI, ASIO...) disappears, GlideMix remembers that host and goes back to it as soon as it has an output again, also after a restart. A device or host chosen by hand meanwhile is kept. During Play, Perform and Live the change waits until they stop.
 - **Fixed:** Preferences > Audio settings read the Host list only once and could name the wrong host after devices changed.
