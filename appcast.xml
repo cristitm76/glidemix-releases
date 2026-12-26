@@ -6,6 +6,25 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 2.4.4</title>
+      <pubDate>Sat, 26 Dec 2026 12:07:49 +0000</pubDate>
+      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.4</link>
+      <sparkle:version>2.4.4</sparkle:version>
+      <sparkle:shortVersionString>2.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>GlideMix Studio Beta v2.4.4 · Mix Now is saved the way you left it</h2>
+<h3>Fixed</h3>
+<ul>
+<li>After <b>Mix Now</b>, the OUT marker stays where the mix happened when you save and open the project again. It used to go back near the end of the song, and removing the next song then left a silent gap.</li>
+</ul>
+<h3>Already saved a mix after Mix Now with an older version? It still opens with the old OUT marker. Drag OUT back to where the next song comes in, then save.</h3>
+<h3>Good to know: Mix Now pulls the next song in on the next phrase and fades into it, while your mix plays. You choose the transition it uses in Preferences &gt; Transitions.</h3>
+<h3>Your licence covers it: every Beta version is included.</h3>
+<p>How it works: the <a href="https://glidemix.com/manual">manual</a>. Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
+<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.4.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.4-x64-setup.exe` · source `GlideMix-2.4.4-source.tar.xz` (GPL).</h3>]]></description>
+      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.4/GlideMix-Beta-v2.4.4.dmg" sparkle:edSignature="60h+82Cqg3Uh/g1G9uzgGXPwAF9RhTZW1wVwjfkjRtObcJsH9Qixmd/qpnsFHvdFSgHoHXpKf94mV5CdmsgXDA==" length="603645440" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 2.4.3</title>
       <pubDate>Sat, 26 Dec 2026 10:22:12 +0000</pubDate>
       <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.3</link>
