@@ -17,40 +17,12 @@
 <ul>
 <li>After <b>Mix Now</b>, the OUT marker stays where the mix happened when you save and open the project again. It used to go back near the end of the song, and removing the next song then left a silent gap.</li>
 </ul>
-<h3>Already saved a mix after Mix Now with an older version? It still opens with the old OUT marker. Drag OUT back to where the next song comes in, then save.</h3>
-<h3>Good to know: Mix Now pulls the next song in on the next phrase and fades into it, while your mix plays. You choose the transition it uses in Preferences &gt; Transitions.</h3>
-<h3>Your licence covers it: every Beta version is included.</h3>
+<p><b>Already saved a mix after Mix Now with an older version?</b> It still opens with the old OUT marker. Drag OUT back to where the next song comes in, then save.</p>
+<p><b>Good to know</b>: Mix Now pulls the next song in on the next phrase and fades into it, while your mix plays. You choose the transition it uses in Preferences &gt; Transitions.</p>
+<p><b>Your licence covers it</b>: every Beta version is included.</p>
 <p>How it works: the <a href="https://glidemix.com/manual">manual</a>. Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.4.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.4-x64-setup.exe` · source `GlideMix-2.4.4-source.tar.xz` (GPL).</h3>]]></description>
+<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.4.4.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.4-x64-setup.exe` · source `GlideMix-2.4.4-source.tar.xz` (GPL).</p>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.4/GlideMix-Beta-v2.4.4.dmg" sparkle:edSignature="60h+82Cqg3Uh/g1G9uzgGXPwAF9RhTZW1wVwjfkjRtObcJsH9Qixmd/qpnsFHvdFSgHoHXpKf94mV5CdmsgXDA==" length="603645440" type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>GlideMix 2.4.3</title>
-      <pubDate>Sat, 26 Dec 2026 10:22:12 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.4.3</link>
-      <sparkle:version>2.4.3</sparkle:version>
-      <sparkle:shortVersionString>2.4.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.4.3 · A platter you can scratch</h2>
-<h3>New in the Live tab</h3>
-<ul>
-<li><b>The platter turns and scratches</b>: the needle turns with the song, like a record at 33 rpm. Turn the centre to scratch, turn the rim to push the song a little faster or hold it back. On a trackpad, two fingers scratch too. With SLIP on, the song runs on underneath.</li>
-<li><b>Beats under beats</b>: the waveforms now run at the speed you hear. With SYNC on, the beats of both songs are equally wide and stay under each other.</li>
-</ul>
-<p>The platter and the waveform drawing are based on <a href="https://github.com/openwave-studio/opendj">openDJ</a> by DJ Nahuel and the openDJ contributors. Thank you!</p>
-<h3>Better</h3>
-<ul>
-<li><b>Use for Mix Now</b> (Preferences &gt; Transitions) uses the transition as you see it: your changes are saved first. If you changed a built-in transition, it asks for a name of its own.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>Windows: a Live waveform could flash back to the last cue for a moment.</li>
-</ul>
-<h3>Good to know: the Live tab has 2 or 4 decks, hot cues, loops, key lock and DJ effects, and it plays the songs in your GlideMix library with their beat grids and cues.</h3>
-<h3>Your licence covers it: every Beta version is included.</h3>
-<p>How it works: the <a href="https://glidemix.com/manual">manual</a>. Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
-<h3>Downloads: macOS (Apple Silicon) `GlideMix-Beta-v2.4.3.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.4.3-x64-setup.exe` · source `GlideMix-2.4.3-source.tar.xz` (GPL).</h3>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.4.3/GlideMix-Beta-v2.4.3.dmg" sparkle:edSignature="DJ65Pw+IzvUbuGC8aToCnKoHIePFb+XdF83bkyuHQCOHW4l+bkvd7gW5muGcVzhEIqbJZntC0Eg9heEZ/mjlBA==" length="603571712" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
